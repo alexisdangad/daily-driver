@@ -1,0 +1,70 @@
+{
+  "cover": {
+    "big": "POLE",
+    "unit": "",
+    "caption": "Russell devant Antonelli,\nHadjar 5e au Qatar"
+  },
+  "photos": [
+    {
+      "candidate": "19",
+      "credit": "Race Pictures, via GPblog",
+      "note": "Mercedes Lusail"
+    },
+    {
+      "candidate": "11",
+      "credit": "Race Pictures, via GPblog",
+      "note": "Mercedes nuit"
+    },
+    {
+      "candidate": "10",
+      "credit": "Race Pictures, via GPblog",
+      "note": "Red Bull stand"
+    },
+    {
+      "candidate": "06",
+      "credit": "Race Pictures, via GPblog",
+      "note": "Mercedes ligne"
+    }
+  ],
+  "slides": [
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "35% 60%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "55% 60%",
+      "title": "Doublé\nMercedes",
+      "text": "Russell en 1:21.695, Antonelli à 0,128 s, frustré à la radio. Norris et Piastri complètent la deuxième ligne."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "50% 55%",
+      "title": "Hadjar\ndevant Max",
+      "text": "Isack Hadjar part 5e, juste devant son coéquipier Max Verstappen. Gasly sorti en Q2, 12e."
+    },
+    {
+      "photo": 3,
+      "layout": "fit",
+      "focus": "40% 60%",
+      "title": "Dimanche,\n17h",
+      "text": "Ferrari à la peine : Leclerc 7e, Hamilton 9e, à plus d'une seconde. 57 tours et deux arrêts minimum imposés. Avant-dernière manche de la saison."
+    }
+  ],
+  "storyFocus": "35% 60%",
+  "instagram": {
+    "hook": "GP du Qatar : Russell en pole, Hadjar 5e devant Verstappen.",
+    "credit": "Crédit photos : Race Pictures, via GPblog",
+    "sources": [
+      "Nextgen-Auto, « Russell signe la pole au GP du Qatar devant un Antonelli énervé, Ferrari s'effondre » (28 novembre 2026)",
+      "GPblog, « Russell returns to his best with brilliant Qatar pole as Ferrari woes deepen » (28 novembre 2026)"
+    ],
+    "hashtags": "#F1 #QatarGP #Russell #Antonelli #Hadjar #Mercedes #RedBull #Formula1 #DailyDriver",
+    "caption": "Pole pour George Russell au Qatar, devant Kimi Antonelli. Les McLaren de Norris et Piastri suivent.\n\nLe Français Isack Hadjar s'élance 5e, devant son coéquipier Max Verstappen. Gasly sorti en Q2, Ferrari à plus d'une seconde. Départ dimanche à 17h, avec deux arrêts obligatoires.\n\n💬 Ton pronostic pour la course ? Dis-le en commentaire.\n📩 Envoie à ton pote fan de F1.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  },
+  "slug": "2026-11-28_qatar-qualifs",
+  "status": "auto"
+}
