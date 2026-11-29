@@ -1,0 +1,65 @@
+{
+  "cover": {
+    "big": "10",
+    "unit": "",
+    "caption": "victoires pour Antonelli,\nvainqueur au Qatar"
+  },
+  "photos": [
+    {
+      "candidate": "11",
+      "credit": "Race Pictures, via GPblog",
+      "note": "Mercedes nuit"
+    },
+    {
+      "candidate": "19",
+      "credit": "Race Pictures, via GPblog",
+      "note": "Mercedes Lusail"
+    },
+    {
+      "candidate": "10",
+      "credit": "Race Pictures, via GPblog",
+      "note": "Red Bull stand"
+    }
+  ],
+  "slides": [
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "55% 60%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "35% 60%",
+      "title": "Russell\npiégé",
+      "text": "Parti de la pole, Russell a mené jusqu'à mi-course. Un bloc de polystyrène coincé dans sa Mercedes lui a coûté environ une seconde au tour et un arrêt très lent. Il finit 2e, à 31 secondes."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "50% 55%",
+      "title": "Hadjar\n8e",
+      "text": "Touché dès le premier tour, Isack Hadjar termine 8e. Verstappen 4e, Piastri complète le podium. Gasly 14e, Ferrari 6e et 7e."
+    },
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "70% 60%",
+      "title": "Finale à\nAbu Dhabi",
+      "text": "Antonelli, déjà champion du monde, signe sa 10e victoire de la saison. Verstappen assure la 2e place au championnat. Dernière manche dans une semaine."
+    }
+  ],
+  "storyFocus": "55% 60%",
+  "instagram": {
+    "hook": "GP du Qatar : Antonelli gagne, Russell piégé par un bloc de polystyrène.",
+    "credit": "Crédit photos : Race Pictures, via GPblog",
+    "sources": [
+      "GPblog, « F1 Full Results | Antonelli wins Qatar Grand Prix after Russell damage » (29 novembre 2026)",
+      "Formula1.com, « Antonelli wins Qatar Grand Prix as car damage denies Mercedes team mate Russell a shot at victory » (29 novembre 2026)"
+    ],
+    "hashtags": "#F1 #QatarGP #Antonelli #Russell #Hadjar #Mercedes #Formula1 #DailyDriver",
+    "caption": "Dixième victoire de la saison pour Kimi Antonelli, déjà champion du monde. Au Qatar, il s'impose avec 31 secondes d'avance sur George Russell, parti de la pole mais piégé par un bloc de polystyrène coincé dans sa Mercedes.\n\nPiastri complète le podium, Verstappen 4e. Isack Hadjar, touché au premier tour, termine 8e. Gasly 14e. Dernière manche à Abu Dhabi.\n\n💬 Russell aurait-il gagné sans le polystyrène ? Dis-le en commentaire.\n📩 Envoie à ton pote fan de F1.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  },
+  "slug": "2026-11-29_qatar-course",
+  "status": "auto"
+}
