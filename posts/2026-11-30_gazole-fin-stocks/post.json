@@ -1,0 +1,53 @@
+{
+  "cover": {
+    "big": "30/11",
+    "unit": "",
+    "caption": "fin du gazole à prix réduit :\nle plein va-t-il remonter ?"
+  },
+  "photos": [
+    {
+      "candidate": "09",
+      "credit": "Engin Akyurt / Pexels",
+      "note": "pistolet"
+    },
+    {
+      "candidate": "02",
+      "credit": "Blog Moteur",
+      "note": "station Cusset"
+    }
+  ],
+  "slides": [
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "45% 50%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "55% 55%",
+      "title": "−24 cts\nen novembre",
+      "text": "Depuis le 1er novembre, l'État vend 10 millions de barils de gazole de ses stocks stratégiques à prix coûtant. Le litre est passé de 2,393 € à 2,154 € en moyenne entre le 30 octobre et le 16 novembre : environ 12 € de moins sur un plein de 50 litres."
+    },
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "70% 50%",
+      "title": "Et après\nle 30 ?",
+      "text": "Les ventes s'arrêtent ce soir, sauf nouvelle décision : le décret permettrait de continuer jusqu'au 31 janvier. Pas de flambée automatique au 1er décembre, les volumes déjà achetés doivent être répercutés jusqu'au 31 mars. Compare les prix avant de faire le plein."
+    }
+  ],
+  "storyFocus": "45% 50%",
+  "instagram": {
+    "hook": "Gazole : la vente des stocks stratégiques à prix réduit s'arrête ce soir.",
+    "credit": "Crédit photos : Engin Akyurt / Pexels, Blog Moteur",
+    "sources": [
+      "Blog Moteur, « Prix du gazole : la vente des stocks stratégiques s'arrête le 30 novembre, la baisse va-t-elle durer ? » (24 novembre 2026, mis à jour le 27)",
+      "Stéphane Larue, « Gazole à prix réduit : l'État arrête ses ventes lundi 30 novembre » (29 novembre 2026)"
+    ],
+    "hashtags": "#Gazole #Diesel #PrixCarburant #Carburant #Automobilistes #PleinDEssence #DailyDriver",
+    "caption": "C'est le dernier jour. Depuis le 1er novembre, l'État vend une partie de ses stocks stratégiques de gazole à prix coûtant, et le litre a perdu environ 24 centimes en moyenne.\n\nCes ventes s'arrêtent ce soir, sauf nouvelle décision. Pas de flambée automatique demain : les volumes déjà achetés doivent être répercutés jusqu'au 31 mars. Mais la suite dépendra du prix du pétrole.\n\n👉 Compare les prix près de chez toi avant de faire le plein.\n📩 Envoie à quelqu'un qui roule au diesel.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  },
+  "slug": "2026-11-30_gazole-fin-stocks",
+  "status": "auto"
+}
