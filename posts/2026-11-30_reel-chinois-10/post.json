@@ -1,0 +1,22 @@
+{
+  "slug": "2026-11-30_reel-chinois-10",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-11-30T18:30:00+01:00",
+  "instagram": {
+    "hook": "Une voiture neuve sur dix vendue en France en novembre est chinoise.",
+    "caption": "Selon les chiffres AAA-Data arrêtés au 26 novembre, les marques chinoises dépassent 10 % des immatriculations en France ce mois-ci, contre 2,6 % au premier trimestre.\n\nBYD mène avec plus de 4 300 livraisons (+360 %). En face, Renault recule de 20 %, Volkswagen de 24 %. Et BYD négocie déjà le rachat de l'usine de Hambach, en Moselle.\n\n💬 Ta prochaine voiture, chinoise ? Dis-le en commentaire.\n📩 Envoie à quelqu'un qui hésite.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Journal du Net, Omoda via Journal de l'Automobile, iTransports, Caradisiac",
+    "sources": [
+      "Journal de l'Automobile, « Marché automobile : les constructeurs chinois vont exploser les compteurs en novembre 2026 » (27 novembre 2026), données AAA-Data",
+      "Auto Infos, « Constructeurs automobiles chinois : quelles sont leurs véritables parts de marché en France ? » (16 avril 2026)",
+      "Caradisiac, « C'est officiel : Byd s'apprête à racheter l'usine Ineos de Hambach » (24 novembre 2026)"
+    ],
+    "hashtags": "#BYD #MG #VoitureChinoise #MarcheAuto #VoitureElectrique #Renault #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-11-30",
+    "note": "API Instagram (Reel)"
+  }
+}
