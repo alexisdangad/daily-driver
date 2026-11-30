@@ -1,19 +1,29 @@
 {
-  "generated_at": "2026-11-30T01:27:40.288Z",
+  "generated_at": "2026-11-30T07:18:33.687Z",
   "account": {
     "id": "17841457616569954",
-    "followers_count": 190,
+    "followers_count": 192,
     "follows_count": 78,
-    "media_count": 151,
+    "media_count": 152,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
     {
+      "id": "17997173184074405",
+      "caption": "Gazole : la vente des stocks stratégiques à prix réduit s'arrête ce soir.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgW2XrhjVp6/",
+      "timestamp": "2026-11-30T07:17:55+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
+    {
       "id": "18126694211293038",
       "caption": "GP du Qatar : Antonelli gagne, Russell piégé par un bloc de polystyrène.",
       "comments_count": 0,
-      "like_count": 1,
+      "like_count": 2,
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgVdBC2jU3E/",
       "timestamp": "2026-11-29T18:16:58+0000",
@@ -23,7 +33,7 @@
       "id": "18105452309540535",
       "caption": "Vente Aguttes : une Porsche 993 Turbo S Gris Vesuvio aux enchères aujourd'hui à Paris.",
       "comments_count": 0,
-      "like_count": 109,
+      "like_count": 113,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgUu_p9BuHV/",
       "timestamp": "2026-11-29T11:35:09+0000",
@@ -43,7 +53,7 @@
       "id": "17973992306961126",
       "caption": "Golf GTI 1976 : la GTI retrouve une boîte manuelle.",
       "comments_count": 29,
-      "like_count": 1309,
+      "like_count": 1323,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgSzVbMBCW_/",
       "timestamp": "2026-11-28T17:34:41+0000",
@@ -143,7 +153,7 @@
       "id": "18102167465100314",
       "caption": "Ford GT41 : la Ford du retour au Mans, 60 ans après la GT40.",
       "comments_count": 13,
-      "like_count": 1831,
+      "like_count": 1837,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgNproxT38V/",
       "timestamp": "2026-11-26T17:34:11+0000",
@@ -233,7 +243,7 @@
       "id": "18158162803523842",
       "caption": "Recharge à 0,09 €/kWh chez Auchan : ce qu'il faut savoir.",
       "comments_count": 0,
-      "like_count": 1,
+      "like_count": 2,
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgKSnOIjquW/",
       "timestamp": "2026-11-25T10:14:34+0000",
@@ -303,7 +313,7 @@
       "id": "18132594283882746",
       "caption": "DGK × Nissan : le drop qui met la Skyline GT-R sur des fringues de skate.",
       "comments_count": 0,
-      "like_count": 28,
+      "like_count": 29,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgIgu6kjolN/",
       "timestamp": "2026-11-24T17:40:04+0000",
@@ -497,16 +507,6 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Df-M_CkAAn3/",
       "timestamp": "2026-11-20T17:34:47+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18018348191972567",
-      "caption": "Le rythme cardiaque des pilotes F1 va s'afficher en direct à la télé.",
-      "comments_count": 0,
-      "like_count": 1,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/Df91BD2GCUT/",
-      "timestamp": "2026-11-20T14:05:04+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
