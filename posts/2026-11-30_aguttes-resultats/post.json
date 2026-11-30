@@ -1,0 +1,70 @@
+{
+  "cover": {
+    "big": "828 K€",
+    "unit": "",
+    "caption": "la 993 Turbo S Gris Vesuvio\npulvérise son estimation"
+  },
+  "photos": [
+    {
+      "candidate": "01",
+      "credit": "Aguttes, via Carfans",
+      "note": "993 quai"
+    },
+    {
+      "candidate": "03",
+      "credit": "Aguttes, via Carfans",
+      "note": "993 Bir-Hakeim"
+    },
+    {
+      "candidate": "07",
+      "credit": "Aguttes, via Carfans",
+      "note": "964 X33"
+    },
+    {
+      "candidate": "17",
+      "credit": "Aguttes, via Carfans",
+      "note": "Impreza STI"
+    }
+  ],
+  "slides": [
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "40% 60%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "45% 60%",
+      "title": "+128 000 €",
+      "text": "Estimée 500 000 à 700 000 €, la 993 Turbo S de 1998 en Gris Vesuvio, l'une des quatre livrées neuves dans cette teinte, est partie à 828 440 € dimanche chez Aguttes."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "45% 60%",
+      "title": "252 704 €",
+      "text": "La 964 Turbo 3.3 Option X33 de 1993 reste dans sa fourchette d'estimation (200 000 à 300 000 €)."
+    },
+    {
+      "photo": 3,
+      "layout": "fit",
+      "focus": "45% 60%",
+      "title": "57 812 €",
+      "text": "L'Impreza WRX STI de 2007 à 8 300 km, estimée 55 000 à 75 000 €. 84 lots au catalogue de cette vente d'automne à l'Espace Champerret."
+    }
+  ],
+  "storyFocus": "40% 60%",
+  "instagram": {
+    "hook": "Vente Aguttes : la Porsche 993 Turbo S Gris Vesuvio vendue 828 440 €.",
+    "credit": "Crédit photos : Aguttes, via Carfans",
+    "sources": [
+      "Aguttes, résultats de la vente « Automobiles de collection | La Vente d'Automne » (29 novembre 2026)",
+      "Carfans, « Porsche 993 Turbo S, 964 Turbo X33, Mangusta : les pépites de la Vente d'Automne d'Aguttes » (novembre 2026)"
+    ],
+    "hashtags": "#Aguttes #Porsche993 #993TurboS #Porsche964 #Encheres #Porsche #AirCooled #DailyDriver",
+    "caption": "Adjugé. La 993 Turbo S de 1998 en Gris Vesuvio, l'une des quatre sorties d'usine dans cette teinte, est partie à 828 440 € dimanche chez Aguttes, bien au-dessus de son estimation haute de 700 000 €.\n\nLa 964 Turbo X33 a trouvé preneur à 252 704 €, l'Impreza STI quasi neuve à 57 812 €.\n\n💬 Trop cher ou bonne affaire ? Dis-le en commentaire.\n🔖 Enregistre, 📩 envoie à un fan de Porsche air-cooled.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  },
+  "slug": "2026-11-30_aguttes-resultats",
+  "status": "auto"
+}
