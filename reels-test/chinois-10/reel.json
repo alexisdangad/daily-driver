@@ -1,0 +1,7 @@
+{"scenes":[
+{"groups":[{"small":[["une",0]],"big":["voiture neuve",1]},{"small":[["sur",3]],"big":["10",4]},{"small":[["vendue",5],["en",6]],"big":["France",7]},{"small":[["ce",8],["mois-ci",9],["est",10]],"big":["chinoise",11]}],"cuts":[["up03",0],["up04",8]]},
+{"groups":[{"small":[["début",0]],"big":["2026",1]},{"small":[["c'était",4],["à",5],["peine",6]],"big":["2,6 %",7]}],"cuts":[["up01",0]]},
+{"groups":[{"big":["BYD",0]},{"small":[["mène",1],["la",2]],"big":["danse",3]},{"small":[["plus",5],["de",6]],"big":["4 300",7]},{"big":["livraisons",11]},{"small":[["en",12],["hausse",13],["de",14]],"big":["+360 %",15]}],"cuts":[["up05",0],["up03",12]]},
+{"groups":[{"small":[["en",0],["face",1]],"big":["Renault",2]},{"small":[["recule",3],["de",4]],"big":["-20 %",5]},{"big":["Volkswagen",8]},{"small":[["de",9]],"big":["-24 %",10]}],"cuts":[["up04",0]]},
+{"groups":[{"small":[["et",0]],"big":["BYD",1]},{"small":[["négocie",2],["déjà",3],["une",4]],"big":["usine",5]},{"small":[["en",6]],"big":["Moselle",7]},{"small":[["ta",8],["prochaine",9],["voiture",10]],"big":["chinoise ?",11]}],"cuts":[["up12",0],["up03",8]]}
+]}
