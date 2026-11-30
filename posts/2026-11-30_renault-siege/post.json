@@ -1,0 +1,53 @@
+{
+  "cover": {
+    "big": "NEWR",
+    "unit": "",
+    "caption": "le nouveau QG de Renault,\nsigné ChartierDalix et BIG"
+  },
+  "photos": [
+    {
+      "candidate": "02",
+      "credit": "Renault Group",
+      "note": "vue aérienne Seine"
+    },
+    {
+      "candidate": "01",
+      "credit": "Renault Group",
+      "note": "campus et Paris"
+    }
+  ],
+  "slides": [
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "50% 55%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "35% 55%",
+      "title": "Deux\nbâtiments",
+      "text": "NewR, 13 étages signés ChartierDalix, avec un jardin suspendu de 1 047 m² au 8e. XWork, 7 étages en forme de X dessinés par le Bjarke Ingels Group, avec un toit-terrasse végétalisé. 40 000 m² au total."
+    },
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "30% 40%",
+      "title": "Retour à\nBillancourt",
+      "text": "Inauguré le 27 novembre au bord de la Seine, à Boulogne-Billancourt, où Renault est né en 1898. 3 600 salariés, jusqu'ici répartis sur cinq sites, réunis sous un seul toit. C'est le quatrième siège de l'histoire du groupe."
+    }
+  ],
+  "storyFocus": "50% 55%",
+  "instagram": {
+    "hook": "Renault inaugure son nouveau siège à Boulogne-Billancourt, signé ChartierDalix et Bjarke Ingels Group.",
+    "credit": "Crédit photos : Renault Group",
+    "sources": [
+      "Renault Group, « Renault Group inaugure son nouveau siège à Boulogne-Billancourt, berceau historique de l'entreprise depuis plus de 125 ans » (27 novembre 2026)",
+      "MotorsActu, « Renault Group inaugure à Boulogne-Billancourt son quatrième siège depuis 1898 » (novembre 2026)"
+    ],
+    "hashtags": "#Renault #RenaultGroup #Architecture #BIG #BjarkeIngels #BoulogneBillancourt #Design #DailyDriver",
+    "caption": "Renault rentre à la maison. Le groupe a inauguré son nouveau campus au bord de la Seine, à Boulogne-Billancourt, là où tout a commencé en 1898.\n\nDeux bâtiments : NewR, 13 étages signés ChartierDalix avec un jardin suspendu, et XWork, en forme de X, dessiné par le Bjarke Ingels Group. 40 000 m², 3 600 salariés réunis, le quatrième siège en 125 ans.\n\n💬 Plus beau siège auto en France ? Dis-le en commentaire.\n🔖 Enregistre, 📩 envoie à un fan d'archi.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  },
+  "slug": "2026-11-30_renault-siege",
+  "status": "auto"
+}
