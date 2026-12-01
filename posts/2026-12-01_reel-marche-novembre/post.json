@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-01_reel-marche-novembre",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-01T18:30:00+01:00",
+  "instagram": {
+    "hook": "La voiture la plus vendue en France en novembre est électrique. Et américaine.",
+    "caption": "Le Tesla Model Y termine n°1 du marché français en novembre avec 8 692 immatriculations, devant la Peugeot 208 et la Citroën C3. L'électrique bat son record à 47,1 % du marché, la nouvelle Twingo entre directement 5e, et les marques chinoises dépassent 11 %.\n\n💬 Le marché a changé : tu suis ? Dis-le en commentaire.\n🔖 Enregistre, 📩 envoie à quelqu'un qui pense que l'électrique ne se vend pas.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Tesla via Automobile Propre, Tesla, Peugeot et Renault via Motor1, Journal du Net",
+    "sources": [
+      "Auto Infos, « Le marché automobile français bondit de 13 % en novembre, porté par Tesla et les marques chinoises » (1er décembre 2026), données PFA",
+      "Best Selling Cars Blog, « France November 2026: BEVs up 106.4% to record 47.1% share, Tesla Model Y #1 » (1er décembre 2026)"
+    ],
+    "hashtags": "#MarcheAuto #TeslaModelY #Twingo #VoitureElectrique #BYD #Peugeot208 #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-01",
+    "note": "API Instagram (Reel)"
+  }
+}
