@@ -1,0 +1,71 @@
+{
+  "cover": {
+    "big": "2028",
+    "unit": "",
+    "caption": "Ford arrête de produire\ndes voitures en Allemagne"
+  },
+  "photos": [
+    {
+      "candidate": "04",
+      "credit": "Ford, via CarExpert",
+      "note": "usine Cologne"
+    },
+    {
+      "candidate": "05",
+      "credit": "Ford, via CarExpert",
+      "note": "Explorer et Capri"
+    },
+    {
+      "candidate": "09",
+      "credit": "Ford, via CarExpert",
+      "note": "Capri Mk2"
+    },
+    {
+      "candidate": "07",
+      "credit": "Ford, via CarExpert",
+      "note": "Taunus"
+    }
+  ],
+  "slides": [
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "50% 55%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "50% 60%",
+      "title": "Explorer\net Capri",
+      "text": "Ford arrêtera la production de voitures à Cologne en juin 2028. Les Explorer et Capri électriques sont concernés, avec au moins 2 300 emplois supprimés. On ne sait pas encore s'ils seront produits ailleurs."
+    },
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "70% 60%",
+      "title": "250 000\npar an",
+      "text": "Ford avait investi plus de 2 milliards de dollars pour en faire un centre de production électrique dimensionné pour 250 000 voitures par an. L'usine n'a jamais atteint ce rythme. Ford invoque les coûts allemands et la concurrence chinoise."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "45% 60%",
+      "title": "Presque\nun siècle",
+      "text": "Taunus, Capri, Granada, Fiesta : Cologne a construit des icônes. Le site reste ouvert pour l'administration, les pièces et le développement, avec environ 5 000 emplois."
+    }
+  ],
+  "storyFocus": "50% 55%",
+  "instagram": {
+    "hook": "Ford va arrêter de produire des voitures en Allemagne : fin de l'usine de Cologne en 2028.",
+    "credit": "Crédit photos : Ford, via CarExpert",
+    "sources": [
+      "electrive, « Ford to end vehicle production in Cologne by 2028 » (1er décembre 2026)",
+      "CarExpert, « Ford to axe Explorer, Capri EVs, close its last German car factory » (1er décembre 2026)",
+      "Auto Express, « Say farewell to the Ford Capri and Explorer! The Cologne plant is closing » (1er décembre 2026)"
+    ],
+    "hashtags": "#Ford #FordExplorer #FordCapri #Cologne #Koln #IndustrieAuto #VoitureElectrique #DailyDriver",
+    "caption": "Fin d'une époque. Ford arrêtera de produire des voitures à Cologne en juin 2028, sa dernière usine automobile en Allemagne. Les Explorer et Capri électriques, au moins 2 300 emplois.\n\nL'usine avait été transformée à coups de 2 milliards de dollars pour produire 250 000 électriques par an. Elle n'a jamais atteint ce rythme. Ford pointe les coûts allemands et la concurrence chinoise.\n\n💬 Qui sera le prochain ? Dis-le en commentaire.\n📩 Envoie à un fan de Capri.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  },
+  "slug": "2026-12-01_ford-cologne",
+  "status": "auto"
+}
