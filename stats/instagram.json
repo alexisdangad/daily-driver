@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-01T11:41:02.350Z",
+  "generated_at": "2026-12-01T15:43:14.683Z",
   "account": {
     "id": "17841457616569954",
     "followers_count": 197,
     "follows_count": 78,
-    "media_count": 157,
+    "media_count": 158,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "18112416955943191",
+      "caption": "Ford va arrêter de produire des voitures en Allemagne : fin de l'usine de Cologne en 2028.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgaU9CDGEjD/",
+      "timestamp": "2026-12-01T15:42:42+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "18145543549660849",
       "caption": "Ce qui change au 1er décembre pour les automobilistes : heures creuses, gazole, LOA, hybrides importés.",
@@ -103,7 +113,7 @@
       "id": "17973992306961126",
       "caption": "Golf GTI 1976 : la GTI retrouve une boîte manuelle.",
       "comments_count": 30,
-      "like_count": 1360,
+      "like_count": 1365,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgSzVbMBCW_/",
       "timestamp": "2026-11-28T17:34:41+0000",
@@ -203,7 +213,7 @@
       "id": "18102167465100314",
       "caption": "Ford GT41 : la Ford du retour au Mans, 60 ans après la GT40.",
       "comments_count": 14,
-      "like_count": 1860,
+      "like_count": 1861,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgNproxT38V/",
       "timestamp": "2026-11-26T17:34:11+0000",
@@ -497,16 +507,6 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgDWjoXj8Zt/",
       "timestamp": "2026-11-22T17:34:38+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "17926844847445392",
-      "caption": "Verstappen gagne à Las Vegas, Gasly 5e : les cinq premiers en trois secondes.",
-      "comments_count": 0,
-      "like_count": 1,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgCfshHF-z6/",
-      "timestamp": "2026-11-22T09:34:48+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
