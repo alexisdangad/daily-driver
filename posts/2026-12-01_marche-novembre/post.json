@@ -1,0 +1,70 @@
+{
+  "cover": {
+    "big": "8 692",
+    "unit": "",
+    "caption": "Model Y : la voiture la plus vendue\nen France en novembre"
+  },
+  "photos": [
+    {
+      "candidate": "02",
+      "credit": "Tesla, via Automobile Propre",
+      "note": "Model Y"
+    },
+    {
+      "candidate": "07",
+      "credit": "Peugeot, via Motor1",
+      "note": "208"
+    },
+    {
+      "candidate": "11",
+      "credit": "Renault, via Motor1",
+      "note": "Twingo"
+    },
+    {
+      "candidate": "15",
+      "credit": "Journal du Net",
+      "note": "BYD"
+    }
+  ],
+  "slides": [
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "50% 60%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "50% 60%",
+      "title": "+13 %",
+      "text": "150 184 voitures neuves immatriculées en novembre selon la PFA (+7,3 % à nombre de jours ouvrés égal). L'électrique bat son record : 47,1 % du marché. Peugeot 208 (6 525) et Citroën C3 (5 458) complètent le podium."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "50% 55%",
+      "title": "Twingo\n5e",
+      "text": "La nouvelle Twingo électrique entre directement 5e (4 577), devant la Renault 5 (4 341). Le groupe Renault recule pourtant de 6 %, Volkswagen de 9,6 %. Tesla bondit de 479 %."
+    },
+    {
+      "photo": 3,
+      "layout": "fit",
+      "focus": "50% 55%",
+      "title": "Chinoises\nà 11,5 %",
+      "text": "BYD dépasserait les 5 300 immatriculations (estimation Best Selling Cars) et MG les 4 000. La catégorie « autres marques », qui regroupe surtout des chinoises, atteint 11,5 % du marché, contre 4 % il y a un an."
+    }
+  ],
+  "storyFocus": "50% 60%",
+  "instagram": {
+    "hook": "Marché auto de novembre : le Tesla Model Y voiture la plus vendue en France, l'électrique à 47 %.",
+    "credit": "Crédit photos : Tesla via Automobile Propre, Peugeot et Renault via Motor1, Journal du Net",
+    "sources": [
+      "Auto Infos, « Le marché automobile français bondit de 13 % en novembre, porté par Tesla et les marques chinoises » (1er décembre 2026), données PFA",
+      "Best Selling Cars Blog, « France November 2026: BEVs up 106.4% to record 47.1% share, Tesla Model Y #1 » (1er décembre 2026)"
+    ],
+    "hashtags": "#MarcheAuto #TeslaModelY #Twingo #Renault5 #Peugeot208 #BYD #VoitureElectrique #DailyDriver",
+    "caption": "Les chiffres officiels de novembre sont tombés. 150 184 voitures neuves, +13 %, et un record pour l'électrique : 47,1 % du marché.\n\nLe Tesla Model Y est la voiture la plus vendue du mois (8 692), devant la Peugeot 208 et la Citroën C3. La nouvelle Twingo entre 5e. Et les marques chinoises confirment ce qu'on annonçait vendredi : plus de 10 % du marché.\n\n💬 Surpris par le Model Y ? Dis-le en commentaire.\n🔖 Enregistre, 📩 envoie à quelqu'un qui pense que l'électrique ne se vend pas.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  },
+  "slug": "2026-12-01_marche-novembre",
+  "status": "auto"
+}
