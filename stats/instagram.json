@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-11-30T23:40:24.398Z",
+  "generated_at": "2026-12-01T07:33:48.540Z",
   "account": {
     "id": "17841457616569954",
-    "followers_count": 194,
+    "followers_count": 196,
     "follows_count": 78,
-    "media_count": 155,
+    "media_count": 156,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "17991047240885857",
+      "caption": "Marché auto de novembre : le Tesla Model Y voiture la plus vendue en France, l'électrique à 47 %.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgZc7EboLZ8/",
+      "timestamp": "2026-12-01T07:33:17+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "18142641397786161",
       "caption": "Une voiture neuve sur dix vendue en France en novembre est chinoise.",
@@ -23,7 +33,7 @@
       "id": "18109268693007557",
       "caption": "Vente Aguttes : la Porsche 993 Turbo S Gris Vesuvio vendue 828 440 €.",
       "comments_count": 0,
-      "like_count": 4,
+      "like_count": 6,
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgXh-FnDcZE/",
       "timestamp": "2026-11-30T13:38:54+0000",
@@ -83,7 +93,7 @@
       "id": "17973992306961126",
       "caption": "Golf GTI 1976 : la GTI retrouve une boîte manuelle.",
       "comments_count": 30,
-      "like_count": 1353,
+      "like_count": 1357,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgSzVbMBCW_/",
       "timestamp": "2026-11-28T17:34:41+0000",
@@ -183,7 +193,7 @@
       "id": "18102167465100314",
       "caption": "Ford GT41 : la Ford du retour au Mans, 60 ans après la GT40.",
       "comments_count": 14,
-      "like_count": 1851,
+      "like_count": 1856,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgNproxT38V/",
       "timestamp": "2026-11-26T17:34:11+0000",
@@ -343,7 +353,7 @@
       "id": "18132594283882746",
       "caption": "DGK × Nissan : le drop qui met la Skyline GT-R sur des fringues de skate.",
       "comments_count": 0,
-      "like_count": 29,
+      "like_count": 30,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgIgu6kjolN/",
       "timestamp": "2026-11-24T17:40:04+0000",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgAxx0kjcGb/",
       "timestamp": "2026-11-21T17:34:30+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18377387164241079",
-      "caption": "La vraie star du Grand Prix de Las Vegas ne roule pas : le Sphere.",
-      "comments_count": 0,
-      "like_count": 41,
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgAIkqviU-0/",
-      "timestamp": "2026-11-21T11:35:21+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
