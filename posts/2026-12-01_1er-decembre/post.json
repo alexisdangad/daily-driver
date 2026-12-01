@@ -1,0 +1,66 @@
+{
+  "cover": {
+    "big": "1/12",
+    "unit": "",
+    "caption": "ce qui change pour toi\nqui roules"
+  },
+  "photos": [
+    {
+      "candidate": "07",
+      "credit": "Caradisiac",
+      "note": "308 route"
+    },
+    {
+      "candidate": "09",
+      "credit": "Engin Akyurt / Pexels",
+      "note": "pistolet"
+    },
+    {
+      "candidate": "10",
+      "credit": "Blog Moteur",
+      "note": "station"
+    }
+  ],
+  "slides": [
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "55% 60%"
+    },
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "70% 55%",
+      "title": "Heures\ncreuses",
+      "text": "Environ 9,3 millions de foyers vont voir leurs heures creuses bouger, à une date propre à chaque logement, jusqu'à fin octobre 2027. Toujours 8 h par jour, dont au moins 5 la nuit. Tu recharges à heure fixe ? Reprogramme ta borne quand ton fournisseur te prévient."
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "45% 50%",
+      "title": "Gazole",
+      "text": "La vente des stocks stratégiques à prix coûtant s'est arrêtée hier soir, sauf nouvelle décision. Le décret permettrait de continuer jusqu'au 31 janvier. Les écarts entre stations dépassent 60 centimes le litre : compare."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "55% 55%",
+      "title": "LOA et\nhybrides",
+      "text": "LOA : tu peux maintenant racheter ta voiture avant la fin du contrat, sans accord du loueur ni pénalité. Et l'UE plafonne jusqu'au 18 juin 2027 les importations d'hybrides construites hors UE (Clio hybride de Turquie, Jogger hybride du Maroc…)."
+    }
+  ],
+  "storyFocus": "55% 60%",
+  "instagram": {
+    "hook": "Ce qui change au 1er décembre pour les automobilistes : heures creuses, gazole, LOA, hybrides importés.",
+    "credit": "Crédit photos : Caradisiac, Engin Akyurt / Pexels, Blog Moteur",
+    "sources": [
+      "Caradisiac, « Recharge électrique, quotas hybrides, réforme de la LOA : tout ce qui change au 1er décembre pour les automobilistes » (1er décembre 2026)",
+      "JeChange, « Ce qui change au 1er décembre : gaz +5,8 %, Smic +1,6 %, heures creuses déplacées, gazole » (30 novembre 2026)",
+      "Automobile Propre, « Pourquoi recharger sa voiture électrique en heures creuses risque de devenir pénible » (27 octobre 2026)"
+    ],
+    "hashtags": "#Automobilistes #HeuresCreuses #VoitureElectrique #Gazole #LOA #Hybride #CeQuiChange #DailyDriver",
+    "caption": "Ce qui change ce mois-ci quand tu roules.\n\n⚡ Heures creuses : 9,3 millions de foyers vont voir leurs créneaux bouger d'ici fin 2027. Si tu recharges à heure fixe, reprogramme ta borne.\n⛽ Gazole : fin de la vente des stocks stratégiques à prix coûtant, sauf nouvelle décision.\n📝 LOA : rachat anticipé possible à tout moment, sans pénalité.\n🚗 Hybrides : l'UE plafonne les importations hors UE jusqu'en juin.\n\n🔖 Enregistre, 📩 envoie à quelqu'un qui roule en électrique.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  },
+  "slug": "2026-12-01_1er-decembre",
+  "status": "auto"
+}
