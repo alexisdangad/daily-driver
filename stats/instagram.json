@@ -1,19 +1,29 @@
 {
-  "generated_at": "2026-12-01T15:43:14.683Z",
+  "generated_at": "2026-12-02T11:17:18.434Z",
   "account": {
     "id": "17841457616569954",
-    "followers_count": 197,
+    "followers_count": 199,
     "follows_count": 78,
-    "media_count": 158,
+    "media_count": 159,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
     {
+      "id": "18034416896683859",
+      "caption": "La voiture la plus vendue en France en novembre est électrique. Et américaine.",
+      "comments_count": 1,
+      "like_count": 1,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgahw3-tKtN/",
+      "timestamp": "2026-12-01T17:35:07+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
+    {
       "id": "18112416955943191",
       "caption": "Ford va arrêter de produire des voitures en Allemagne : fin de l'usine de Cologne en 2028.",
       "comments_count": 0,
-      "like_count": 0,
+      "like_count": 1,
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgaU9CDGEjD/",
       "timestamp": "2026-12-01T15:42:42+0000",
@@ -23,7 +33,7 @@
       "id": "18145543549660849",
       "caption": "Ce qui change au 1er décembre pour les automobilistes : heures creuses, gazole, LOA, hybrides importés.",
       "comments_count": 0,
-      "like_count": 0,
+      "like_count": 1,
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgZ5NLJDWat/",
       "timestamp": "2026-12-01T11:40:25+0000",
@@ -33,7 +43,7 @@
       "id": "17991047240885857",
       "caption": "Marché auto de novembre : le Tesla Model Y voiture la plus vendue en France, l'électrique à 47 %.",
       "comments_count": 0,
-      "like_count": 0,
+      "like_count": 1,
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgZc7EboLZ8/",
       "timestamp": "2026-12-01T07:33:17+0000",
@@ -93,7 +103,7 @@
       "id": "18105452309540535",
       "caption": "Vente Aguttes : une Porsche 993 Turbo S Gris Vesuvio aux enchères aujourd'hui à Paris.",
       "comments_count": 0,
-      "like_count": 118,
+      "like_count": 119,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgUu_p9BuHV/",
       "timestamp": "2026-11-29T11:35:09+0000",
@@ -113,7 +123,7 @@
       "id": "17973992306961126",
       "caption": "Golf GTI 1976 : la GTI retrouve une boîte manuelle.",
       "comments_count": 30,
-      "like_count": 1365,
+      "like_count": 1390,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgSzVbMBCW_/",
       "timestamp": "2026-11-28T17:34:41+0000",
@@ -213,7 +223,7 @@
       "id": "18102167465100314",
       "caption": "Ford GT41 : la Ford du retour au Mans, 60 ans après la GT40.",
       "comments_count": 14,
-      "like_count": 1861,
+      "like_count": 1878,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgNproxT38V/",
       "timestamp": "2026-11-26T17:34:11+0000",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgFSUbwl8Tl/",
       "timestamp": "2026-11-23T11:35:48+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "17872369896658717",
-      "caption": "Las Vegas a un roi, et ce n'est pas le champion du monde.",
-      "comments_count": 0,
-      "like_count": 67,
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgDWjoXj8Zt/",
-      "timestamp": "2026-11-22T17:34:38+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
