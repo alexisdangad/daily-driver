@@ -1,0 +1,71 @@
+{
+  "cover": {
+    "big": "EURO 7",
+    "unit": "",
+    "caption": "la nouvelle norme est là :\nta voiture est-elle concernée ?"
+  },
+  "photos": [
+    {
+      "candidate": "02",
+      "credit": "Khunkorn Laowisit / Pexels, via Mondial de l'Auto",
+      "note": "échappement"
+    },
+    {
+      "candidate": "04",
+      "credit": "Mondial de l'Auto",
+      "note": "Audi RS"
+    },
+    {
+      "candidate": "03",
+      "credit": "Renault, via Mondial de l'Auto",
+      "note": "Twingo recharge"
+    },
+    {
+      "candidate": "09",
+      "credit": "L'Automobiliste",
+      "note": "Golf GTE recharge"
+    }
+  ],
+  "slides": [
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "50% 55%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "55% 60%",
+      "title": "Depuis le\n29 novembre",
+      "text": "Les nouveaux modèles homologués doivent respecter Euro 7. Toutes les voitures neuves vendues y passeront le 29 novembre 2027. Les voitures déjà en circulation ne sont pas concernées."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "55% 50%",
+      "title": "Les freins\naussi",
+      "text": "Première norme à limiter les particules de freins : 7 mg/km pour l'essence, le diesel et les hybrides, 3 mg/km pour les électriques. Les pneus suivront à partir de juillet 2028. À l'échappement, les plafonds d'Euro 6 sont conservés."
+    },
+    {
+      "photo": 3,
+      "layout": "fit",
+      "focus": "50% 55%",
+      "title": "Batterie\ngarantie",
+      "text": "Les batteries des électriques et des hybrides rechargeables doivent garder au moins 80 % de leur capacité à 5 ans ou 100 000 km, puis 72 % à 8 ans ou 160 000 km. Chaque voiture aura aussi un passeport environnemental."
+    }
+  ],
+  "storyFocus": "50% 55%",
+  "instagram": {
+    "hook": "Norme Euro 7 : ce qui change depuis le 29 novembre (et pourquoi ta voiture actuelle n'est pas concernée).",
+    "credit": "Crédit photos : Khunkorn Laowisit / Pexels, Renault et Mondial de l'Auto, L'Automobiliste",
+    "sources": [
+      "Roole Media, « Norme Euro 7 : ce qui change pour les voitures neuves dès le 29 novembre 2026 » (novembre 2026)",
+      "L'Automobiliste, « Norme Euro 7 : de nouvelles règles dès fin novembre, votre voiture est-elle impactée ? » (14 novembre 2026)",
+      "Mondial de l'Auto, « Norme Euro 7 : calendrier, règles et voitures concernées » (2026)"
+    ],
+    "hashtags": "#Euro7 #NormeEuro7 #VoitureElectrique #Pollution #Batterie #Automobilistes #DailyDriver",
+    "caption": "Euro 7 est en vigueur depuis le 29 novembre. Ce qu'il faut retenir :\n\n✅ Ta voiture actuelle n'est pas concernée.\n🆕 Les nouveaux modèles doivent la respecter dès maintenant, toutes les voitures neuves au 29 novembre 2027.\n🛑 Première limite sur les particules de freins, même pour les électriques. Les pneus suivront en 2028.\n🔋 Batteries : au moins 80 % de capacité à 5 ans ou 100 000 km.\n\n🔖 Enregistre, 📩 envoie à quelqu'un qui pense devoir changer de voiture.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  },
+  "slug": "2026-12-02_euro-7",
+  "status": "auto"
+}
