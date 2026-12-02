@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-02_reel-ford-cologne",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-02T18:30:00+01:00",
+  "instagram": {
+    "hook": "Après presque cent ans, Ford arrête de construire des voitures en Allemagne.",
+    "caption": "Ford fermera les lignes de son usine de Cologne en juin 2028, sa dernière usine automobile en Allemagne. Fin des Explorer et Capri électriques, au moins 2 300 emplois supprimés.\n\nC'est là que sont nées la Taunus, la Granada, la Capri et la Puma. Ford accuse les coûts allemands et la concurrence chinoise.\n\n💬 Qui sera le prochain ? Dis-le en commentaire.\n📩 Envoie à un fan de Capri.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Ford, via CarExpert et Auto Express",
+    "sources": [
+      "electrive, « Ford to end vehicle production in Cologne by 2028 » (1er décembre 2026)",
+      "CarExpert, « Ford to axe Explorer, Capri EVs, close its last German car factory » (1er décembre 2026)",
+      "Auto Express, « Say farewell to the Ford Capri and Explorer! The Cologne plant is closing » (1er décembre 2026)"
+    ],
+    "hashtags": "#Ford #FordCapri #FordExplorer #Cologne #FordTaunus #FordPuma #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-02",
+    "note": "API Instagram (Reel)"
+  }
+}
