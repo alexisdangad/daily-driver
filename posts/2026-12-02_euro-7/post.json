@@ -7,7 +7,7 @@
   "photos": [
     {
       "candidate": "02",
-      "credit": "Khunkorn Laowisit / Pexels, via Mondial de l'Auto",
+      "credit": "Pexels",
       "note": "échappement"
     },
     {
@@ -50,8 +50,8 @@
       "photo": 3,
       "layout": "fit",
       "focus": "50% 55%",
-      "title": "Batterie\ngarantie",
-      "text": "Les batteries des électriques et des hybrides rechargeables doivent garder au moins 80 % de leur capacité à 5 ans ou 100 000 km, puis 72 % à 8 ans ou 160 000 km. Chaque voiture aura aussi un passeport environnemental."
+      "title": "Batterie\nsous contrôle",
+      "text": "Les batteries des électriques et des hybrides rechargeables doivent garder au moins 80 % de leur capacité à 5 ans ou 100 000 km, puis 72 % à 8 ans ou 160 000 km. Ce n'est pas une garantie constructeur. Chaque voiture aura aussi un passeport environnemental."
     }
   ],
   "storyFocus": "50% 55%",
