@@ -1,0 +1,7 @@
+{"scenes":[
+{"groups":[{"small":[["après",0],["presque",1]],"big":["100 ans",2]},{"big":["Ford",4]},{"small":[["arrête",5],["de",6]],"big":["construire",7]},{"small":[["des",8]],"big":["voitures",9]},{"small":[["en",10]],"big":["Allemagne",11]}],"cuts":[["up04",0],["up07",4]]},
+{"groups":[{"small":[["l'usine",0],["de",1]],"big":["Cologne",2]},{"small":[["fermera",3],["ses",4]],"big":["lignes",5]},{"small":[["en",6]],"big":["juin 2028",7]}],"cuts":[["up03",0]]},
+{"groups":[{"small":[["fin",0],["de",1]],"big":["l'Explorer",2]},{"small":[["et",3],["de",4],["la",5]],"big":["Capri",6]},{"big":["électriques",7]},{"small":[["et",8],["au",9],["moins",10]],"big":["2 300",11]},{"big":["emplois",15]},{"big":["supprimés",16]}],"cuts":[["up06",0],["up02",3],["up05",8]]},
+{"groups":[{"small":[["c'est",0],["là",1],["que",2],["sont",3]],"big":["nées",4]},{"small":[["la",5]],"big":["Taunus",6]},{"small":[["la",7]],"big":["Granada",8]},{"small":[["la",9]],"big":["Capri",10]},{"small":[["et",11],["la",12]],"big":["Puma",13]}],"cuts":[["up07",0],["up08",7],["up09",9],["up10",11]]},
+{"groups":[{"big":["Ford",0]},{"big":["accuse",1]},{"small":[["les",2]],"big":["coûts allemands",3]},{"small":[["et",5],["la",6]],"big":["concurrence chinoise",7]},{"big":["qui sera le prochain ?",9]}],"cuts":[["up01",0],["up04",9]]}
+]}
