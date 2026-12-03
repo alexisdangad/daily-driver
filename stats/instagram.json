@@ -1,19 +1,29 @@
 {
-  "generated_at": "2026-12-02T20:27:23.028Z",
+  "generated_at": "2026-12-03T11:39:50.189Z",
   "account": {
     "id": "17841457616569954",
     "followers_count": 199,
     "follows_count": 78,
-    "media_count": 161,
+    "media_count": 162,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
     {
-      "id": "18118376786331757",
-      "caption": "Après presque cent ans, Ford arrête de construire des voitures en Allemagne.",
+      "id": "18111253862574674",
+      "caption": "Finale F1 à Abu Dhabi : Antonelli peut égaler le record de Hamilton chez Mercedes.",
       "comments_count": 0,
       "like_count": 0,
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgfCrKajXnv/",
+      "timestamp": "2026-12-03T11:39:21+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
+    {
+      "id": "18118376786331757",
+      "caption": "Après presque cent ans, Ford arrête de construire des voitures en Allemagne.",
+      "comments_count": 1,
+      "like_count": 1,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgdaO2ZJNSu/",
       "timestamp": "2026-12-02T20:26:59+0000",
@@ -143,7 +153,7 @@
       "id": "17973992306961126",
       "caption": "Golf GTI 1976 : la GTI retrouve une boîte manuelle.",
       "comments_count": 30,
-      "like_count": 1401,
+      "like_count": 1412,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgSzVbMBCW_/",
       "timestamp": "2026-11-28T17:34:41+0000",
@@ -243,7 +253,7 @@
       "id": "18102167465100314",
       "caption": "Ford GT41 : la Ford du retour au Mans, 60 ans après la GT40.",
       "comments_count": 14,
-      "like_count": 1883,
+      "like_count": 1886,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgNproxT38V/",
       "timestamp": "2026-11-26T17:34:11+0000",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgGF3XbCRTv/",
       "timestamp": "2026-11-23T19:06:13+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "17955853794315375",
-      "caption": "Ferrari ressort le nom Challenge Stradale, et cette fois sans hybride.",
-      "comments_count": 0,
-      "like_count": 8,
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgF7CKuDF9S/",
-      "timestamp": "2026-11-23T17:31:50+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
