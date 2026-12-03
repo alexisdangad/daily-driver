@@ -1,0 +1,32 @@
+{
+ "slug": "2026-12-03_boxster-electrique",
+ "status": "auto",
+ "cover": {"big": "718", "unit": "", "caption": "Boxster électrique :\nle premier croquis officiel"},
+ "photos": [
+  {"candidate": "04", "credit": "Porsche", "note": "croquis officiel"},
+  {"candidate": "07", "credit": "Porsche", "note": "prototypes tunnel"},
+  {"candidate": "14", "credit": "Porsche", "note": "prototype piste"},
+  {"candidate": "03", "credit": "Porsche", "note": "Boxster 986"},
+  {"candidate": "15", "credit": "Porsche", "note": "arrière prototype"}
+ ],
+ "slides": [
+  {"photo": 0, "layout": "fit", "focus": "60% 55%"},
+  {"photo": 1, "layout": "fit", "focus": "45% 60%", "title": "Le dessin\nest sorti", "text": "Porsche montre enfin son Boxster 100 % électrique. Phares quatre points façon Taycan, plus d'entrées d'air latérales, ligne de porte inspirée de la 918 Spyder."},
+  {"photo": 2, "layout": "fit", "focus": "50% 60%", "title": "Batterie\nderrière vous", "text": "Plateforme E-Core : la batterie 800 V se loge derrière les sièges, là où était le moteur. Position de conduite basse, équilibre de moteur central. Moins de 3 s de 0 à 100 km/h pour la plus puissante."},
+  {"photo": 3, "layout": "fit", "focus": "50% 55%", "title": "30 ans\naprès la 986", "text": "Le premier Boxster est sorti en 1996. Porsche fête l'anniversaire avec une série vidéo en quatre épisodes, jusqu'au 20 décembre."},
+  {"photo": 4, "layout": "fit", "focus": "50% 55%", "title": "Début\n2027", "text": "Présentation au premier trimestre 2027, production à Zuffenhausen. Plus de 350 prototypes ont déjà roulé 4 millions de km."}
+ ],
+ "storyFocus": "60% 55%",
+ "instagram": {
+  "hook": "Le Boxster électrique sort du bois : premier croquis officiel signé Porsche.",
+  "credit": "Crédit photos : Porsche",
+  "sources": [
+   "Porsche Newsroom, « Boxster Christmas Special: 30 years of driving pleasure and a look into the future » (décembre 2026)",
+   "Porsche Newsroom, « Development of first all-electric 718 Boxster reaches the home straight » (2026)",
+   "CarScoops, « Porsche 718 Boxster EV Unmasked In Official Design Sketch » (2 décembre 2026)",
+   "Motor Illustrated, « Porsche Reveals First Sketch of the Electric Boxster » (3 décembre 2026)"
+  ],
+  "hashtags": "#Porsche #Boxster #Porsche718 #718Boxster #PorscheDesign #EV #Zuffenhausen #DailyDriver",
+  "caption": "La 718 électrique a enfin un visage. Porsche publie le premier croquis officiel du Boxster 100 % électrique, 30 ans après la 986.\n\nPhares quatre points façon Taycan, plus d'entrées d'air, batterie 800 V logée derrière les sièges pour garder l'équilibre d'un moteur central. Moins de 3 secondes de 0 à 100 km/h pour la version la plus puissante, et un système qui simule les passages de rapports.\n\nPrésentation au premier trimestre 2027, production à Zuffenhausen.\n\n💬 Boxster électrique : oui ou non ? Dis-le en commentaire.\n📩 Envoie à ton pote qui roule en 718.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+ }
+}
