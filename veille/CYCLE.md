@@ -56,3 +56,10 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 
 - 27/11 : BYD × usine Ineos Hambach (annoncé le 24/11) vu avec 3 jours de retard. Ajouter aux requêtes : « usine France constructeur », « rachat usine », Ineos.
 - 28/11 : VW ID. Polo GTI Clubsport Concept (annoncé le 20/11) raté. Ajouter la newsroom VW (volkswagen-newsroom.com/en/press-releases) à la liste quotidienne.
+
+## 03/12 — bilan et pistes
+- Publié : preview F1 Abu Dhabi 12h37, Stellantis arrêts 13h43, Boxster électrique 15h46, Reel Euro 7 18h35, 917K McQueen 19h24.
+- À suivre : RM Sotheby's Abu Dhabi le 9/12 (T.50 5,5-6 M$, LaFerrari, Monza SP2 Tailor Made, Valkyrie, McLaren MCL41 F1 2027) — source Magneto ; carrousel le 7 ou 8/12, résultats le 10/12.
+- Porsche Boxster : épisodes vidéo 30 ans les 6, 13, 20/12.
+- 917K McQueen : vente Mecum Kissimmee 16/01/2027 → résultat à couvrir.
+- Nissan Skyline nouvelle génération annoncée pour décembre : surveiller.
