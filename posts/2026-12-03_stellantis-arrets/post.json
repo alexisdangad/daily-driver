@@ -1,26 +1,61 @@
 {
- "slug": "2026-12-03_stellantis-arrets",
- "status": "auto",
- "cover": {"big": "3", "unit": "", "caption": "usines Stellantis à l'arrêt\nen France ce mois-ci"},
- "photos": [
-  {"candidate": "02", "credit": "DR, via Motorsactu", "note": "panneau Sochaux"},
-  {"candidate": "01", "credit": "Stellantis, via Journal de l'Automobile", "note": "chaîne Sochaux"}
- ],
- "slides": [
-  {"photo": 0, "layout": "fit", "focus": "40% 50%"},
-  {"photo": 1, "layout": "fit", "focus": "40% 50%", "title": "Sochaux\ndès aujourd'hui", "text": "L'usine des Peugeot 3008 et 5008 s'arrête les 3, 4, 7 et 8 décembre. Puis fermeture du 18 décembre au 11 janvier."},
-  {"photo": 1, "layout": "fit", "focus": "75% 50%", "title": "Mulhouse\net Rennes", "text": "Mulhouse (308 et 408) s'arrête les 4, 7 et 8 décembre, puis du 18 décembre au 12 janvier. Rennes (C5 Aircross) ferme du 18 décembre au 5 janvier, reprise encore à négocier."},
-  {"photo": 0, "layout": "fit", "focus": "70% 50%", "title": "Pourquoi", "text": "Stellantis invoque un marché européen difficile, une concurrence nouvelle et agressive, et la géopolitique. La CGT juge les mesures « inacceptables »."}
- ],
- "storyFocus": "40% 50%",
- "instagram": {
-  "hook": "Sochaux, Mulhouse, Rennes : Stellantis met ses usines françaises à l'arrêt en décembre.",
-  "credit": "Crédit photos : Stellantis, via Journal de l'Automobile ; DR, via Motorsactu",
-  "sources": [
-   "Journal de l'Automobile, « Stellantis annonce des arrêts de production pour ses usines de Sochaux, Mulhouse et Rennes » (26 novembre 2026)",
-   "Motorsactu, « Stellantis : chômage technique à Sochaux, Mulhouse et Rennes en décembre et janvier » (novembre 2026)"
+  "slug": "2026-12-03_stellantis-arrets",
+  "status": "auto",
+  "cover": {
+    "big": "3",
+    "unit": "",
+    "caption": "usines Stellantis à l'arrêt\nen France ce mois-ci"
+  },
+  "photos": [
+    {
+      "candidate": "02",
+      "credit": "DR, via Motorsactu",
+      "note": "panneau Sochaux"
+    },
+    {
+      "candidate": "01",
+      "credit": "Stellantis, via Journal de l'Automobile",
+      "note": "chaîne Sochaux"
+    }
   ],
-  "hashtags": "#Stellantis #Peugeot #Citroen #Sochaux #Mulhouse #Rennes #Peugeot3008 #IndustrieAuto #DailyDriver",
-  "caption": "Les chaînes s'arrêtent dès aujourd'hui à Sochaux. Stellantis coupe la production dans trois de ses usines françaises en décembre.\n\nSochaux (3008, 5008) : arrêts les 3, 4, 7 et 8 décembre, puis fermeture du 18 décembre au 11 janvier. Mulhouse (308, 408) : 4, 7 et 8 décembre, puis reprise repoussée au 12 janvier. Rennes (C5 Aircross) : fermeture du 18 décembre au 5 janvier.\n\nLe groupe parle d'un marché européen difficile et d'une concurrence agressive. La CGT dénonce des mesures « inacceptables ».\n\n💬 Signe de crise ou simple ajustement ? Dis-le en commentaire.\n📩 Envoie à ton pote de Sochaux ou de Mulhouse.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
- }
+  "slides": [
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "40% 50%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "40% 50%",
+      "title": "Sochaux\ndès aujourd'hui",
+      "text": "L'usine des Peugeot 3008 et 5008 s'arrête les 3, 4, 7 et 8 décembre. Puis fermeture du 18 décembre au 11 janvier."
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "75% 50%",
+      "title": "Mulhouse\net Rennes",
+      "text": "Mulhouse (308 et 408) s'arrête les 4, 7 et 8 décembre, puis du 18 décembre au 12 janvier. Rennes (C5 Aircross) ferme du 18 décembre au 5 janvier, reprise encore à négocier."
+    },
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "70% 50%",
+      "title": "Pourquoi",
+      "text": "Stellantis invoque un marché européen difficile, une concurrence nouvelle et agressive, et la géopolitique. La CGT juge les mesures « inacceptables »."
+    }
+  ],
+  "storyFocus": "40% 50%",
+  "instagram": {
+    "hook": "Sochaux, Mulhouse, Rennes : Stellantis met ses usines françaises à l'arrêt en décembre.",
+    "credit": "Crédit photos : Stellantis, via Journal de l'Automobile ; DR, via Motorsactu",
+    "sources": [
+      "Journal de l'Automobile, « Stellantis annonce des arrêts de production pour ses usines de Sochaux, Mulhouse et Rennes » (26 novembre 2026)",
+      "Motorsactu, « Stellantis : chômage technique à Sochaux, Mulhouse et Rennes en décembre et janvier » (novembre 2026)"
+    ],
+    "hashtags": "#Stellantis #Peugeot #Citroen #Sochaux #Mulhouse #Rennes #Peugeot3008 #IndustrieAuto #DailyDriver",
+    "caption": "Les chaînes s'arrêtent dès aujourd'hui à Sochaux. Stellantis coupe la production dans trois de ses usines françaises en décembre.\n\nSochaux (3008, 5008) : arrêts les 3, 4, 7 et 8 décembre, puis fermeture du 18 décembre au 11 janvier. Mulhouse (308, 408) : 4, 7 et 8 décembre, puis reprise repoussée au 12 janvier. Rennes (C5 Aircross) : fermeture du 18 décembre au 5 janvier.\n\nLe groupe parle d'un marché européen difficile et d'une concurrence agressive. La CGT dénonce des mesures « inacceptables ».\n\n💬 Signe de crise ou simple ajustement ? Dis-le en commentaire.\n📩 Envoie à ton pote de Sochaux ou de Mulhouse.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  },
+  "publish_at": "2026-12-03T13:41:16+01:00"
 }
