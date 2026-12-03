@@ -1,83 +1,84 @@
 {
- "slug": "2026-12-03_917k-mcqueen",
- "status": "auto",
- "cover": {
-  "big": "25",
-  "unit": "M$",
-  "caption": "n'ont pas suffi en 2025. La 917K\nde « Le Mans » repasse aux enchères"
- },
- "photos": [
-  {
-   "candidate": "01",
-   "credit": "Mecum Auctions, via Motor1",
-   "note": "3/4 avant"
+  "slug": "2026-12-03_917k-mcqueen",
+  "status": "auto",
+  "cover": {
+    "big": "25",
+    "unit": "M$",
+    "caption": "n'ont pas suffi en 2025. La 917K\nde « Le Mans » repasse aux enchères"
   },
-  {
-   "candidate": "11",
-   "credit": "Mecum Auctions, via CarExpert",
-   "note": "sur piste"
-  },
-  {
-   "candidate": "04",
-   "credit": "Mecum Auctions, via Motor1",
-   "note": "autographe"
-  },
-  {
-   "candidate": "13",
-   "credit": "Mecum Auctions, via CarExpert",
-   "note": "flat-12"
-  },
-  {
-   "candidate": "14",
-   "credit": "Mecum Auctions, via CarExpert",
-   "note": "profil"
-  }
- ],
- "slides": [
-  {
-   "photo": 0,
-   "layout": "fit",
-   "focus": "50% 60%"
-  },
-  {
-   "photo": 1,
-   "layout": "fit",
-   "focus": "50% 60%",
-   "title": "La voiture\ndu film",
-   "text": "Châssis 917-022. Achetée neuve en 1970 par Solar Productions, la société de Steve McQueen. C'est la Gulf n°20 de Michael Delaney dans « Le Mans », sorti en 1971."
-  },
-  {
-   "photo": 2,
-   "layout": "fit",
-   "focus": "55% 50%",
-   "title": "Signée\nMcQueen",
-   "text": "Après le tournage, elle court en championnat du monde 1971 avec l'équipe Joest. Puis Brian Redman, Richard Attwood, Jerry Seinfeld dès 2001, et la famille Mecum en 2025."
-  },
-  {
-   "photo": 3,
-   "layout": "fit",
-   "focus": "50% 50%",
-   "title": "Flat-12\nd'origine",
-   "text": "4,5 litres refroidi par air, 580 ch à 8 400 tr/min, boîte manuelle à quatre rapports. Le moteur est celui d'origine, restauration terminée en 2024."
-  },
-  {
-   "photo": 4,
-   "layout": "fit",
-   "focus": "50% 60%",
-   "title": "16 janvier\n2027",
-   "text": "Retour chez Mecum à Kissimmee, en Floride. En janvier 2025, les enchères s'étaient arrêtées à 25 millions de dollars, sous le prix de réserve. Aucune estimation publiée."
-  }
- ],
- "storyFocus": "50% 60%",
- "instagram": {
-  "hook": "La Porsche 917K de Steve McQueen dans « Le Mans » repasse aux enchères le 16 janvier.",
-  "credit": "Crédit photos : Mecum Auctions, via Motor1 et CarExpert",
-  "sources": [
-   "Motor1, « Steve McQueen's Porsche 917K heads back to auction » (30 novembre 2026)",
-   "CarExpert, « Seinfeld-owned Porsche 917K from Steve McQueen's Le Mans heads to auction » (novembre 2026)",
-   "TimesLIVE, « Steve McQueen's Le Mans Porsche 917K to go under the hammer » (30 novembre 2026)"
+  "photos": [
+    {
+      "candidate": "01",
+      "credit": "Mecum Auctions, via Motor1",
+      "note": "3/4 avant"
+    },
+    {
+      "candidate": "11",
+      "credit": "Mecum Auctions, via CarExpert",
+      "note": "sur piste"
+    },
+    {
+      "candidate": "04",
+      "credit": "Mecum Auctions, via Motor1",
+      "note": "autographe"
+    },
+    {
+      "candidate": "13",
+      "credit": "Mecum Auctions, via CarExpert",
+      "note": "flat-12"
+    },
+    {
+      "candidate": "14",
+      "credit": "Mecum Auctions, via CarExpert",
+      "note": "profil"
+    }
   ],
-  "hashtags": "#Porsche917 #Porsche #SteveMcQueen #LeMans #Gulf #Mecum #Kissimmee #ClassicCars #DailyDriver",
-  "caption": "25 millions de dollars n'avaient pas suffi. La Porsche 917K Gulf n°20 du film « Le Mans » revient chez Mecum à Kissimmee le 16 janvier 2027.\n\nChâssis 917-022, achetée neuve en 1970 par la société de Steve McQueen, puis passée par Joest, Redman, Attwood, Jerry Seinfeld et enfin la famille Mecum. Flat-12 4,5 litres d'origine, 580 ch. En janvier 2025, les enchères s'étaient arrêtées à 25 millions, sous le prix de réserve. Cette fois, aucune estimation publiée.\n\n💬 Elle dépasse les 25 millions ? Pronostic en commentaire.\n📩 Envoie à ton pote fan de Gulf.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
- }
+  "slides": [
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "50% 60%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "50% 60%",
+      "title": "La voiture\ndu film",
+      "text": "Châssis 917-022. Achetée neuve en 1970 par Solar Productions, la société de Steve McQueen. C'est la Gulf n°20 de Michael Delaney dans « Le Mans », sorti en 1971."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "55% 50%",
+      "title": "Signée\nMcQueen",
+      "text": "Après le tournage, elle court en championnat du monde 1971 avec l'équipe Joest. Puis Brian Redman, Richard Attwood, Jerry Seinfeld dès 2001, et la famille Mecum en 2025."
+    },
+    {
+      "photo": 3,
+      "layout": "fit",
+      "focus": "50% 50%",
+      "title": "Flat-12\nd'origine",
+      "text": "4,5 litres refroidi par air, 580 ch à 8 400 tr/min, boîte manuelle à quatre rapports. Le moteur est celui d'origine, restauration terminée en 2024."
+    },
+    {
+      "photo": 4,
+      "layout": "fit",
+      "focus": "50% 60%",
+      "title": "16 janvier\n2027",
+      "text": "Retour chez Mecum à Kissimmee, en Floride. En janvier 2025, les enchères s'étaient arrêtées à 25 millions de dollars, sous le prix de réserve. Aucune estimation publiée."
+    }
+  ],
+  "storyFocus": "50% 60%",
+  "instagram": {
+    "hook": "La Porsche 917K de Steve McQueen dans « Le Mans » repasse aux enchères le 16 janvier.",
+    "credit": "Crédit photos : Mecum Auctions, via Motor1 et CarExpert",
+    "sources": [
+      "Motor1, « Steve McQueen's Porsche 917K heads back to auction » (30 novembre 2026)",
+      "CarExpert, « Seinfeld-owned Porsche 917K from Steve McQueen's Le Mans heads to auction » (novembre 2026)",
+      "TimesLIVE, « Steve McQueen's Le Mans Porsche 917K to go under the hammer » (30 novembre 2026)"
+    ],
+    "hashtags": "#Porsche917 #Porsche #SteveMcQueen #LeMans #Gulf #Mecum #Kissimmee #ClassicCars #DailyDriver",
+    "caption": "25 millions de dollars n'avaient pas suffi. La Porsche 917K Gulf n°20 du film « Le Mans » revient chez Mecum à Kissimmee le 16 janvier 2027.\n\nChâssis 917-022, achetée neuve en 1970 par la société de Steve McQueen, puis passée par Joest, Redman, Attwood, Jerry Seinfeld et enfin la famille Mecum. Flat-12 4,5 litres d'origine, 580 ch. En janvier 2025, les enchères s'étaient arrêtées à 25 millions, sous le prix de réserve. Cette fois, aucune estimation publiée.\n\n💬 Elle dépasse les 25 millions ? Pronostic en commentaire.\n📩 Envoie à ton pote fan de Gulf.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  },
+  "publish_at": "2026-12-03T19:20:00+01:00"
 }
