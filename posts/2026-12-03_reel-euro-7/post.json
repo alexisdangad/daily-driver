@@ -1,0 +1,22 @@
+{
+  "slug": "2026-12-03_reel-euro-7",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-03T18:30:00+01:00",
+  "instagram": {
+    "hook": "Norme Euro 7 : en vigueur depuis le 29 novembre, et non, ta voiture n'est pas concernée.",
+    "caption": "Euro 7 s'applique depuis le 29 novembre aux nouveaux modèles homologués, puis à toutes les voitures neuves fin 2027. Les voitures déjà sur la route ne sont pas concernées.\n\nGrande première : la norme limite les particules de freins, même sur les électriques. Et les batteries devront garder au moins 80 % de leur capacité à 5 ans ou 100 000 km.\n\n📩 Envoie ça à celui qui pense devoir changer de voiture.\n🔖 Enregistre pour plus tard.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Pexels, Renault et Mondial de l'Auto, L'Automobiliste",
+    "sources": [
+      "Roole Media, « Norme Euro 7 : ce qui change pour les voitures neuves dès le 29 novembre 2026 » (novembre 2026)",
+      "L'Automobiliste, « Norme Euro 7 : de nouvelles règles dès fin novembre, votre voiture est-elle impactée ? » (14 novembre 2026)",
+      "Mondial de l'Auto, « Norme Euro 7 : calendrier, règles et voitures concernées » (2026)"
+    ],
+    "hashtags": "#Euro7 #NormeEuro7 #VoitureElectrique #Batterie #Automobilistes #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-03",
+    "note": "API Instagram (Reel)"
+  }
+}
