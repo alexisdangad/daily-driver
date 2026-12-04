@@ -63,3 +63,7 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 - Porsche Boxster : épisodes vidéo 30 ans les 6, 13, 20/12.
 - 917K McQueen : vente Mecum Kissimmee 16/01/2027 → résultat à couvrir.
 - Nissan Skyline nouvelle génération annoncée pour décembre : surveiller.
+
+## 04/12 — 10h30
+- Verstappen aux 24 h de Daytona (30-31/01, AMG GT3, GTD Pro) : écarté faute de photo de la GT3 (seulement portraits et F1). À reprendre si photos Mercedes-AMG Motorsport créditées.
+- Audi pourrait renoncer à son usine de Géorgie, voire quitter les USA (Autoblog, sources anonymes) : à surveiller.
