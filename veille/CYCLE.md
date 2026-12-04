@@ -67,3 +67,7 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 ## 04/12 — 10h30
 - Verstappen aux 24 h de Daytona (30-31/01, AMG GT3, GTD Pro) : écarté faute de photo de la GT3 (seulement portraits et F1). À reprendre si photos Mercedes-AMG Motorsport créditées.
 - Audi pourrait renoncer à son usine de Géorgie, voire quitter les USA (Autoblog, sources anonymes) : à surveiller.
+
+## 04/12 — bilan
+- Publié : Lambiase-Verstappen 08h25, Abu Dhabi essais 17h00, Reel 917K 18h34.
+- Creux 9h-17h : aucun sujet solide avec photos (Verstappen Daytona écarté). Pistes : Audi/Géorgie (The Drive), RM Sotheby s Abu Dhabi 9/12.
