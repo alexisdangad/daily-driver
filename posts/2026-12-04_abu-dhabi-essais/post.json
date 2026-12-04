@@ -1,0 +1,31 @@
+{
+ "slug": "2026-12-04_abu-dhabi-essais",
+ "status": "auto",
+ "cover": {"big": "0,141", "unit": "s", "caption": "Norris devant Verstappen\naux essais d'Abu Dhabi"},
+ "photos": [
+  {"candidate": "06", "credit": "Getty Images, via Formula1.com", "note": "McLaren Norris"},
+  {"candidate": "02", "credit": "via Motorsport Week", "note": "Red Bull vue du dessus"},
+  {"candidate": "05", "credit": "Getty Images, via Formula1.com", "note": "McLaren face"},
+  {"candidate": "07", "credit": "Getty Images, via Formula1.com", "note": "Red Bull coucher de soleil"},
+  {"candidate": "01", "credit": "via Motorsport Week", "note": "McLaren sunset"}
+ ],
+ "slides": [
+  {"photo": 0, "layout": "fit", "focus": "50% 55%"},
+  {"photo": 1, "layout": "fit", "focus": "50% 50%", "title": "EL1 :\nVerstappen", "text": "Max Verstappen ouvre le dernier week-end de la saison avec le meilleur temps des essais libres 1, devant Charles Leclerc et Lewis Hamilton."},
+  {"photo": 2, "layout": "fit", "focus": "40% 60%", "title": "EL2 :\nNorris", "text": "1'25\"178 pour Lando Norris. Verstappen à 0,141 s, Russell 3e, Leclerc 4e. Le champion Antonelli 5e, à huit dixièmes."},
+  {"photo": 3, "layout": "fit", "focus": "40% 70%", "title": "Sous\nenquête", "text": "Gasly est convoqué pour avoir gêné Hulkenberg, Piastri aussi pour gêne. Hamilton, retardé par un changement d'échappement, a perdu du temps de roulage."},
+  {"photo": 4, "layout": "fit", "focus": "40% 70%", "title": "Samedi\n15h", "text": "Qualifications samedi à 15h, dernière course de la saison dimanche à 14h, heure de Paris."}
+ ],
+ "storyFocus": "50% 55%",
+ "instagram": {
+  "hook": "Abu Dhabi, essais : Verstappen en EL1, Norris en EL2 pour 0,141 s.",
+  "credit": "Crédit photos : Getty Images, via Formula1.com ; via Motorsport Week",
+  "sources": [
+   "Formula1.com, « FP2: Norris beats Verstappen to top spot in second practice at Abu Dhabi Grand Prix » (4 décembre 2026)",
+   "Motorsport Week, « Lando Norris gives McLaren hope of final flourish with Abu Dhabi FP2 top spot » (4 décembre 2026)",
+   "Motorsport Week, « Max Verstappen sets the pace in final FP1 of 2026 in Abu Dhabi » (4 décembre 2026)"
+  ],
+  "hashtags": "#F1 #AbuDhabiGP #Norris #Verstappen #McLaren #RedBull #Antonelli #Formula1 #DailyDriver",
+  "caption": "Premier jour à Yas Marina. Verstappen pose le meilleur temps des essais libres 1, puis Norris le bat de 0,141 s en essais libres 2.\n\nEL2 : Norris 1'25\"178, Verstappen 2e, Russell 3e, Leclerc 4e, le champion Antonelli 5e. Gasly et Piastri sont sous enquête pour gêne.\n\nQualifications samedi 15h, course dimanche 14h, heure de Paris.\n\n💬 Pole pour qui demain ? Pronostic en commentaire.\n📩 Envoie à ton pote fan de F1.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+ }
+}
