@@ -1,53 +1,54 @@
 {
- "slug": "2026-12-04_lambiase-verstappen",
- "status": "auto",
- "cover": {
-  "big": "75",
-  "unit": "",
-  "caption": "victoires ensemble. Dernier GP\npour le duo Verstappen-Lambiase"
- },
- "photos": [
-  {
-   "candidate": "14",
-   "credit": "Race Pictures, via GPblog",
-   "note": "Red Bull devant McLaren"
+  "slug": "2026-12-04_lambiase-verstappen",
+  "status": "auto",
+  "cover": {
+    "big": "75",
+    "unit": "",
+    "caption": "victoires ensemble. Dernier GP\npour le duo Verstappen-Lambiase"
   },
-  {
-   "candidate": "04",
-   "credit": "XPB, via F1i",
-   "note": "Red Bull, casque, 2020"
-  }
- ],
- "slides": [
-  {
-   "photo": 0,
-   "layout": "fit",
-   "focus": "40% 60%"
-  },
-  {
-   "photo": 1,
-   "layout": "fit",
-   "focus": "50% 50%",
-   "title": "Depuis\nBarcelone 2016",
-   "text": "Gianpiero Lambiase est l'ingénieur de course de Max Verstappen depuis sa première course chez Red Bull, gagnée à Barcelone. Ensemble : 75 victoires et quatre titres mondiaux."
-  },
-  {
-   "photo": 0,
-   "layout": "fit",
-   "focus": "70% 60%",
-   "title": "Direction\nMcLaren",
-   "text": "Il part chez McLaren comme chief racing officer, date encore en négociation. Tom Hart reprend la radio en 2027. « Ce n'est pas seulement mon ingénieur, c'est aussi mon ami », dit Verstappen. Course dimanche, 14h (heure de Paris)."
-  }
- ],
- "storyFocus": "40% 60%",
- "instagram": {
-  "hook": "Dernier GP pour Verstappen et son ingénieur Gianpiero Lambiase : 75 victoires, quatre titres, direction McLaren.",
-  "credit": "Crédit photos : Race Pictures, via GPblog ; XPB, via F1i",
-  "sources": [
-   "F1i, « Verstappen confirms Abu Dhabi finale marks final race for Lambiase » (3 décembre 2026)",
-   "Sky Sports, « Max Verstappen confirms Abu Dhabi Grand Prix will be final Red Bull race for engineer Gianpiero Lambiase before joining McLaren » (3 décembre 2026)"
+  "photos": [
+    {
+      "candidate": "14",
+      "credit": "Race Pictures, via GPblog",
+      "note": "Red Bull devant McLaren"
+    },
+    {
+      "candidate": "04",
+      "credit": "XPB, via F1i",
+      "note": "Red Bull, casque, 2020"
+    }
   ],
-  "hashtags": "#F1 #AbuDhabiGP #Verstappen #Lambiase #RedBull #McLaren #Formula1 #DailyDriver",
-  "caption": "Fin d'une ère à Yas Marina. Le GP d'Abu Dhabi est la dernière course de Gianpiero Lambiase à la radio de Max Verstappen.\n\nEnsemble depuis Barcelone 2016 : 75 victoires et quatre titres. « GP » part chez McLaren comme chief racing officer, et Tom Hart reprend la radio en 2027. Verstappen : « Ce n'est pas seulement mon ingénieur, c'est aussi mon ami. »\n\nCourse dimanche à 14h, heure de Paris.\n\n💬 Ton meilleur message radio Max-GP ? En commentaire.\n📩 Envoie à ton pote fan de Red Bull.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
- }
+  "slides": [
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "40% 60%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "50% 50%",
+      "title": "Depuis\nBarcelone 2016",
+      "text": "Gianpiero Lambiase est l'ingénieur de course de Max Verstappen depuis sa première course chez Red Bull, gagnée à Barcelone. Ensemble : 75 victoires et quatre titres mondiaux."
+    },
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "70% 60%",
+      "title": "Direction\nMcLaren",
+      "text": "Il part chez McLaren comme chief racing officer, date encore en négociation. Tom Hart reprend la radio en 2027. « Ce n'est pas seulement mon ingénieur, c'est aussi mon ami », dit Verstappen. Course dimanche, 14h (heure de Paris)."
+    }
+  ],
+  "storyFocus": "40% 60%",
+  "instagram": {
+    "hook": "Dernier GP pour Verstappen et son ingénieur Gianpiero Lambiase : 75 victoires, quatre titres, direction McLaren.",
+    "credit": "Crédit photos : Race Pictures, via GPblog ; XPB, via F1i",
+    "sources": [
+      "F1i, « Verstappen confirms Abu Dhabi finale marks final race for Lambiase » (3 décembre 2026)",
+      "Sky Sports, « Max Verstappen confirms Abu Dhabi Grand Prix will be final Red Bull race for engineer Gianpiero Lambiase before joining McLaren » (3 décembre 2026)"
+    ],
+    "hashtags": "#F1 #AbuDhabiGP #Verstappen #Lambiase #RedBull #McLaren #Formula1 #DailyDriver",
+    "caption": "Fin d'une ère à Yas Marina. Le GP d'Abu Dhabi est la dernière course de Gianpiero Lambiase à la radio de Max Verstappen.\n\nEnsemble depuis Barcelone 2016 : 75 victoires et quatre titres. « GP » part chez McLaren comme chief racing officer, et Tom Hart reprend la radio en 2027. Verstappen : « Ce n'est pas seulement mon ingénieur, c'est aussi mon ami. »\n\nCourse dimanche à 14h, heure de Paris.\n\n💬 Ton meilleur message radio Max-GP ? En commentaire.\n📩 Envoie à ton pote fan de Red Bull.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  },
+  "publish_at": "2026-12-04T08:23:25+01:00"
 }
