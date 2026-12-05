@@ -1,19 +1,29 @@
 {
-  "generated_at": "2026-12-04T16:01:04.858Z",
+  "generated_at": "2026-12-05T00:09:28.589Z",
   "account": {
     "id": "17841457616569954",
-    "followers_count": 202,
+    "followers_count": 204,
     "follows_count": 78,
-    "media_count": 168,
+    "media_count": 169,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
     {
+      "id": "17921350713541199",
+      "caption": "25 millions de dollars n'ont pas suffi pour la Porsche 917K de Steve McQueen.",
+      "comments_count": 0,
+      "like_count": 5,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgiQFWVz-z9/",
+      "timestamp": "2026-12-04T17:34:29+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
+    {
       "id": "18006012381007194",
       "caption": "Abu Dhabi, essais : Verstappen en EL1, Norris en EL2 pour 0,141 s.",
       "comments_count": 0,
-      "like_count": 0,
+      "like_count": 1,
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgiFWd8FRtw/",
       "timestamp": "2026-12-04T16:00:28+0000",
@@ -23,7 +33,7 @@
       "id": "18193486360412565",
       "caption": "Dernier GP pour Verstappen et son ingénieur Gianpiero Lambiase : 75 victoires, quatre titres, direction McLaren.",
       "comments_count": 0,
-      "like_count": 0,
+      "like_count": 1,
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DghKcK1DXKd/",
       "timestamp": "2026-12-04T07:25:31+0000",
@@ -213,7 +223,7 @@
       "id": "17973992306961126",
       "caption": "Golf GTI 1976 : la GTI retrouve une boîte manuelle.",
       "comments_count": 30,
-      "like_count": 1431,
+      "like_count": 1439,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgSzVbMBCW_/",
       "timestamp": "2026-11-28T17:34:41+0000",
@@ -313,7 +323,7 @@
       "id": "18102167465100314",
       "caption": "Ford GT41 : la Ford du retour au Mans, 60 ans après la GT40.",
       "comments_count": 14,
-      "like_count": 1901,
+      "like_count": 1910,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgNproxT38V/",
       "timestamp": "2026-11-26T17:34:11+0000",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgIS4sQlyLh/",
       "timestamp": "2026-11-24T15:38:28+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18503018281109759",
-      "caption": "Voitures électriques aidées : la nouvelle liste est en vigueur.",
-      "comments_count": 0,
-      "like_count": 2,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgIIiLVoR9i/",
-      "timestamp": "2026-11-24T14:08:01+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
