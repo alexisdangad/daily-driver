@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-05_reel-boxster",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-05T18:30:00+01:00",
+  "instagram": {
+    "hook": "Le Boxster électrique a enfin un visage : premier croquis officiel signé Porsche.",
+    "caption": "30 ans après la 986, Porsche montre le Boxster 100 % électrique. Batterie 800 V logée derrière les sièges, à la place du moteur, moins de 3 secondes de 0 à 100 km/h pour la version la plus puissante. Présentation au premier trimestre 2027, production à Zuffenhausen.\n\n💬 Boxster électrique : oui ou non ? Dis-le en commentaire.\n📩 Envoie à ton pote qui roule en 718.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Porsche",
+    "sources": [
+      "Porsche Newsroom, « Boxster Christmas Special: 30 years of driving pleasure and a look into the future » (décembre 2026)",
+      "CarScoops, « Porsche 718 Boxster EV Unmasked In Official Design Sketch » (2 décembre 2026)"
+    ],
+    "hashtags": "#Porsche #Boxster #Porsche718 #718Boxster #EV #Zuffenhausen #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-05",
+    "note": "API Instagram (Reel)"
+  }
+}
