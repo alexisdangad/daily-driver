@@ -71,3 +71,8 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 ## 04/12 — bilan
 - Publié : Lambiase-Verstappen 08h25, Abu Dhabi essais 17h00, Reel 917K 18h34.
 - Creux 9h-17h : aucun sujet solide avec photos (Verstappen Daytona écarté). Pistes : Audi/Géorgie (The Drive), RM Sotheby s Abu Dhabi 9/12.
+
+## 05/12 — bilan
+- Publié : Hadjar pole 16h22, Reel Boxster 18h34.
+- Écarté : RM Sotheby s Abu Dhabi (pas de photos de lots créditées), rien de solide le matin.
+- Demain : course Abu Dhabi 14h (Hadjar en pole), épisode Porsche Boxster 30 ans.
