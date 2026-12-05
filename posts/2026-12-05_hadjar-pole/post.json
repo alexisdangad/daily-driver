@@ -1,0 +1,28 @@
+{
+ "slug": "2026-12-05_hadjar-pole",
+ "status": "auto",
+ "cover": {"big": "1re", "unit": "", "caption": "pole de sa carrière pour\nIsack Hadjar à Abu Dhabi"},
+ "photos": [
+  {"candidate": "04", "credit": "via GPblog", "note": "Red Bull Yas"},
+  {"candidate": "15", "credit": "via GPblog", "note": "Red Bull vue du dessus"},
+  {"candidate": "21", "credit": "via GPblog", "note": "Mercedes"},
+  {"candidate": "23", "credit": "via GPblog", "note": "Red Bull vibreur"}
+ ],
+ "slides": [
+  {"photo": 0, "layout": "fit", "focus": "45% 50%"},
+  {"photo": 1, "layout": "fit", "focus": "50% 50%", "title": "1'23\"956", "text": "Isack Hadjar signe la première pole position de sa carrière en F1, au volant de sa Red Bull, pour la dernière course de la saison."},
+  {"photo": 2, "layout": "fit", "focus": "40% 55%", "title": "Antonelli\nà 0,117 s", "text": "Le champion du monde partira 2e. Derrière : Russell 3e, Verstappen 4e, Piastri 5e. Hamilton 6e, Norris 7e, Leclerc 8e."},
+  {"photo": 3, "layout": "fit", "focus": "50% 50%", "title": "Dimanche\n14h", "text": "Départ de la finale à 14h, heure de Paris. Verstappen s'élance 4e pour sa dernière course avec son ingénieur Gianpiero Lambiase."}
+ ],
+ "storyFocus": "45% 50%",
+ "instagram": {
+  "hook": "Isack Hadjar en pole à Abu Dhabi : la première de sa carrière.",
+  "credit": "Crédit photos : via GPblog",
+  "sources": [
+   "GPblog, « Volledige uitslag: Hadjar troeft Verstappen af en pakt verrassende pole in Abu Dhabi » (5 décembre 2026)",
+   "Autosport, « F1 Abu Dhabi GP updates - Hadjar takes maiden pole from Antonelli » (5 décembre 2026)"
+  ],
+  "hashtags": "#F1 #AbuDhabiGP #Hadjar #RedBull #Antonelli #Verstappen #Formula1 #F1FR #DailyDriver",
+  "caption": "Première pole en F1 pour Isack Hadjar. En 1'23\"956, le pilote Red Bull bat le champion Kimi Antonelli de 0,117 s pour la dernière qualif de la saison.\n\nGrille : Hadjar, Antonelli, Russell, Verstappen, Piastri. Hamilton 6e, Norris 7e, Leclerc 8e.\n\nDépart dimanche à 14h, heure de Paris.\n\n💬 Hadjar peut-il gagner demain ? Dis-le en commentaire.\n📩 Envoie à ton pote fan de F1.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+ }
+}
