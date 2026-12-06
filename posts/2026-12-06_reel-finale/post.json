@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-06_reel-finale",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-06T18:30:00+01:00",
+  "instagram": {
+    "hook": "Verstappen gagne la finale d'Abu Dhabi, pour le dernier GP de Gianpiero Lambiase à sa radio.",
+    "caption": "Hadjar en pole, Antonelli devant au premier virage, McLaren en tête avec un seul arrêt… et Verstappen qui double Piastri à deux tours de la fin, avec une voiture qui « tombe en morceaux ». Podium : Verstappen, Piastri, Antonelli.\n\n💬 Plus beau final de la saison ? Dis-le en commentaire.\n📩 Envoie à ton pote fan de Max.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : XPB Images, via Crash.net ; via Bleacher Report ; via GPblog",
+    "sources": [
+      "Bleacher Report, « Abu Dhabi F1 Grand Prix 2026 Results, Winner, Standings, Highlights, Reaction » (6 décembre 2026)",
+      "Yahoo Sports, « F1 Abu Dhabi Grand Prix: Max Verstappen wins in thrilling finish to Formula One season » (6 décembre 2026)"
+    ],
+    "hashtags": "#F1 #AbuDhabiGP #Verstappen #Lambiase #RedBull #Formula1 #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-06",
+    "note": "API Instagram (Reel)"
+  }
+}
