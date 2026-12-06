@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-06_norris-penalite",
+ "status": "auto",
+ "cover": {"big": "1", "unit": "pt", "caption": "La pénalité de Norris\noffre la 3e place à Red Bull"},
+ "photos": [
+  {"candidate": "10", "credit": "XPB Images, via The Race", "note": "McLaren Norris"},
+  {"candidate": "09", "credit": "McLaren, via RaceFans", "note": "McLaren vibreur"},
+  {"candidate": "04", "credit": "via The Race", "note": "Red Bull devant McLaren"},
+  {"candidate": "03", "credit": "via The Race", "note": "Red Bull parc fermé n°1"}
+ ],
+ "slides": [
+  {"photo": 0, "layout": "fit", "focus": "45% 60%"},
+  {"photo": 1, "layout": "fit", "focus": "50% 55%", "title": "5 secondes", "text": "Avant-dernier tour, virage 6 : Norris sort de la piste en défendant face à Russell. Les commissaires jugent qu'il en a tiré un avantage durable. Il recule de la 4e à la 5e place."},
+  {"photo": 2, "layout": "fit", "focus": "60% 50%", "title": "485 contre\n484", "text": "Les deux points perdus coûtent tout à McLaren. Red Bull termine 3e du championnat constructeurs avec 485 points, un de plus que McLaren."},
+  {"photo": 3, "layout": "fit", "focus": "55% 55%", "title": "Environ\n10 M$", "text": "C'est l'écart estimé de prime entre la 3e et la 4e place. Le même soir, Verstappen avait gagné la course."}
+ ],
+ "storyFocus": "45% 55%",
+ "instagram": {
+  "hook": "Pénalité après la course pour Norris : McLaren perd la 3e place des constructeurs au profit de Red Bull, pour un point.",
+  "credit": "Crédit photos : XPB Images, via The Race ; McLaren, via RaceFans",
+  "sources": [
+   "The Race, « McLaren loses third in F1 constructors' battle after Norris penalty » (6 décembre 2026)",
+   "Sky Sports, « McLaren lose third in 2026 F1 Constructors' Championship to Red Bull after Lando Norris given post-Abu Dhabi GP time penalty » (6 décembre 2026)",
+   "RaceFans, « McLaren lose third place in championship after stewards penalise Norris » (6 décembre 2026)"
+  ],
+  "hashtags": "#F1 #AbuDhabiGP #Norris #McLaren #RedBull #Verstappen #Formula1 #DailyDriver",
+  "caption": "Un point, environ 10 millions de dollars. Après l'arrivée à Abu Dhabi, Lando Norris prend 5 secondes de pénalité pour être sorti de la piste en défendant face à Russell à l'avant-dernier tour.\n\nIl recule de la 4e à la 5e place. McLaren perd deux points, et Red Bull lui prend la 3e place du championnat constructeurs : 485 points contre 484.\n\n💬 Pénalité justifiée ? Dis-le en commentaire.\n📩 Envoie à ton pote fan de McLaren.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+ }
+}
