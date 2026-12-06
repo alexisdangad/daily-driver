@@ -10,7 +10,7 @@
  "slides": [
   {"photo": 0, "layout": "fit", "focus": "35% 55%"},
   {"photo": 1, "layout": "fit", "focus": "50% 60%", "title": "Hadjar\npassé au départ", "text": "Parti de sa première pole, Isack Hadjar se fait déborder par Kimi Antonelli dès le premier virage. Red Bull l'arrête ensuite au stand."},
-  {"photo": 2, "layout": "fit", "focus": "50% 60%", "title": "McLaren\nen tête", "text": "Avec un seul arrêt, Norris et Piastri mènent la course. Au 52e tour, Norris laisse passer Piastri pour la victoire."},
+  {"photo": 2, "layout": "fit", "focus": "50% 60%", "title": "McLaren\nen tête", "text": "Avec un seul arrêt, Norris et Piastri mènent la course. Au 52e tour, Norris cède la tête à Piastri."},
   {"photo": 0, "layout": "fit", "focus": "70% 55%", "title": "À deux tours\nde la fin", "text": "« Ma voiture tombe en morceaux », lâche Verstappen à la radio. Il passe pourtant Piastri à deux tours de l'arrivée. Podium : Verstappen, Piastri, Antonelli. Norris 4e, Russell 5e."}
  ],
  "storyFocus": "35% 55%",
