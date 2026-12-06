@@ -76,3 +76,6 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 - Publié : Hadjar pole 16h22, Reel Boxster 18h34.
 - Écarté : RM Sotheby s Abu Dhabi (pas de photos de lots créditées), rien de solide le matin.
 - Demain : course Abu Dhabi 14h (Hadjar en pole), épisode Porsche Boxster 30 ans.
+
+## 06/12 — bilan
+- Publié : Abu Dhabi course 16h11, Reel finale 18h34, Norris pénalité ~20h58.
