@@ -1,0 +1,28 @@
+{
+ "slug": "2026-12-06_abu-dhabi-course",
+ "status": "auto",
+ "cover": {"big": "75", "unit": "", "caption": "victoires pour Verstappen. La dernière,\npour l'adieu à Lambiase"},
+ "photos": [
+  {"candidate": "17", "credit": "via Bleacher Report", "note": "Red Bull devant Mercedes"},
+  {"candidate": "06", "credit": "XPB Images, via Crash.net", "note": "départ"},
+  {"candidate": "14", "credit": "XPB Images, via Crash.net", "note": "McLaren"}
+ ],
+ "slides": [
+  {"photo": 0, "layout": "fit", "focus": "35% 55%"},
+  {"photo": 1, "layout": "fit", "focus": "50% 60%", "title": "Hadjar\npassé au départ", "text": "Parti de sa première pole, Isack Hadjar se fait déborder par Kimi Antonelli dès le premier virage. Red Bull l'arrête ensuite au stand."},
+  {"photo": 2, "layout": "fit", "focus": "50% 60%", "title": "McLaren\nen tête", "text": "Avec un seul arrêt, Norris et Piastri mènent la course. Au 52e tour, Norris laisse passer Piastri pour la victoire."},
+  {"photo": 0, "layout": "fit", "focus": "70% 55%", "title": "À deux tours\nde la fin", "text": "« Ma voiture tombe en morceaux », lâche Verstappen à la radio. Il passe pourtant Piastri à deux tours de l'arrivée. Podium : Verstappen, Piastri, Antonelli. Norris 4e, Russell 5e."}
+ ],
+ "storyFocus": "35% 55%",
+ "instagram": {
+  "hook": "Verstappen gagne la finale d'Abu Dhabi, pour la dernière course de son ingénieur Gianpiero Lambiase.",
+  "credit": "Crédit photos : XPB Images, via Crash.net ; via Bleacher Report",
+  "sources": [
+   "Bleacher Report, « Abu Dhabi F1 Grand Prix 2026 Results, Winner, Standings, Highlights, Reaction » (6 décembre 2026)",
+   "Yahoo Sports, « F1 Abu Dhabi Grand Prix: Max Verstappen wins in thrilling finish to Formula One season » (6 décembre 2026)",
+   "Crash.net, « F1 Abu Dhabi Grand Prix LIVE » (6 décembre 2026)"
+  ],
+  "hashtags": "#F1 #AbuDhabiGP #Verstappen #Lambiase #RedBull #Piastri #Antonelli #Hadjar #Formula1 #DailyDriver",
+  "caption": "Le scénario parfait. Pour la dernière course de Gianpiero Lambiase à sa radio, Max Verstappen remporte le GP d'Abu Dhabi, sa 75e victoire en F1.\n\nHadjar, parti de la pole, est passé par Antonelli au premier virage. McLaren mène ensuite avec un seul arrêt, mais Verstappen, avec une voiture qui « tombe en morceaux », double Piastri à deux tours de la fin.\n\nPodium : Verstappen, Piastri, Antonelli. Norris 4e, Russell 5e. Saison terminée, Antonelli champion.\n\n💬 Plus beau final de la saison ? Dis-le en commentaire.\n📩 Envoie à ton pote fan de Max.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+ }
+}
