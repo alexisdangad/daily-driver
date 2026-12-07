@@ -79,3 +79,7 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 
 ## 06/12 — bilan
 - Publié : Abu Dhabi course 16h11, Reel finale 18h34, Norris pénalité ~20h58.
+
+## 07/12 — 14h30
+- Nissan Skyline V38 : prototype camouflé vu au Nismo Festival (6/12), photos seulement Instagram (nismonickofficial) → écarté. Lancement officiel le 14/12 : carrousel + Reel avec photos Nissan.
+- Maserati : annonce de son plan le 10/12.
