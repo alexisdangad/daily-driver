@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-07T02:52:05.358Z",
+  "generated_at": "2026-12-07T11:40:00.950Z",
   "account": {
     "id": "17841457616569954",
     "followers_count": 208,
     "follows_count": 78,
-    "media_count": 174,
+    "media_count": 175,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "18150852526574098",
+      "caption": "La Ferrari 275 GTB/4 de Johnny Hallyday passe aux enchères à Paris le 5 février.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgpV28kFkwU/",
+      "timestamp": "2026-12-07T11:39:24+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "18136656307796664",
       "caption": "Pénalité après la course pour Norris : McLaren perd la 3e place des constructeurs au profit de Red Bull, pour un point.",
@@ -273,7 +283,7 @@
       "id": "17973992306961126",
       "caption": "Golf GTI 1976 : la GTI retrouve une boîte manuelle.",
       "comments_count": 30,
-      "like_count": 1470,
+      "like_count": 1472,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgSzVbMBCW_/",
       "timestamp": "2026-11-28T17:34:41+0000",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgI7LgJif8L/",
       "timestamp": "2026-11-24T21:30:34+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18479742823138031",
-      "caption": "Le Porsche 718 Boxster électrique : moins de 3 s de 0 à 100.",
-      "comments_count": 0,
-      "like_count": 3,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgI2BbiiXtT/",
-      "timestamp": "2026-11-24T20:45:31+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
