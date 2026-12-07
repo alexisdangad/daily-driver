@@ -1,0 +1,28 @@
+{
+ "slug": "2026-12-07_ferrari-hallyday",
+ "status": "auto",
+ "cover": {"big": "2,4", "unit": "M€", "caption": "La Ferrari 275 GTB/4 de\nJohnny Hallyday aux enchères"},
+ "photos": [
+  {"candidate": "14", "credit": "Bonhams, via World Art News", "note": "275 GTB/4 3/4"},
+  {"candidate": "15", "credit": "Bonhams, via World Art News", "note": "intérieur"},
+  {"candidate": "12", "credit": "Bonhams, via Motor Sports NewsWire", "note": "Diablo GTR"}
+ ],
+ "slides": [
+  {"photo": 0, "layout": "fit", "focus": "45% 70%"},
+  {"photo": 1, "layout": "fit", "focus": "45% 50%", "title": "De la Tour\nd'Argent à Johnny", "text": "Livrée neuve en 1967 à Claude Terrail, patron de La Tour d'Argent. Puis rachetée par Johnny Hallyday, photographié à son volant avec Sylvie Vartan en route pour Venise, à l'été 1968."},
+  {"photo": 0, "layout": "fit", "focus": "60% 70%", "title": "V12,\n300 ch", "text": "Châssis 09967. V12 4 arbres de 3,3 litres, dessin Pininfarina, carrosserie Scaglietti. Gris argent d'origine, cuir noir, certifiée Ferrari Classiche. Estimation : 2,2 à 2,4 M€."},
+  {"photo": 2, "layout": "fit", "focus": "55% 60%", "title": "Le 5 février\nau Grand Palais", "text": "Vente Bonhams pendant Rétromobile. Dans la même vente, une Lamborghini Diablo GTR de 1999, la première des 30 construites, estimée 1,3 à 1,5 M€."}
+ ],
+ "storyFocus": "45% 70%",
+ "instagram": {
+  "hook": "La Ferrari 275 GTB/4 de Johnny Hallyday passe aux enchères à Paris le 5 février.",
+  "credit": "Crédit photos : Bonhams, via World Art News et Motor Sports NewsWire",
+  "sources": [
+   "Motor Sports NewsWire (communiqué Bonhams), « Renowned Ferrari 275 GTB/4 & Lamborghini Diablo GTR to headline Paris Bonhams Sale » (3 décembre 2026)",
+   "iTransports, « Ferrari 275 GTB/4 de Johnny Hallyday : 2,2 à 2,4 M€ selon Bonhams, le 5 février à Paris » (5 décembre 2026)",
+   "Old Cars Weekly, « Ferrari 275 GTB/4 and one-off Lamborghini Diablo GTR take center stage at Bonhams 'La Vente de Paris' sale » (décembre 2026)"
+  ],
+  "hashtags": "#Ferrari #Ferrari275 #JohnnyHallyday #SylvieVartan #Bonhams #Retromobile #GrandPalais #ClassicCars #DailyDriver",
+  "caption": "Paris, Venise, 1968. La Ferrari 275 GTB/4 de Johnny Hallyday, celle de ses virées avec Sylvie Vartan, passe aux enchères chez Bonhams le 5 février au Grand Palais.\n\nLivrée neuve à Claude Terrail, patron de La Tour d'Argent. V12 3,3 litres de 300 ch, gris argent d'origine, certifiée Ferrari Classiche. Estimation : 2,2 à 2,4 millions d'euros.\n\nDans la même vente : la toute première des 30 Lamborghini Diablo GTR.\n\n💬 Combien elle part ? Pronostic en commentaire.\n📩 Envoie à ton pote fan de Johnny.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+ }
+}
