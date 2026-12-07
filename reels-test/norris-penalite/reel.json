@@ -1,0 +1,7 @@
+{"scenes":[
+{"groups":[{"small":[["un",0],["seul",1]],"big":["point",2]},{"big":["10 millions",3]},{"small":[["de",5]],"big":["dollars",6]}],"cuts":[["up10",0],["up03",3]]},
+{"groups":[{"big":["Lando Norris",0]},{"small":[["sort",2],["de",3],["la",4]],"big":["piste",5]},{"small":[["en",6]],"big":["défendant",7]},{"small":[["face",8],["à",9]],"big":["Russell",10]},{"small":[["à",11]],"big":["l'avant-dernier tour",12]}],"cuts":[["up09",0],["up08",8]]},
+{"groups":[{"big":["5 secondes",0]},{"small":[["de",2]],"big":["pénalité",3]},{"small":[["après",4]],"big":["l'arrivée",5]},{"small":[["il",6]],"big":["recule",7]},{"small":[["à",8],["la",9]],"big":["5e place",10]}],"cuts":[["up02",0],["up09",6]]},
+{"groups":[{"big":["Red Bull",0]},{"small":[["prend",2],["la",3]],"big":["3e place",4]},{"small":[["des",6]],"big":["constructeurs",7]},{"big":["485 points",8]},{"small":[["contre",12]],"big":["484",13]}],"cuts":[["up04",0],["up03",8]]},
+{"groups":[{"big":["pénalité",0]},{"big":["justifiée ?",1]},{"big":["dis-le",3]},{"small":[["en",4]],"big":["commentaire",5]}],"cuts":[["up10",0],["up04",3]]}
+]}
