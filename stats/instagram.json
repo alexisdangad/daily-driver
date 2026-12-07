@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-07T11:40:00.950Z",
+  "generated_at": "2026-12-07T17:35:41.563Z",
   "account": {
     "id": "17841457616569954",
     "followers_count": 208,
     "follows_count": 78,
-    "media_count": 175,
+    "media_count": 176,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "18168648073499169",
+      "caption": "Un point, environ 10 millions de dollars : la pénalité de Norris offre la 3e place des constructeurs à Red Bull.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgp-kT5pq2d/",
+      "timestamp": "2026-12-07T17:35:15+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "18150852526574098",
       "caption": "La Ferrari 275 GTB/4 de Johnny Hallyday passe aux enchères à Paris le 5 février.",
@@ -283,7 +293,7 @@
       "id": "17973992306961126",
       "caption": "Golf GTI 1976 : la GTI retrouve une boîte manuelle.",
       "comments_count": 30,
-      "like_count": 1472,
+      "like_count": 1474,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgSzVbMBCW_/",
       "timestamp": "2026-11-28T17:34:41+0000",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgKAVxxjOL3/",
       "timestamp": "2026-11-25T07:34:44+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "17967283470249479",
-      "caption": "Mercedes vend une C 111 pour la première fois, au Louvre.",
-      "comments_count": 0,
-      "like_count": 2,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgI7LgJif8L/",
-      "timestamp": "2026-11-24T21:30:34+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
