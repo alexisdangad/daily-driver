@@ -1,23 +1,65 @@
 {
  "slug": "2026-12-08_byd-perpignan",
  "status": "auto",
- "cover": {"big": "150", "unit": "ha", "caption": "BYD repère un terrain près de\nPerpignan pour ses batteries"},
+ "cover": {
+  "big": "150",
+  "unit": "ha",
+  "caption": "BYD repère un terrain près de\nPerpignan pour ses batteries"
+ },
  "photos": [
-  {"candidate": "07", "credit": "iTransports", "note": "usine BYD"},
-  {"candidate": "12", "credit": "Caradisiac", "note": "usine Hambach"},
-  {"candidate": "01", "credit": "Journal du Net", "note": "BYD Atto 2"},
-  {"candidate": "02", "credit": "iTransports", "note": "stand BYD"}
+  {
+   "candidate": "07",
+   "credit": "iTransports",
+   "note": "usine BYD"
+  },
+  {
+   "candidate": "12",
+   "credit": "Caradisiac",
+   "note": "usine Hambach"
+  },
+  {
+   "candidate": "11",
+   "credit": "Journal du Net",
+   "note": "BYD Atto 2"
+  },
+  {
+   "candidate": "01",
+   "credit": "Matti Blume, CC BY-SA 4.0, via Wikimedia Commons",
+   "note": "stand BYD IAA"
+  }
  ],
  "slides": [
-  {"photo": 0, "layout": "fit", "focus": "50% 60%"},
-  {"photo": 3, "layout": "fit", "focus": "50% 50%", "title": "Le patron\nen personne", "text": "Le 3 décembre, Wang Chuanfu, fondateur de BYD, visite un terrain d'au moins 150 hectares à Rivesaltes, près de l'aéroport de Perpignan. BYD y cherche l'emplacement de son usine européenne de batteries."},
-  {"photo": 1, "layout": "fit", "focus": "50% 60%", "title": "Après\nHambach", "text": "Fin novembre, BYD est entré en négociations exclusives pour racheter l'usine Ineos de Hambach, en Moselle : 900 salariés, jusqu'à 150 000 véhicules par an."},
-  {"photo": 2, "layout": "fit", "focus": "50% 60%", "title": "Rien\nde signé", "text": "La France est sur une liste courte avec l'Espagne et l'Allemagne. Port-la-Nouvelle servirait de port logistique. BYD ne commente pas. Produire en Europe lui éviterait les droits de douane européens."}
+  {
+   "photo": 0,
+   "layout": "fit",
+   "focus": "50% 60%"
+  },
+  {
+   "photo": 3,
+   "layout": "fit",
+   "focus": "50% 50%",
+   "title": "Le patron\nen personne",
+   "text": "Le 3 décembre, Wang Chuanfu, fondateur de BYD, visite un terrain d'au moins 150 hectares à Rivesaltes, près de l'aéroport de Perpignan. BYD y cherche l'emplacement de son usine européenne de batteries."
+  },
+  {
+   "photo": 1,
+   "layout": "fit",
+   "focus": "50% 60%",
+   "title": "Après\nHambach",
+   "text": "Fin novembre, BYD est entré en négociations exclusives pour racheter l'usine Ineos de Hambach, en Moselle : 900 salariés, jusqu'à 150 000 véhicules par an."
+  },
+  {
+   "photo": 2,
+   "layout": "fit",
+   "focus": "50% 60%",
+   "title": "Rien\nde signé",
+   "text": "La France est sur une liste courte avec l'Espagne et l'Allemagne. Port-la-Nouvelle servirait de port logistique. BYD ne commente pas. Produire en Europe lui éviterait les droits de douane européens."
+  }
  ],
  "storyFocus": "50% 60%",
  "instagram": {
   "hook": "BYD prospecte près de Perpignan pour son usine européenne de batteries.",
-  "credit": "Crédit photos : iTransports, Caradisiac, Journal du Net",
+  "credit": "Crédit photos : iTransports, Caradisiac, Journal du Net, Matti Blume (CC BY-SA 4.0, Wikimedia Commons)",
   "sources": [
    "Business Times, « BYD à Perpignan : 150 hectares pour une usine de batteries » (6 décembre 2026)",
    "Mes4Roues, « BYD veut fabriquer ses batteries en France : le patron chinois a visité un terrain près de Perpignan » (4 décembre 2026)"
