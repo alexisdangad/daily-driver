@@ -84,3 +84,7 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 - Nissan Skyline V38 : prototype camouflé vu au Nismo Festival (6/12), photos seulement Instagram (nismonickofficial) → écarté. Lancement officiel le 14/12 : carrousel + Reel avec photos Nissan.
 - Maserati : annonce de son plan le 10/12.
 - Bilan 07/12 : Ferrari Hallyday 12h39, Reel Norris 18h35. Soir calme.
+
+## 08/12 — bilan
+- Publié : BYD Perpignan 12h39, Reel Hallyday 18h35. Soir calme.
+- À vérifier : nom Ferrari 499 P2 (Supercar Blondie, date inconnue).
