@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-08T02:58:06.702Z",
+  "generated_at": "2026-12-08T11:40:00.639Z",
   "account": {
     "id": "17841457616569954",
     "followers_count": 208,
     "follows_count": 78,
-    "media_count": 176,
+    "media_count": 177,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "18500554615129835",
+      "caption": "BYD prospecte près de Perpignan pour son usine européenne de batteries.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dgr6q4eji9F/",
+      "timestamp": "2026-12-08T11:39:23+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "18168648073499169",
       "caption": "Un point, environ 10 millions de dollars : la pénalité de Norris offre la 3e place des constructeurs à Red Bull.",
@@ -293,7 +303,7 @@
       "id": "17973992306961126",
       "caption": "Golf GTI 1976 : la GTI retrouve une boîte manuelle.",
       "comments_count": 30,
-      "like_count": 1476,
+      "like_count": 1477,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgSzVbMBCW_/",
       "timestamp": "2026-11-28T17:34:41+0000",
@@ -393,7 +403,7 @@
       "id": "18102167465100314",
       "caption": "Ford GT41 : la Ford du retour au Mans, 60 ans après la GT40.",
       "comments_count": 14,
-      "like_count": 1923,
+      "like_count": 1925,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgNproxT38V/",
       "timestamp": "2026-11-26T17:34:11+0000",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgKHVzUjbcs/",
       "timestamp": "2026-11-25T08:35:54+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18116456606129353",
-      "caption": "Trop proche du Defender : le BYD Ti7 interdit dans toute l'UE.",
-      "comments_count": 0,
-      "like_count": 2,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgKAVxxjOL3/",
-      "timestamp": "2026-11-25T07:34:44+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
