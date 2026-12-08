@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-08T11:40:00.639Z",
+  "generated_at": "2026-12-08T17:36:01.920Z",
   "account": {
     "id": "17841457616569954",
-    "followers_count": 208,
+    "followers_count": 209,
     "follows_count": 78,
-    "media_count": 177,
+    "media_count": 178,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "18032070302874420",
+      "caption": "La Ferrari 275 GTB/4 de Johnny Hallyday passe aux enchères le 5 février au Grand Palais.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgsjZGcvEqJ/",
+      "timestamp": "2026-12-08T17:35:28+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "18500554615129835",
       "caption": "BYD prospecte près de Perpignan pour son usine européenne de batteries.",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgKSnOIjquW/",
       "timestamp": "2026-11-25T10:14:34+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18418267933083573",
-      "caption": "Les 10 Giulia Quadrifoglio Luna Rossa réunies pour la première et dernière fois.",
-      "comments_count": 0,
-      "like_count": 2,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgKHVzUjbcs/",
-      "timestamp": "2026-11-25T08:35:54+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
