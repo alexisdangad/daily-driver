@@ -88,3 +88,7 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 ## 08/12 — bilan
 - Publié : BYD Perpignan 12h39, Reel Hallyday 18h35. Soir calme.
 - À vérifier : nom Ferrari 499 P2 (Supercar Blondie, date inconnue).
+
+## 09/12 — bilan
+- Session en pause de ~10h à 20h30 : veilles 11h et 14h30 et Reel 18h30 manqués. Aucun post aujourd hui.
+- RM Sotheby s Abu Dhabi 2026 : résultats pas encore publiés à 20h30 (seuls ceux de 2025 remontent) → recheck 10/12.
