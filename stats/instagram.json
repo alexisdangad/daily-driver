@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-10T03:47:37.722Z",
+  "generated_at": "2026-12-10T11:39:47.297Z",
   "account": {
     "id": "17841457616569954",
     "followers_count": 210,
     "follows_count": 78,
-    "media_count": 178,
+    "media_count": 179,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "18097281845202065",
+      "caption": "Maserati joue son avenir aujourd'hui à 14h : nouveau plan produit et un concept inédit.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgxEOEalEy6/",
+      "timestamp": "2026-12-10T11:39:10+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "18032070302874420",
       "caption": "La Ferrari 275 GTB/4 de Johnny Hallyday passe aux enchères le 5 février au Grand Palais.",
@@ -313,7 +323,7 @@
       "id": "17973992306961126",
       "caption": "Golf GTI 1976 : la GTI retrouve une boîte manuelle.",
       "comments_count": 31,
-      "like_count": 1487,
+      "like_count": 1491,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgSzVbMBCW_/",
       "timestamp": "2026-11-28T17:34:41+0000",
@@ -413,7 +423,7 @@
       "id": "18102167465100314",
       "caption": "Ford GT41 : la Ford du retour au Mans, 60 ans après la GT40.",
       "comments_count": 14,
-      "like_count": 1929,
+      "like_count": 1932,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgNproxT38V/",
       "timestamp": "2026-11-26T17:34:11+0000",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgKcMOGl9hU/",
       "timestamp": "2026-11-25T11:38:06+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18158162803523842",
-      "caption": "Recharge à 0,09 €/kWh chez Auchan : ce qu'il faut savoir.",
-      "comments_count": 0,
-      "like_count": 2,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgKSnOIjquW/",
-      "timestamp": "2026-11-25T10:14:34+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
