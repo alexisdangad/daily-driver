@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-10_reel-maserati",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-10T18:30:00+01:00",
+  "instagram": {
+    "hook": "Maserati remet le Trident en marche : nouveau Levante 2028, crossover 2030, retour du V8 et concept Tridente.",
+    "caption": "Présenté aujourd'hui à Modène : un nouveau Levante en 2028, un grand crossover inspiré de la Quattroporte en 2030, un V6 hybride dérivé du Nettuno, des versions électriques sur certains marchés, et un V8 pour un projet Bottega Fuoriserie à moins de 50 exemplaires.\n\n💬 Le Trident peut-il revenir au sommet ? Dis-le en commentaire.\n📩 Envoie à ton pote fan de Maserati.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Maserati / Stellantis, via Nordisk Bil",
+    "sources": [
+      "Stellantis Media, « Maserati Unveils Bespoke Strategic Plan to Accelerate Product Renewal and Global Growth » (10 décembre 2026)",
+      "Nordisk Bil, « Maserati strategic plan: new Levante and crossover » (10 décembre 2026)"
+    ],
+    "hashtags": "#Maserati #MaseratiDay #Levante #Tridente #V8 #Modena #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-10",
+    "note": "API Instagram (Reel)"
+  }
+}
