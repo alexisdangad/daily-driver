@@ -1,14 +1,34 @@
 {
-  "generated_at": "2026-12-10T11:39:47.297Z",
+  "generated_at": "2026-12-10T17:36:41.983Z",
   "account": {
     "id": "17841457616569954",
     "followers_count": 210,
     "follows_count": 78,
-    "media_count": 179,
+    "media_count": 181,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "18138239131707321",
+      "caption": "Maserati remet le Trident en marche : nouveau Levante 2028, crossover 2030, retour du V8 et concept Tridente.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgxtC4VAEyT/",
+      "timestamp": "2026-12-10T17:36:13+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
+    {
+      "id": "18584295448074047",
+      "caption": "Maserati dévoile son plan : nouveau Levante en 2028, crossover en 2030, retour du V8 et concept Tridente.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgxYADskZ_B/",
+      "timestamp": "2026-12-10T14:31:53+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "18097281845202065",
       "caption": "Maserati joue son avenir aujourd'hui à 14h : nouveau plan produit et un concept inédit.",
@@ -323,7 +343,7 @@
       "id": "17973992306961126",
       "caption": "Golf GTI 1976 : la GTI retrouve une boîte manuelle.",
       "comments_count": 31,
-      "like_count": 1491,
+      "like_count": 1494,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgSzVbMBCW_/",
       "timestamp": "2026-11-28T17:34:41+0000",
@@ -487,26 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgKtGGyGvNx/",
       "timestamp": "2026-11-25T14:05:59+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18118373087033606",
-      "caption": "Deux drops auto cette semaine : ALD × Porsche et Y-3 × Mercedes F1.",
-      "comments_count": 0,
-      "like_count": 2,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgKkhmjjkNo/",
-      "timestamp": "2026-11-25T12:50:56+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18144754390723507",
-      "caption": "J-1 : Ford dévoile demain sa Hypercar pour Le Mans.",
-      "comments_count": 0,
-      "like_count": 1,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgKcMOGl9hU/",
-      "timestamp": "2026-11-25T11:38:06+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
