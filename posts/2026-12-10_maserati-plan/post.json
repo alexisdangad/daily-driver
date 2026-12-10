@@ -1,19 +1,62 @@
 {
  "slug": "2026-12-10_maserati-plan",
  "status": "auto",
- "cover": {"big": "2028", "unit": "", "caption": "Maserati relance tout :\nnouveau Levante et concept Tridente"},
+ "cover": {
+  "big": "2028",
+  "unit": "",
+  "caption": "Maserati relance tout :\nnouveau Levante et concept Tridente"
+ },
  "photos": [
-  {"candidate": "01", "credit": "Maserati / Stellantis, via Nordisk Bil", "note": "Tridente concept"},
-  {"candidate": "09", "credit": "Stellantis, via Nordisk Bil", "note": "scène Maserati Day"},
-  {"candidate": "08", "credit": "Stellantis, via Nordisk Bil", "note": "Levante avant"},
-  {"candidate": "07", "credit": "Stellantis, via Nordisk Bil", "note": "Levante arrière"}
+  {
+   "candidate": "01",
+   "credit": "Maserati / Stellantis, via Nordisk Bil",
+   "note": "Tridente concept"
+  },
+  {
+   "candidate": "09",
+   "credit": "Stellantis, via Nordisk Bil",
+   "note": "scène Maserati Day"
+  },
+  {
+   "candidate": "08",
+   "credit": "Stellantis, via Nordisk Bil",
+   "note": "Levante avant"
+  }
  ],
  "slides": [
-  {"photo": 0, "layout": "fit", "focus": "50% 55%"},
-  {"photo": 1, "layout": "fit", "focus": "50% 60%", "title": "Maserati\nDay", "text": "À Modène, Maserati présente son propre plan, hors du plan Stellantis 2030. Objectif : couvrir 75 % du marché du luxe, contre 35 % aujourd'hui. Coûts de production en baisse de 20 %."},
-  {"photo": 2, "layout": "fit", "focus": "50% 55%", "title": "Levante\n2028", "text": "Premier modèle entièrement nouveau du plan, produit à Cassino. V6 hybride dérivé du Nettuno, et versions électriques ou à prolongateur d'autonomie sur certains marchés, avec des partenaires chinois."},
-  {"photo": 3, "layout": "fit", "focus": "50% 55%", "title": "Crossover\n2030", "text": "Un grand crossover inspiré de la Quattroporte arrive en 2030. Grecale, GranTurismo, GranCabrio, MCPura et GT2 Stradale seront renouvelées."},
-  {"photo": 0, "layout": "fit", "focus": "50% 55%", "title": "Retour\ndu V8", "text": "Un V8 dérivé du Nettuno animera le premier projet Bottega Fuoriserie en 2028 : moins de 50 exemplaires dans le monde."}
+  {
+   "photo": 0,
+   "layout": "fit",
+   "focus": "50% 55%"
+  },
+  {
+   "photo": 1,
+   "layout": "fit",
+   "focus": "50% 60%",
+   "title": "Maserati\nDay",
+   "text": "À Modène, Maserati présente son propre plan, hors du plan Stellantis 2030. Objectif : couvrir 75 % du marché du luxe, contre 35 % aujourd'hui. Coûts de production en baisse de 20 %."
+  },
+  {
+   "photo": 2,
+   "layout": "fit",
+   "focus": "50% 55%",
+   "title": "Levante\n2028",
+   "text": "Premier modèle entièrement nouveau du plan, produit à Cassino. V6 hybride dérivé du Nettuno, et versions électriques ou à prolongateur d'autonomie sur certains marchés, avec des partenaires chinois."
+  },
+  {
+   "photo": 1,
+   "layout": "fit",
+   "focus": "80% 60%",
+   "title": "Crossover\n2030",
+   "text": "Un grand crossover inspiré de la Quattroporte arrive en 2030. Grecale, GranTurismo, GranCabrio, MCPura et GT2 Stradale seront renouvelées."
+  },
+  {
+   "photo": 0,
+   "layout": "fit",
+   "focus": "50% 55%",
+   "title": "Retour\ndu V8",
+   "text": "Un V8 dérivé du Nettuno animera le premier projet Bottega Fuoriserie en 2028 : moins de 50 exemplaires dans le monde."
+  }
  ],
  "storyFocus": "50% 55%",
  "instagram": {
