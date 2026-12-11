@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-11_reel-dacia",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-11T18:30:00+01:00",
+  "instagram": {
+    "hook": "3 étoiles Euro NCAP seulement pour le Dacia Striker, la plus grande Dacia.",
+    "caption": "Solide au choc (78 % en protection), mais le freinage d'urgence échoue dans les virages et aux intersections : 49 % en évitement des collisions. Même série : VW ID. Polo 4 étoiles, Mercedes VLE 5 étoiles.\n\n💬 3 étoiles, ça te fait renoncer ? Dis-le en commentaire.\n📩 Envoie à ton pote qui hésite sur un Dacia.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Euro NCAP, via Bevolt et Economica ; Dacia, via Híbridos y Eléctricos",
+    "sources": [
+      "iTransports, « Dacia Striker : 3 étoiles Euro NCAP, 49 % en évitement des collisions et 51 % en conduite sûre » (10 décembre 2026)",
+      "Bevolt, « Dacia Striker au crash-test : pourquoi seulement 3 étoiles ? » (9 décembre 2026)"
+    ],
+    "hashtags": "#Dacia #DaciaStriker #EuroNCAP #CrashTest #AutoFR #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-11",
+    "note": "API Instagram (Reel)"
+  }
+}
