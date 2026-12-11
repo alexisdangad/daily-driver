@@ -96,3 +96,6 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 ## 10/12 — bilan
 - Publié : Maserati teaser 12h39, Maserati plan 15h31, Reel Maserati 18h36.
 - Leçon : préparer le Reel le matin ; le cron publish.yml publie les posts programmés même si la session est en pause.
+
+## 11/12 — bilan
+- Publié : Dacia Striker NCAP 12h42, Reel Dacia 18h35 (préparés dès 8h).
