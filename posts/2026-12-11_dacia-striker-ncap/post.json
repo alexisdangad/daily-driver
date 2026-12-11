@@ -1,31 +1,84 @@
 {
- "slug": "2026-12-11_dacia-striker-ncap",
- "status": "auto",
- "cover": {"big": "3", "unit": "★", "caption": "seulement pour le Dacia Striker\nau crash-test Euro NCAP"},
- "photos": [
-  {"candidate": "02", "credit": "Euro NCAP, via Bevolt", "note": "crash frontal"},
-  {"candidate": "15", "credit": "Dacia, via Híbridos y Eléctricos", "note": "Striker route"},
-  {"candidate": "12", "credit": "Euro NCAP, via Economica", "note": "après choc frontal"},
-  {"candidate": "14", "credit": "Euro NCAP, via Economica", "note": "choc latéral"},
-  {"candidate": "13", "credit": "Euro NCAP, via Economica", "note": "poteau"}
- ],
- "slides": [
-  {"photo": 0, "layout": "fit", "focus": "45% 55%"},
-  {"photo": 1, "layout": "fit", "focus": "50% 55%", "title": "La plus grande\nDacia", "text": "Le Striker, break surélevé hybride ou GPL, démarre à 23 490 € en France. Euro NCAP l'a testé avec son nouveau barème 2026."},
-  {"photo": 2, "layout": "fit", "focus": "45% 55%", "title": "Le choc,\nça va", "text": "Protection en cas de collision : 78 %. Sécurité après l'accident : 81 %. Mais pas d'airbag central entre les sièges avant, ce qui coûte des points au choc latéral."},
-  {"photo": 3, "layout": "fit", "focus": "45% 55%", "title": "Les aides,\nnon", "text": "Évitement des collisions : 49 %. Conduite sûre : 51 %. Le freinage d'urgence échoue dans les virages et aux intersections. Pas d'alerte à l'ouverture de porte ni de détection d'enfant oublié."},
-  {"photo": 4, "layout": "fit", "focus": "40% 55%", "title": "Face à\nla concurrence", "text": "Dans la même série de tests, le VW ID. Polo obtient 4 étoiles (5 avec option), le Mercedes VLE 5 étoiles. Dacia n'a pas encore réagi."}
- ],
- "storyFocus": "45% 55%",
- "instagram": {
-  "hook": "3 étoiles Euro NCAP seulement pour le Dacia Striker : solide au choc, mais pénalisé par ses aides à la conduite.",
-  "credit": "Crédit photos : Euro NCAP, via Bevolt et Economica ; Dacia, via Híbridos y Eléctricos",
-  "sources": [
-   "iTransports, « Dacia Striker : 3 étoiles Euro NCAP, 49 % en évitement des collisions et 51 % en conduite sûre » (10 décembre 2026)",
-   "Bevolt, « Dacia Striker au crash-test : pourquoi seulement 3 étoiles ? » (9 décembre 2026)",
-   "Economica.net, « Dacia Striker, doar trei stele Euro NCAP » (décembre 2026)"
+  "slug": "2026-12-11_dacia-striker-ncap",
+  "status": "auto",
+  "cover": {
+    "big": "3",
+    "unit": "★",
+    "caption": "seulement pour le Dacia Striker\nau crash-test Euro NCAP"
+  },
+  "photos": [
+    {
+      "candidate": "02",
+      "credit": "Euro NCAP, via Bevolt",
+      "note": "crash frontal"
+    },
+    {
+      "candidate": "15",
+      "credit": "Dacia, via Híbridos y Eléctricos",
+      "note": "Striker route"
+    },
+    {
+      "candidate": "12",
+      "credit": "Euro NCAP, via Economica",
+      "note": "après choc frontal"
+    },
+    {
+      "candidate": "14",
+      "credit": "Euro NCAP, via Economica",
+      "note": "choc latéral"
+    },
+    {
+      "candidate": "13",
+      "credit": "Euro NCAP, via Economica",
+      "note": "poteau"
+    }
   ],
-  "hashtags": "#Dacia #DaciaStriker #EuroNCAP #CrashTest #Securite #VoitureHybride #AutoFR #DailyDriver",
-  "caption": "3 étoiles. La plus grande Dacia passe le crash-test Euro NCAP, version 2026, et s'arrête au milieu du classement.\n\nAu choc, le Striker tient : 78 % en protection, 81 % après l'accident. Ce sont les aides qui coulent la note : 49 % en évitement des collisions, freinage d'urgence en échec dans les virages et aux intersections, pas d'alerte d'ouverture de porte ni de détection d'enfant oublié.\n\nMême série : VW ID. Polo 4 étoiles, Mercedes VLE 5 étoiles. Prix du Striker : dès 23 490 €.\n\n💬 3 étoiles, ça te fait renoncer ? Dis-le en commentaire.\n📩 Envoie à ton pote qui hésite sur un Dacia.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
- }
+  "slides": [
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "45% 55%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "50% 55%",
+      "title": "La plus grande\nDacia",
+      "text": "Le Striker, break surélevé hybride ou GPL, démarre à 23 490 € en France. Euro NCAP l'a testé avec son nouveau barème 2026."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "45% 55%",
+      "title": "Le choc,\nça va",
+      "text": "Protection en cas de collision : 78 %. Sécurité après l'accident : 81 %. Mais pas d'airbag central entre les sièges avant, ce qui coûte des points au choc latéral."
+    },
+    {
+      "photo": 3,
+      "layout": "fit",
+      "focus": "45% 55%",
+      "title": "Les aides,\nnon",
+      "text": "Évitement des collisions : 49 %. Conduite sûre : 51 %. Le freinage d'urgence échoue dans les virages et aux intersections. Pas d'alerte à l'ouverture de porte ni de détection d'enfant oublié."
+    },
+    {
+      "photo": 4,
+      "layout": "fit",
+      "focus": "40% 55%",
+      "title": "Face à\nla concurrence",
+      "text": "Dans la même série de tests, le VW ID. Polo obtient 4 étoiles (5 avec option), le Mercedes VLE 5 étoiles. Dacia n'a pas encore réagi."
+    }
+  ],
+  "storyFocus": "45% 55%",
+  "instagram": {
+    "hook": "3 étoiles Euro NCAP seulement pour le Dacia Striker : solide au choc, mais pénalisé par ses aides à la conduite.",
+    "credit": "Crédit photos : Euro NCAP, via Bevolt et Economica ; Dacia, via Híbridos y Eléctricos",
+    "sources": [
+      "iTransports, « Dacia Striker : 3 étoiles Euro NCAP, 49 % en évitement des collisions et 51 % en conduite sûre » (10 décembre 2026)",
+      "Bevolt, « Dacia Striker au crash-test : pourquoi seulement 3 étoiles ? » (9 décembre 2026)",
+      "Economica.net, « Dacia Striker, doar trei stele Euro NCAP » (décembre 2026)"
+    ],
+    "hashtags": "#Dacia #DaciaStriker #EuroNCAP #CrashTest #Securite #VoitureHybride #AutoFR #DailyDriver",
+    "caption": "3 étoiles. La plus grande Dacia passe le crash-test Euro NCAP, version 2026, et s'arrête au milieu du classement.\n\nAu choc, le Striker tient : 78 % en protection, 81 % après l'accident. Ce sont les aides qui coulent la note : 49 % en évitement des collisions, freinage d'urgence en échec dans les virages et aux intersections, pas d'alerte d'ouverture de porte ni de détection d'enfant oublié.\n\nMême série : VW ID. Polo 4 étoiles, Mercedes VLE 5 étoiles. Prix du Striker : dès 23 490 €.\n\n💬 3 étoiles, ça te fait renoncer ? Dis-le en commentaire.\n📩 Envoie à ton pote qui hésite sur un Dacia.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  },
+  "publish_at": "2026-12-11T12:35:00+01:00"
 }
