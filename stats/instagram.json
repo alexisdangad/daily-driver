@@ -1,14 +1,34 @@
 {
-  "generated_at": "2026-12-11T09:42:07.592Z",
+  "generated_at": "2026-12-11T17:36:14.558Z",
   "account": {
     "id": "17841457616569954",
     "followers_count": 211,
     "follows_count": 78,
-    "media_count": 181,
+    "media_count": 183,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "18113087089946942",
+      "caption": "3 étoiles Euro NCAP seulement pour le Dacia Striker, la plus grande Dacia.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dg0Rw3FhTN8/",
+      "timestamp": "2026-12-11T17:35:34+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
+    {
+      "id": "18384644278215693",
+      "caption": "3 étoiles Euro NCAP seulement pour le Dacia Striker : solide au choc, mais pénalisé par ses aides à la conduite.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgzpW-qHM27/",
+      "timestamp": "2026-12-11T11:42:02+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "18138239131707321",
       "caption": "Maserati remet le Trident en marche : nouveau Levante 2028, crossover 2030, retour du V8 et concept Tridente.",
@@ -487,26 +507,6 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgLFI1eBk71/",
       "timestamp": "2026-11-25T17:36:22+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18142507024620289",
-      "caption": "Abonné Tempo ? Ne recharge pas ta voiture électrique demain entre 6h et 22h.",
-      "comments_count": 0,
-      "like_count": 1,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgK8H28jfqG/",
-      "timestamp": "2026-11-25T16:17:18+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18118821986026231",
-      "caption": "Levi's × L'Art de L'Automobile : le denim qui garde la trace du pneu.",
-      "comments_count": 0,
-      "like_count": 1,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgKtGGyGvNx/",
-      "timestamp": "2026-11-25T14:05:59+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
