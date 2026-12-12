@@ -1,19 +1,29 @@
 {
-  "generated_at": "2026-12-12T11:40:08.521Z",
+  "generated_at": "2026-12-12T17:35:06.655Z",
   "account": {
     "id": "17841457616569954",
-    "followers_count": 213,
+    "followers_count": 212,
     "follows_count": 78,
-    "media_count": 184,
+    "media_count": 185,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
     {
+      "id": "18142289668733339",
+      "caption": "200 000 voitures électriques sorties de l'usine Renault de Douai en 2026 : du jamais-vu depuis 2006.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dg22biaoqvc/",
+      "timestamp": "2026-12-12T17:34:40+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
+    {
       "id": "18131424238920692",
       "caption": "Plus de 200 000 voitures électriques sorties de Douai en 2026 : du jamais-vu depuis 2006.",
       "comments_count": 0,
-      "like_count": 0,
+      "like_count": 1,
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Dg2N1NHDi-o/",
       "timestamp": "2026-12-12T11:39:24+0000",
@@ -43,7 +53,7 @@
       "id": "18138239131707321",
       "caption": "Maserati remet le Trident en marche : nouveau Levante 2028, crossover 2030, retour du V8 et concept Tridente.",
       "comments_count": 0,
-      "like_count": 7,
+      "like_count": 8,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgxtC4VAEyT/",
       "timestamp": "2026-12-10T17:36:13+0000",
@@ -473,7 +483,7 @@
       "id": "18102167465100314",
       "caption": "Ford GT41 : la Ford du retour au Mans, 60 ans après la GT40.",
       "comments_count": 14,
-      "like_count": 1933,
+      "like_count": 1935,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgNproxT38V/",
       "timestamp": "2026-11-26T17:34:11+0000",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgNAuiIDmOs/",
       "timestamp": "2026-11-26T11:35:51+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18010246008007847",
-      "caption": "Bugatti a failli remplacer la Chiron par un SUV électrique.",
-      "comments_count": 0,
-      "like_count": 1,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgLMBwZGvDA/",
-      "timestamp": "2026-11-25T18:36:17+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
