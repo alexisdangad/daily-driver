@@ -99,3 +99,6 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 
 ## 11/12 — bilan
 - Publié : Dacia Striker NCAP 12h42, Reel Dacia 18h35 (préparés dès 8h).
+
+## 12/12 — bilan
+- Publié : Renault Douai 12h39, Reel Douai 18h34.
