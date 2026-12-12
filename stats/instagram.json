@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T17:36:14.558Z",
+  "generated_at": "2026-12-12T02:56:59.161Z",
   "account": {
     "id": "17841457616569954",
-    "followers_count": 211,
+    "followers_count": 212,
     "follows_count": 78,
     "media_count": 183,
     "username": "dailydriver_media"
@@ -12,8 +12,8 @@
     {
       "id": "18113087089946942",
       "caption": "3 étoiles Euro NCAP seulement pour le Dacia Striker, la plus grande Dacia.",
-      "comments_count": 0,
-      "like_count": 0,
+      "comments_count": 1,
+      "like_count": 8,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dg0Rw3FhTN8/",
       "timestamp": "2026-12-11T17:35:34+0000",
@@ -23,7 +23,7 @@
       "id": "18384644278215693",
       "caption": "3 étoiles Euro NCAP seulement pour le Dacia Striker : solide au choc, mais pénalisé par ses aides à la conduite.",
       "comments_count": 0,
-      "like_count": 0,
+      "like_count": 1,
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgzpW-qHM27/",
       "timestamp": "2026-12-11T11:42:02+0000",
@@ -363,7 +363,7 @@
       "id": "17973992306961126",
       "caption": "Golf GTI 1976 : la GTI retrouve une boîte manuelle.",
       "comments_count": 32,
-      "like_count": 1496,
+      "like_count": 1498,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgSzVbMBCW_/",
       "timestamp": "2026-11-28T17:34:41+0000",
