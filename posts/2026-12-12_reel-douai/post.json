@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-12_reel-douai",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-12T18:30:00+01:00",
+  "instagram": {
+    "hook": "200 000 voitures électriques sorties de l'usine Renault de Douai en 2026 : du jamais-vu depuis 2006.",
+    "caption": "Six modèles sur une seule ligne : Renault 5, Mégane, Scénic, Alpine A290, Nissan Micra, Mitsubishi Eclipse Cross. 1 130 voitures par jour, contre 400 il y a trois ans.\n\n💬 Tu roules en R5 made in Douai ? Dis-le en commentaire.\n📩 Envoie à ton pote du Nord.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Renault, via Bevolt et L'argus",
+    "sources": [
+      "Bevolt, « Renault Douai : du jamais vu depuis 20 ans grâce à la R5 » (10 décembre 2026)",
+      "Autoactu, « Renault produira plus de 200.000 voitures électriques à Douai en 2026 » (10 décembre 2026)"
+    ],
+    "hashtags": "#Renault #Douai #Renault5 #AlpineA290 #MadeInFrance #UsineFrance #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-12",
+    "note": "API Instagram (Reel)"
+  }
+}
