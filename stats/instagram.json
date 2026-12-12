@@ -1,18 +1,28 @@
 {
-  "generated_at": "2026-12-12T02:56:59.161Z",
+  "generated_at": "2026-12-12T11:40:08.521Z",
   "account": {
     "id": "17841457616569954",
-    "followers_count": 212,
+    "followers_count": 213,
     "follows_count": 78,
-    "media_count": 183,
+    "media_count": 184,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
     {
+      "id": "18131424238920692",
+      "caption": "Plus de 200 000 voitures électriques sorties de Douai en 2026 : du jamais-vu depuis 2006.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dg2N1NHDi-o/",
+      "timestamp": "2026-12-12T11:39:24+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
+    {
       "id": "18113087089946942",
       "caption": "3 étoiles Euro NCAP seulement pour le Dacia Striker, la plus grande Dacia.",
-      "comments_count": 1,
+      "comments_count": 2,
       "like_count": 8,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dg0Rw3FhTN8/",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgLMBwZGvDA/",
       "timestamp": "2026-11-25T18:36:17+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18081057350563348",
-      "caption": "Porsche 718 Boxster électrique : moins de 3 s de 0 à 100.",
-      "comments_count": 4,
-      "like_count": 45,
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgLFI1eBk71/",
-      "timestamp": "2026-11-25T17:36:22+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
