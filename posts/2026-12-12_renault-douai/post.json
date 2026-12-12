@@ -1,0 +1,29 @@
+{
+ "slug": "2026-12-12_renault-douai",
+ "status": "auto",
+ "cover": {"big": "200 000", "unit": "", "caption": "électriques sorties de Douai en 2026.\nDu jamais-vu depuis 2006"},
+ "photos": [
+  {"candidate": "01", "credit": "Renault, via Bevolt", "note": "façade Douai"},
+  {"candidate": "06", "credit": "Renault, via L'argus", "note": "500 000"},
+  {"candidate": "04", "credit": "Renault, via L'argus", "note": "ElectriCity"},
+  {"candidate": "07", "credit": "Renault, via L'argus", "note": "Trafic"}
+ ],
+ "slides": [
+  {"photo": 0, "layout": "fit", "focus": "45% 55%"},
+  {"photo": 1, "layout": "fit", "focus": "50% 55%", "title": "500 000\ndepuis 2022", "text": "C'est le nombre de voitures électriques assemblées à Douai depuis la conversion de l'usine en 2022. Plus de 200 000 rien que cette année, contre 156 000 en 2025."},
+  {"photo": 2, "layout": "fit", "focus": "40% 55%", "title": "6 modèles,\n1 ligne", "text": "Renault 5, Mégane, Scénic, Alpine A290, Nissan Micra et Mitsubishi Eclipse Cross. 1 130 voitures par jour en trois équipes, contre 400 il y a trois ans."},
+  {"photo": 3, "layout": "fit", "focus": "50% 60%", "title": "Toute la\nFrance tourne", "text": "Production des usines françaises de Renault : +20 % en 2026, 90 % de capacité utilisée. Maubeuge (R4, Kangoo), Batilly (Master), Sandouville (Trafic électrique)."}
+ ],
+ "storyFocus": "45% 55%",
+ "instagram": {
+  "hook": "Plus de 200 000 voitures électriques sorties de Douai en 2026 : du jamais-vu depuis 2006.",
+  "credit": "Crédit photos : Renault, via Bevolt et L'argus",
+  "sources": [
+   "Bevolt, « Renault Douai : du jamais vu depuis 20 ans grâce à la R5 » (10 décembre 2026)",
+   "Autoactu, « Renault produira plus de 200.000 voitures électriques à Douai en 2026 » (10 décembre 2026)",
+   "L'argus, « Les usines françaises de Renault tournent à plein régime » (décembre 2026)"
+  ],
+  "hashtags": "#Renault #Douai #ElectriCity #Renault5 #AlpineA290 #MadeInFrance #UsineFrance #VoitureElectrique #DailyDriver",
+  "caption": "Douai n'avait pas autant produit depuis 2006. Plus de 200 000 voitures électriques sortiront de l'usine Renault cette année, contre 156 000 en 2025.\n\nSix modèles sur une seule ligne : Renault 5, Mégane, Scénic, Alpine A290, Nissan Micra, Mitsubishi Eclipse Cross. 1 130 voitures par jour, en trois équipes. 500 000 électriques assemblées depuis 2022.\n\nLes usines françaises de Renault produisent 20 % de plus qu'en 2025.\n\n💬 Tu roules en R5 made in Douai ? Dis-le en commentaire.\n📩 Envoie à ton pote du Nord.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+ }
+}
