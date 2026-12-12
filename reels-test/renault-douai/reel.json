@@ -2,6 +2,6 @@
 {"groups":[{"big":["200 000",0]},{"big":["voitures électriques",3]},{"small":[["sorties",5],["d'une",6],["seule",7]],"big":["usine française",8]}],"cuts":[["up01",0],["up04",5]]},
 {"groups":[{"small":[["à",0]],"big":["Douai",1]},{"big":["Renault",2]},{"small":[["n'avait",3],["pas",4],["autant",5]],"big":["produit",6]},{"small":[["depuis",7]],"big":["2006",8]}],"cuts":[["up04",0],["up01",7]]},
 {"groups":[{"big":["6 modèles",0]},{"small":[["sur",2],["une",3],["seule",4]],"big":["ligne",5]},{"small":[["de",6],["la",7]],"big":["Renault 5",8]},{"small":[["à",10],["l'Alpine",11]],"big":["A290",12]}],"cuts":[["up06",0],["up01",6]]},
-{"groups":[{"big":["1 130 voitures",0]},{"small":[["par",3]],"big":["jour",4]},{"small":[["contre",5]],"big":["400",6]},{"small":[["il",8],["y",9],["a",10]],"big":["3 ans",11]}],"cuts":[["up06",0],["up07",5]]},
+{"groups":[{"big":["1 130 voitures",0]},{"small":[["par",3]],"big":["jour",4]},{"small":[["contre",5]],"big":["400",6]},{"small":[["il",8],["y",9],["a",10]],"big":["3 ans",11]}],"cuts":[["up06",0],["up04",5]]},
 {"groups":[{"small":[["tu",0],["roules",1],["en",2]],"big":["R5",3]},{"big":["made in Douai ?",4]},{"big":["dis-le",8]},{"small":[["en",9]],"big":["commentaire",10]}],"cuts":[["up04",0],["up01",8]]}
 ]}
