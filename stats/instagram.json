@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-13T07:30:05.459Z",
+  "generated_at": "2026-12-13T11:40:48.461Z",
   "account": {
     "id": "17841457616569954",
     "followers_count": 212,
     "follows_count": 77,
-    "media_count": 185,
+    "media_count": 186,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "18146841553720525",
+      "caption": "La Chine dépasse les 10 millions de voitures exportées en onze mois, une première.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dg4yw-kpZpt/",
+      "timestamp": "2026-12-13T11:40:26+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "18142289668733339",
       "caption": "200 000 voitures électriques sorties de l'usine Renault de Douai en 2026 : du jamais-vu depuis 2006.",
@@ -383,7 +393,7 @@
       "id": "17973992306961126",
       "caption": "Golf GTI 1976 : la GTI retrouve une boîte manuelle.",
       "comments_count": 32,
-      "like_count": 1498,
+      "like_count": 1500,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgSzVbMBCW_/",
       "timestamp": "2026-11-28T17:34:41+0000",
@@ -483,7 +493,7 @@
       "id": "18102167465100314",
       "caption": "Ford GT41 : la Ford du retour au Mans, 60 ans après la GT40.",
       "comments_count": 14,
-      "like_count": 1937,
+      "like_count": 1938,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgNproxT38V/",
       "timestamp": "2026-11-26T17:34:11+0000",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgNew_HFODB/",
       "timestamp": "2026-11-26T15:58:19+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18135150013793978",
-      "caption": "GP du Qatar : les 3 enjeux du week-end.",
-      "comments_count": 0,
-      "like_count": 2,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgNAuiIDmOs/",
-      "timestamp": "2026-11-26T11:35:51+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
