@@ -1,28 +1,67 @@
 {
- "slug": "2026-12-13_chine-10-millions",
- "status": "auto",
- "cover": {"big": "10 M", "unit": "", "caption": "de voitures exportées par la Chine\nen onze mois. Une première"},
- "photos": [
-  {"candidate": "03", "credit": "China Expo, via MotorsActu", "note": "port"},
-  {"candidate": "06", "credit": "via The Standard", "note": "parking export"},
-  {"candidate": "05", "credit": "AP, via WCAX", "note": "usine Zeekr"}
- ],
- "slides": [
-  {"photo": 0, "layout": "fit", "focus": "50% 55%"},
-  {"photo": 1, "layout": "fit", "focus": "50% 50%", "title": "+62 %", "text": "De janvier à novembre 2026, la Chine a exporté 10,3 millions de véhicules, contre 7,09 millions sur toute l'année 2025. Novembre seul : 1,03 million."},
-  {"photo": 2, "layout": "fit", "focus": "40% 55%", "title": "La moitié\nélectrifiée", "text": "Pour la première fois, les voitures électriques et hybrides rechargeables dépassent la moitié des exportations : 5,17 millions, soit 50,2 %."},
-  {"photo": 0, "layout": "fit", "focus": "80% 55%", "title": "Chery\ndevant BYD", "text": "Premier exportateur : Chery, environ 1,94 million de véhicules. Puis BYD (1,68 million), SAIC (1,48 million) et Geely (1,01 million). Pendant ce temps, le marché intérieur chinois recule."}
- ],
- "storyFocus": "50% 55%",
- "instagram": {
-  "hook": "La Chine dépasse les 10 millions de voitures exportées en onze mois, une première.",
-  "credit": "Crédit photos : China Expo, via MotorsActu ; AP, via WCAX ; via The Standard",
-  "sources": [
-   "MotorsActu, « La Chine dépasse 10 millions de véhicules exportés en onze mois » (13 décembre 2026)",
-   "AP via WCAX, « China passenger car exports soar nearly 43% in November as total vehicle exports surpass 10 million » (10 décembre 2026)",
-   "The Standard, « China annual vehicle exports top 10 million for first time: industry group » (10 décembre 2026)"
+  "slug": "2026-12-13_chine-10-millions",
+  "status": "auto",
+  "cover": {
+    "big": "10 M",
+    "unit": "",
+    "caption": "de voitures exportées par la Chine\nen onze mois. Une première"
+  },
+  "photos": [
+    {
+      "candidate": "03",
+      "credit": "China Expo, via MotorsActu",
+      "note": "port"
+    },
+    {
+      "candidate": "06",
+      "credit": "via The Standard",
+      "note": "parking export"
+    },
+    {
+      "candidate": "05",
+      "credit": "AP, via WCAX",
+      "note": "usine Zeekr"
+    }
   ],
-  "hashtags": "#Chine #BYD #Chery #Geely #Export #VoitureElectrique #IndustrieAuto #DailyDriver",
-  "caption": "10,3 millions. C'est le nombre de véhicules que la Chine a exportés entre janvier et novembre, un record absolu et +62 % sur un an.\n\nPour la première fois, plus de la moitié sont électriques ou hybrides rechargeables. Chery mène (environ 1,94 million), devant BYD (1,68 million), SAIC et Geely. Pendant ce temps, le marché intérieur chinois recule.\n\n💬 Tu roulerais en chinoise ? Dis-le en commentaire.\n📩 Envoie à ton pote qui ne jure que par l'allemande.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
- }
+  "slides": [
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "50% 55%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "50% 50%",
+      "title": "+62 %",
+      "text": "De janvier à novembre 2026, la Chine a exporté 10,3 millions de véhicules, contre 7,09 millions sur toute l'année 2025. Novembre seul : 1,03 million."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "40% 55%",
+      "title": "La moitié\nélectrifiée",
+      "text": "Pour la première fois, les voitures électriques et hybrides rechargeables dépassent la moitié des exportations : 5,17 millions, soit 50,2 %."
+    },
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "80% 55%",
+      "title": "Chery\ndevant BYD",
+      "text": "Premier exportateur : Chery, environ 1,94 million de véhicules. Puis BYD (1,68 million), SAIC (1,48 million) et Geely (1,01 million). Pendant ce temps, le marché intérieur chinois recule."
+    }
+  ],
+  "storyFocus": "50% 55%",
+  "instagram": {
+    "hook": "La Chine dépasse les 10 millions de voitures exportées en onze mois, une première.",
+    "credit": "Crédit photos : China Expo, via MotorsActu ; AP, via WCAX ; via The Standard",
+    "sources": [
+      "MotorsActu, « La Chine dépasse 10 millions de véhicules exportés en onze mois » (13 décembre 2026)",
+      "AP via WCAX, « China passenger car exports soar nearly 43% in November as total vehicle exports surpass 10 million » (10 décembre 2026)",
+      "The Standard, « China annual vehicle exports top 10 million for first time: industry group » (10 décembre 2026)"
+    ],
+    "hashtags": "#Chine #BYD #Chery #Geely #Export #VoitureElectrique #IndustrieAuto #DailyDriver",
+    "caption": "10,3 millions. C'est le nombre de véhicules que la Chine a exportés entre janvier et novembre, un record absolu et +62 % sur un an.\n\nPour la première fois, plus de la moitié sont électriques ou hybrides rechargeables. Chery mène (environ 1,94 million), devant BYD (1,68 million), SAIC et Geely. Pendant ce temps, le marché intérieur chinois recule.\n\n💬 Tu roulerais en chinoise ? Dis-le en commentaire.\n📩 Envoie à ton pote qui ne jure que par l'allemande.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  },
+  "publish_at": "2026-12-13T12:35:00+01:00"
 }
