@@ -102,3 +102,7 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 
 ## 12/12 — bilan
 - Publié : Renault Douai 12h39, Reel Douai 18h34.
+
+## 13/12 — bilan
+- Publié : Chine 10 M 12h40, Reel Chine 18h34.
+- Skyline : reveal 14/12 à 17h JST = 9h Paris, live Tokyo, Nissan Global Newsroom.
