@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-13_reel-chine",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-13T18:30:00+01:00",
+  "instagram": {
+    "hook": "10 millions de voitures exportées en onze mois : la Chine pulvérise son record.",
+    "caption": "+62 % sur un an, et pour la première fois plus de la moitié sont électriques ou hybrides rechargeables. Chery en tête, devant BYD, SAIC et Geely.\n\n💬 Tu roulerais en chinoise ? Dis-le en commentaire.\n📩 Envoie à ton pote qui ne jure que par l'allemande.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : China Expo, via MotorsActu ; AP, via WCAX ; via The Standard",
+    "sources": [
+      "MotorsActu, « La Chine dépasse 10 millions de véhicules exportés en onze mois » (13 décembre 2026)",
+      "AP via WCAX, « China passenger car exports soar nearly 43% in November as total vehicle exports surpass 10 million » (10 décembre 2026)"
+    ],
+    "hashtags": "#Chine #BYD #Chery #Export #VoitureElectrique #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-13",
+    "note": "API Instagram (Reel)"
+  }
+}
