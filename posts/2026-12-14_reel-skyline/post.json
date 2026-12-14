@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-14_reel-skyline",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-14T18:30:00+01:00",
+  "instagram": {
+    "hook": "La nouvelle Nissan Skyline est là : V6 biturbo, propulsion, boîte manuelle et feux ronds.",
+    "caption": "Dévoilée aujourd'hui à Tokyo. Design inspiré de la Skyline GT-R « Hakosuka » de 1969, V6 3.0 biturbo, propulsion, manuelle 6 rapports ou auto 9 rapports. Puissance officielle au printemps.\n\n💬 Réussie ou pas ? Dis-le en commentaire.\n📩 Envoie à ton pote fan de JDM.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Nissan, via The Drive",
+    "sources": [
+      "Nissan, présentation mondiale de la nouvelle Skyline en direct de Tokyo (14 décembre 2026)",
+      "The Drive, « The New Nissan Skyline Is Here: Manual, RWD, and R34 Vibes Mashed With Old-School Soul » (14 décembre 2026)"
+    ],
+    "hashtags": "#Nissan #Skyline #NissanSkyline #Hakosuka #JDM #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-14",
+    "note": "API Instagram (Reel)"
+  }
+}
