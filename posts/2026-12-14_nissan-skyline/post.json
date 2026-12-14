@@ -1,30 +1,83 @@
 {
- "slug": "2026-12-14_nissan-skyline",
- "status": "auto",
- "cover": {"big": "SKYLINE", "unit": "", "caption": "V6 biturbo, propulsion, boîte manuelle :\nla nouvelle Nissan Skyline est là"},
- "photos": [
-  {"candidate": "01", "credit": "Nissan, via The Drive", "note": "tunnel avant"},
-  {"candidate": "08", "credit": "Nissan, via The Drive", "note": "face avant"},
-  {"candidate": "06", "credit": "Nissan, via The Drive", "note": "feux ronds"},
-  {"candidate": "09", "credit": "Nissan, via The Drive", "note": "intérieur manuelle"},
-  {"candidate": "07", "credit": "Nissan, via The Drive", "note": "arrière route"}
- ],
- "slides": [
-  {"photo": 0, "layout": "fit", "focus": "40% 55%"},
-  {"photo": 1, "layout": "fit", "focus": "55% 50%", "title": "Clin d'œil\nà 1969", "text": "Phares horizontaux et calandre fine inspirés de la Skyline GT-R « Hakosuka » de 1969. Les feux de jour verticaux rappellent les bandes d'une GT-R de course de la même année."},
-  {"photo": 2, "layout": "fit", "focus": "50% 50%", "title": "Les feux\nronds", "text": "À l'arrière, les quatre feux ronds reviennent. Logo « S » sur le capot, badges GT sur les ailes, script Skyline sur les flancs."},
-  {"photo": 3, "layout": "fit", "focus": "45% 55%", "title": "Manuelle\nau choix", "text": "Propulsion uniquement. Boîte manuelle 6 rapports ou automatique 9 rapports. À bord, un écran de 12,3 pouces et un vrai bouton de volume."},
-  {"photo": 4, "layout": "fit", "focus": "45% 55%", "title": "Puissance\nau printemps", "text": "V6 3.0 biturbo de la famille VR30, celui de la Nissan Z. Les chiffres officiels arrivent au printemps. Aux États-Unis, elle reviendra en Infiniti Q50 en 2027."}
- ],
- "storyFocus": "40% 55%",
- "instagram": {
-  "hook": "La nouvelle Nissan Skyline est là : V6 biturbo, propulsion, boîte manuelle et clins d'œil à la GT-R de 1969.",
-  "credit": "Crédit photos : Nissan, via The Drive",
-  "sources": [
-   "Nissan, présentation mondiale de la nouvelle Skyline en direct de Tokyo (14 décembre 2026)",
-   "The Drive, « The New Nissan Skyline Is Here: Manual, RWD, and R34 Vibes Mashed With Old-School Soul » (14 décembre 2026)"
+  "slug": "2026-12-14_nissan-skyline",
+  "status": "auto",
+  "cover": {
+    "big": "SKYLINE",
+    "unit": "",
+    "caption": "V6 biturbo, propulsion, boîte manuelle :\nla nouvelle Nissan Skyline est là"
+  },
+  "photos": [
+    {
+      "candidate": "01",
+      "credit": "Nissan, via The Drive",
+      "note": "tunnel avant"
+    },
+    {
+      "candidate": "08",
+      "credit": "Nissan, via The Drive",
+      "note": "face avant"
+    },
+    {
+      "candidate": "06",
+      "credit": "Nissan, via The Drive",
+      "note": "feux ronds"
+    },
+    {
+      "candidate": "09",
+      "credit": "Nissan, via The Drive",
+      "note": "intérieur manuelle"
+    },
+    {
+      "candidate": "07",
+      "credit": "Nissan, via The Drive",
+      "note": "arrière route"
+    }
   ],
-  "hashtags": "#Nissan #Skyline #NissanSkyline #Hakosuka #JDM #V6 #ManualGearbox #InfinitiQ50 #DailyDriver",
-  "caption": "Elle est enfin là. Nissan dévoile à Tokyo la nouvelle Skyline, la première vraie nouvelle génération depuis plus de dix ans.\n\nLa recette : V6 3.0 biturbo, propulsion, boîte manuelle 6 rapports ou automatique 9 rapports. Le design pioche dans la Skyline GT-R « Hakosuka » de 1969, avec les quatre feux ronds à l'arrière.\n\nPuissance officielle annoncée au printemps. Aux États-Unis, elle reviendra en Infiniti Q50 en 2027.\n\n💬 Réussie ou pas ? Dis-le en commentaire.\n📩 Envoie à ton pote fan de JDM.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
- }
+  "slides": [
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "40% 55%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "55% 50%",
+      "title": "Clin d'œil\nà 1969",
+      "text": "Phares horizontaux et calandre fine inspirés de la Skyline GT-R « Hakosuka » de 1969. Les feux de jour verticaux rappellent les bandes d'une GT-R de course de la même année."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "50% 50%",
+      "title": "Les feux\nronds",
+      "text": "À l'arrière, les quatre feux ronds reviennent. Logo « S » sur le capot, badges GT sur les ailes, script Skyline sur les flancs."
+    },
+    {
+      "photo": 3,
+      "layout": "fit",
+      "focus": "45% 55%",
+      "title": "Manuelle\nau choix",
+      "text": "Propulsion uniquement. Boîte manuelle 6 rapports ou automatique 9 rapports. À bord, un écran de 12,3 pouces et un vrai bouton de volume."
+    },
+    {
+      "photo": 4,
+      "layout": "fit",
+      "focus": "45% 55%",
+      "title": "Puissance\nau printemps",
+      "text": "V6 3.0 biturbo de la famille VR30, celui de la Nissan Z. Les chiffres officiels arrivent au printemps. Aux États-Unis, elle reviendra en Infiniti Q50 en 2027."
+    }
+  ],
+  "storyFocus": "40% 55%",
+  "instagram": {
+    "hook": "La nouvelle Nissan Skyline est là : V6 biturbo, propulsion, boîte manuelle et clins d'œil à la GT-R de 1969.",
+    "credit": "Crédit photos : Nissan, via The Drive",
+    "sources": [
+      "Nissan, présentation mondiale de la nouvelle Skyline en direct de Tokyo (14 décembre 2026)",
+      "The Drive, « The New Nissan Skyline Is Here: Manual, RWD, and R34 Vibes Mashed With Old-School Soul » (14 décembre 2026)"
+    ],
+    "hashtags": "#Nissan #Skyline #NissanSkyline #Hakosuka #JDM #V6 #ManualGearbox #InfinitiQ50 #DailyDriver",
+    "caption": "Elle est enfin là. Nissan dévoile à Tokyo la nouvelle Skyline, la première vraie nouvelle génération depuis plus de dix ans.\n\nLa recette : V6 3.0 biturbo, propulsion, boîte manuelle 6 rapports ou automatique 9 rapports. Le design pioche dans la Skyline GT-R « Hakosuka » de 1969, avec les quatre feux ronds à l'arrière.\n\nPuissance officielle annoncée au printemps. Aux États-Unis, elle reviendra en Infiniti Q50 en 2027.\n\n💬 Réussie ou pas ? Dis-le en commentaire.\n📩 Envoie à ton pote fan de JDM.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  },
+  "publish_at": "2026-12-14T09:28:25+01:00"
 }
