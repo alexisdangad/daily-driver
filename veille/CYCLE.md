@@ -106,3 +106,7 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 ## 13/12 — bilan
 - Publié : Chine 10 M 12h40, Reel Chine 18h34.
 - Skyline : reveal 14/12 à 17h JST = 9h Paris, live Tokyo, Nissan Global Newsroom.
+
+## 14/12 — bilan
+- Publié : Nissan Skyline 09h31 (dès le reveal), Reel Skyline 18h35.
+- Photos The Drive : 2 images intérieur marquées « Made with Google AI » écartées.
