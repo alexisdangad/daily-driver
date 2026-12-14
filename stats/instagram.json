@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-13T23:04:05.531Z",
+  "generated_at": "2026-12-14T08:32:07.471Z",
   "account": {
     "id": "17841457616569954",
     "followers_count": 212,
     "follows_count": 77,
-    "media_count": 187,
+    "media_count": 188,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "17924077992459566",
+      "caption": "La nouvelle Nissan Skyline est là : V6 biturbo, propulsion, boîte manuelle et clins d'œil à la GT-R de 1969.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dg7B7Z5IJPa/",
+      "timestamp": "2026-12-14T08:31:34+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "18020728328750458",
       "caption": "10 millions de voitures exportées en onze mois : la Chine pulvérise son record.",
@@ -193,7 +203,7 @@
       "id": "17921350713541199",
       "caption": "25 millions de dollars n'ont pas suffi pour la Porsche 917K de Steve McQueen.",
       "comments_count": 0,
-      "like_count": 5,
+      "like_count": 6,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgiQFWVz-z9/",
       "timestamp": "2026-12-04T17:34:29+0000",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgNu1stIwh0/",
       "timestamp": "2026-11-26T18:18:58+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18102167465100314",
-      "caption": "Ford GT41 : la Ford du retour au Mans, 60 ans après la GT40.",
-      "comments_count": 14,
-      "like_count": 1938,
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgNproxT38V/",
-      "timestamp": "2026-11-26T17:34:11+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
