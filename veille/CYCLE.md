@@ -110,3 +110,7 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 ## 14/12 — bilan
 - Publié : Nissan Skyline 09h31 (dès le reveal), Reel Skyline 18h35.
 - Photos The Drive : 2 images intérieur marquées « Made with Google AI » écartées.
+
+## 15/12 — bilan
+- Publié : Péages 2027 12h40, Tesla Assisted Driving UE 15h14, Reel Tesla 18h35.
+- Écarté : carte Reuters (infographie texte anglais).
