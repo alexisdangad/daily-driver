@@ -23,11 +23,6 @@
    "note": "écran"
   },
   {
-   "candidate": "13",
-   "credit": "via Boursorama",
-   "note": "carte"
-  },
-  {
    "candidate": "10",
    "credit": "Electrek",
    "note": "volant"
@@ -54,14 +49,14 @@
    "text": "Le « FSD » devient « Tesla Assisted Driving ». Dépassement de vitesse limité à 10 %, mains sur le volant au-dessus de 130 km/h, surveillance du conducteur renforcée. Réservé aux Tesla équipées du matériel HW4."
   },
   {
-   "photo": 3,
-   "layout": "cover",
-   "focus": "45% 65%",
+   "photo": 0,
+   "layout": "fit",
+   "focus": "70% 55%",
    "title": "La France\na voté oui",
    "text": "12 pays reconnaissaient déjà l'homologation néerlandaise. Les 15 autres, dont la France, l'Allemagne et l'Espagne, attendaient ce vote."
   },
   {
-   "photo": 4,
+   "photo": 3,
    "layout": "fit",
    "focus": "50% 55%",
    "title": "Pas encore\nactivé",
@@ -71,7 +66,7 @@
  "storyFocus": "45% 55%",
  "instagram": {
   "hook": "L'Europe valide la conduite assistée de Tesla dans les 27 pays de l'UE.",
-  "credit": "Crédit photos : Tesla, via Electrek ; via Tesla Mag ; via Boursorama",
+  "credit": "Crédit photos : Tesla, via Electrek ; via Tesla Mag",
   "sources": [
    "Electrek, « Tesla wins EU-wide approval vote for Assisted Driving, formerly 'FSD' » (15 décembre 2026)",
    "Boursorama (Reuters), « Le système d'aide à la conduite de Tesla obtient l'approbation à l'échelle de l'Union européenne » (15 décembre 2026)",
