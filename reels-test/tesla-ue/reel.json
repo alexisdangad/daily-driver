@@ -1,0 +1,7 @@
+{"scenes":[
+{"groups":[{"small":[["la",0]],"big":["conduite assistée",1]},{"small":[["de",3]],"big":["Tesla",4]},{"small":[["est",5]],"big":["validée",6]},{"small":[["dans",7],["toute",8]],"big":["l'Europe",9]}],"cuts":[["up08",0],["up01",5]]},
+{"groups":[{"small":[["les",0]],"big":["États membres",1]},{"small":[["ont",3]],"big":["voté",4]},{"big":["aujourd'hui",5]},{"small":[["la",6]],"big":["France",7]},{"big":["a dit oui",8]}],"cuts":[["up02",0],["up10",6]]},
+{"groups":[{"big":["mains sur le volant",0]},{"small":[["au-dessus",4],["de",5]],"big":["130",6]},{"small":[["et",8],["seulement",9],["sur",10],["les",11]],"big":["Tesla récentes",12]}],"cuts":[["up10",0],["up08",8]]},
+{"groups":[{"big":["activation",0]},{"small":[["après",1]],"big":["publication officielle",2]},{"small":[["environ",4]],"big":["99 €",5]},{"small":[["par",7]],"big":["mois",8]},{"small":[["en",9]],"big":["Italie",10]}],"cuts":[["up01",0],["up07",4]]},
+{"groups":[{"small":[["tu",0]],"big":["laisserais",1]},{"small":[["ta",2]],"big":["Tesla",3]},{"big":["conduire ?",4]},{"big":["dis-le",6]},{"small":[["en",7]],"big":["commentaire",8]}],"cuts":[["up08",0],["up10",6]]}
+]}
