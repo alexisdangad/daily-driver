@@ -1,0 +1,27 @@
+{
+ "slug": "2026-12-15_peages-2027",
+ "status": "auto",
+ "cover": {"big": "+61,8 %", "unit": "", "caption": "Vinci réclame une hausse record\ndes péages au 1er février"},
+ "photos": [
+  {"candidate": "02", "credit": "RecCameraStock / Shutterstock, via Clubic", "note": "barrière Vinci"},
+  {"candidate": "07", "credit": "via Enerzine", "note": "péage nuit"}
+ ],
+ "slides": [
+  {"photo": 0, "layout": "fit", "focus": "40% 50%"},
+  {"photo": 1, "layout": "fit", "focus": "40% 60%", "title": "Les grilles\nde Vinci", "text": "Selon Le Parisien : +61,8 % sur le réseau Escota (Provence-Côte d'Azur, dont l'A8), +30,1 % sur ASF (sud-ouest et sud-est), +29,5 % sur Cofiroute. Un Paris-Bordeaux passerait de 60,90 € à 79,50 €."},
+  {"photo": 0, "layout": "fit", "focus": "70% 50%", "title": "Pourquoi", "text": "Le budget 2027 fait passer une taxe sur les grandes infrastructures de transport de 4,6 % à 12,2 %. Vinci estime que ses contrats lui permettent de la répercuter sur les péages."},
+  {"photo": 1, "layout": "fit", "focus": "60% 60%", "title": "L'État dit\nnon", "text": "Le ministre des Transports Philippe Tabarot : toute proposition hors du cadre « ne sera pas homologuée ». L'État prévoit environ +2,5 % en moyenne au 1er février 2027. Décision d'ici fin janvier."}
+ ],
+ "storyFocus": "40% 50%",
+ "instagram": {
+  "hook": "Péages 2027 : Vinci réclame jusqu'à +61,8 %, l'État promet de refuser.",
+  "credit": "Crédit photos : RecCameraStock / Shutterstock, via Clubic ; via Enerzine",
+  "sources": [
+   "Clubic, « L'État promet de refuser les hausses de péages de 29,5 à 61,8 % envisagées par Vinci » (14 décembre 2026)",
+   "JeChange, « Péages 2027 : Vinci réclame +61,8 % sur l'A8, l'État prévoit +2,38 % » (13 décembre 2026)",
+   "CNews, « Tarifs des péages : de +29,5 % à +61,8 %, ces autoroutes où les prix pourraient exploser dès février » (13 décembre 2026)"
+  ],
+  "hashtags": "#Peages #Autoroute #Vinci #A8 #CoteDAzur #Budget2027 #Automobilistes #DailyDriver",
+  "caption": "+61,8 % sur l'A8. Selon Le Parisien, Vinci Autoroutes a déposé des hausses record pour le 1er février : +61,8 % sur Escota (Côte d'Azur), +30,1 % sur ASF, +29,5 % sur Cofiroute. Un Paris-Bordeaux passerait de 60,90 € à 79,50 €.\n\nVinci veut répercuter la hausse d'une taxe prévue au budget 2027. Le ministre des Transports Philippe Tabarot répond que ces grilles « ne seront pas homologuées » : l'État table sur environ +2,5 % en moyenne. Décision d'ici fin janvier.\n\n💬 Ton trajet le plus cher en péage ? Dis-le en commentaire.\n📩 Envoie à ton pote qui descend dans le Sud.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+ }
+}
