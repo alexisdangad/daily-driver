@@ -1,20 +1,72 @@
 {
  "slug": "2026-12-15_tesla-fsd-ue",
  "status": "auto",
- "cover": {"big": "27", "unit": "pays", "caption": "L'UE valide la conduite\nassistée de Tesla"},
+ "cover": {
+  "big": "27",
+  "unit": "pays",
+  "caption": "L'UE valide la conduite\nassistée de Tesla"
+ },
  "photos": [
-  {"candidate": "08", "credit": "Tesla, via Electrek", "note": "FSD intérieur"},
-  {"candidate": "02", "credit": "via Tesla Mag", "note": "RDW"},
-  {"candidate": "01", "credit": "via Tesla Mag", "note": "écran"},
-  {"candidate": "13", "credit": "via Boursorama", "note": "carte"},
-  {"candidate": "10", "credit": "Electrek", "note": "volant"}
+  {
+   "candidate": "08",
+   "credit": "Tesla, via Electrek",
+   "note": "FSD intérieur"
+  },
+  {
+   "candidate": "02",
+   "credit": "via Tesla Mag",
+   "note": "RDW"
+  },
+  {
+   "candidate": "01",
+   "credit": "via Tesla Mag",
+   "note": "écran"
+  },
+  {
+   "candidate": "13",
+   "credit": "via Boursorama",
+   "note": "carte"
+  },
+  {
+   "candidate": "10",
+   "credit": "Electrek",
+   "note": "volant"
+  }
  ],
  "slides": [
-  {"photo": 0, "layout": "fit", "focus": "45% 55%"},
-  {"photo": 1, "layout": "fit", "focus": "45% 55%", "title": "Vote\nà Bruxelles", "text": "Les États membres ont approuvé aujourd'hui, à la majorité qualifiée, l'extension à toute l'UE de l'homologation accordée en avril par le régulateur néerlandais RDW."},
-  {"photo": 2, "layout": "fit", "focus": "60% 50%", "title": "Version\neuropéenne", "text": "Le « FSD » devient « Tesla Assisted Driving ». Dépassement de vitesse limité à 10 %, mains sur le volant au-dessus de 130 km/h, surveillance du conducteur renforcée. Réservé aux Tesla équipées du matériel HW4."},
-  {"photo": 3, "layout": "fit", "focus": "50% 50%", "title": "La France\na voté oui", "text": "12 pays reconnaissaient déjà l'homologation néerlandaise. Les 15 autres, dont la France, l'Allemagne et l'Espagne, attendaient ce vote."},
-  {"photo": 4, "layout": "fit", "focus": "50% 55%", "title": "Pas encore\nactivé", "text": "Le déploiement commencera après la publication officielle par la Commission, sans date pour l'instant. En Italie, l'abonnement est annoncé à 99 € par mois. Le conducteur reste responsable."}
+  {
+   "photo": 0,
+   "layout": "fit",
+   "focus": "45% 55%"
+  },
+  {
+   "photo": 1,
+   "layout": "fit",
+   "focus": "45% 55%",
+   "title": "Vote\nà Bruxelles",
+   "text": "Les États membres ont approuvé aujourd'hui, à la majorité qualifiée, l'extension à toute l'UE de l'homologation accordée en avril par le régulateur néerlandais RDW."
+  },
+  {
+   "photo": 2,
+   "layout": "fit",
+   "focus": "60% 50%",
+   "title": "Version\neuropéenne",
+   "text": "Le « FSD » devient « Tesla Assisted Driving ». Dépassement de vitesse limité à 10 %, mains sur le volant au-dessus de 130 km/h, surveillance du conducteur renforcée. Réservé aux Tesla équipées du matériel HW4."
+  },
+  {
+   "photo": 3,
+   "layout": "cover",
+   "focus": "45% 65%",
+   "title": "La France\na voté oui",
+   "text": "12 pays reconnaissaient déjà l'homologation néerlandaise. Les 15 autres, dont la France, l'Allemagne et l'Espagne, attendaient ce vote."
+  },
+  {
+   "photo": 4,
+   "layout": "fit",
+   "focus": "50% 55%",
+   "title": "Pas encore\nactivé",
+   "text": "Le déploiement commencera après la publication officielle par la Commission, sans date pour l'instant. En Italie, l'abonnement est annoncé à 99 € par mois. Le conducteur reste responsable."
+  }
  ],
  "storyFocus": "45% 55%",
  "instagram": {
