@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-15_reel-tesla",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-15T18:30:00+01:00",
+  "instagram": {
+    "hook": "L'Europe valide la conduite assistée de Tesla : la France a voté oui.",
+    "caption": "Les États membres de l'UE ont approuvé aujourd'hui « Tesla Assisted Driving », l'ex-FSD Supervised. Mains sur le volant au-dessus de 130 km/h, réservé aux Tesla HW4. Activation après publication par la Commission ; 99 € par mois annoncés en Italie. Le conducteur reste responsable.\n\n💬 Tu laisserais ta Tesla conduire ? Dis-le en commentaire.\n📩 Envoie à ton pote qui roule en Model 3.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Tesla, via Electrek ; via Tesla Mag",
+    "sources": [
+      "Electrek, « Tesla wins EU-wide approval vote for Assisted Driving, formerly 'FSD' » (15 décembre 2026)",
+      "Boursorama (Reuters), « Le système d'aide à la conduite de Tesla obtient l'approbation à l'échelle de l'Union européenne » (15 décembre 2026)"
+    ],
+    "hashtags": "#Tesla #FSD #ConduiteAutonome #UE #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-15",
+    "note": "API Instagram (Reel)"
+  }
+}
