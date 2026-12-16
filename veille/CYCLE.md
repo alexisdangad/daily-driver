@@ -116,3 +116,7 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 - Écarté : carte Reuters (infographie texte anglais).
 
 - Astuce pipeline : pour réutiliser des candidates locales quand sources.json échoue, copier aussi contact.jpg (sinon render.yml régénère et efface).
+
+## 16/12 — bilan
+- Publié : Takata indemnisation 12h39. Session en pause 12h40→20h30 : pas de Reel (aucun préparé à l avance — leçon : toujours préparer le Reel le matin, même si on attend une actu).
+- UE 2035 : résultats de recherche mélangés avec la décision du 16/12/2025 → non vérifié, écarté.
