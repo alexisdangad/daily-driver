@@ -114,3 +114,5 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 ## 15/12 — bilan
 - Publié : Péages 2027 12h40, Tesla Assisted Driving UE 15h14, Reel Tesla 18h35.
 - Écarté : carte Reuters (infographie texte anglais).
+
+- Astuce pipeline : pour réutiliser des candidates locales quand sources.json échoue, copier aussi contact.jpg (sinon render.yml régénère et efface).
