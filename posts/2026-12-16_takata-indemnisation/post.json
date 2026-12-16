@@ -1,20 +1,62 @@
 {
  "slug": "2026-12-16_takata-indemnisation",
  "status": "auto",
- "cover": {"big": "580 €", "unit": "/mois", "caption": "Stellantis va indemniser les victimes\ndes « Stop Drive » Takata"},
+ "cover": {
+  "big": "580 €",
+  "unit": "/mois",
+  "caption": "Stellantis va indemniser les victimes\ndes « Stop Drive » Takata"
+ },
  "photos": [
-  {"candidate": "04", "credit": "L'argus", "note": "airbag"},
-  {"candidate": "06", "credit": "L'argus", "note": "C3"},
-  {"candidate": "05", "credit": "L'argus", "note": "DS3"},
-  {"candidate": "01", "credit": "L'argus", "note": "remplacement"}
+  {
+   "candidate": "04",
+   "credit": "L'argus",
+   "note": "airbag"
+  },
+  {
+   "candidate": "06",
+   "credit": "L'argus",
+   "note": "C3"
+  },
+  {
+   "candidate": "05",
+   "credit": "L'argus",
+   "note": "DS3"
+  },
+  {
+   "candidate": "01",
+   "credit": "L'argus",
+   "note": "remplacement"
+  }
  ],
  "slides": [
-  {"photo": 0, "layout": "fit", "focus": "50% 50%"},
-  {"photo": 1, "layout": "fit", "focus": "50% 55%", "title": "Qui est\nconcerné", "text": "Propriétaires et locataires (LLD, LOA) d'une Citroën, DS ou Opel restée immobilisée plus de 15 jours par un « Stop Drive » en attendant le changement de l'airbag. Un peu plus d'un million de véhicules en France."},
-  {"photo": 2, "layout": "fit", "focus": "50% 55%", "title": "Les modèles", "text": "Citroën et DS de 2009 à 2019 : C-Zero, C3, C4 / DS3, DS4, DS5. Opel de 2004 à 2019 : Astra, Cascada, Meriva, Mokka, Signum, Vectra, Zafira."},
-  {"photo": 3, "layout": "fit", "focus": "50% 55%", "title": "Comment\nréclamer", "text": "De 120 à 580 € par mois d'immobilisation, selon l'âge du véhicule. Dossier en ligne sur recall.stellantis.com à partir du 27 janvier 2027, jusqu'au 25 juillet 2027. Accord signé avec Que Choisir Ensemble."}
+  {
+   "photo": 0,
+   "layout": "fit",
+   "focus": "50% 50%"
+  },
+  {
+   "photo": 1,
+   "layout": "fit",
+   "focus": "50% 55%",
+   "title": "Qui est\nconcerné",
+   "text": "Propriétaires et locataires (LLD, LOA) d'une Citroën, DS ou Opel restée immobilisée plus de 15 jours par un « Stop Drive » en attendant le changement de l'airbag. Un peu plus d'un million de véhicules en France."
+  },
+  {
+   "photo": 2,
+   "layout": "fit",
+   "focus": "50% 55%",
+   "title": "Les modèles",
+   "text": "Citroën et DS de 2009 à 2019 : C-Zero, C3, C4 / DS3, DS4, DS5. Opel de 2004 à 2019 : Astra, Cascada, Meriva, Mokka, Signum, Vectra, Zafira."
+  },
+  {
+   "photo": 3,
+   "layout": "fit",
+   "focus": "50% 55%",
+   "title": "Comment\nréclamer",
+   "text": "De 120 à 580 € par mois d'immobilisation, selon l'âge du véhicule. Dossier en ligne sur recall.stellantis.com à partir du 27 janvier 2027, jusqu'au 25 juillet 2027. Accord signé avec Que Choisir Ensemble."
+  }
  ],
- "storyFocus": "50% 50%",
+ "storyFocus": "50% 52%",
  "instagram": {
   "hook": "Airbags Takata : Stellantis versera jusqu'à 580 € par mois d'immobilisation aux propriétaires de Citroën, DS et Opel.",
   "credit": "Crédit photos : L'argus",
