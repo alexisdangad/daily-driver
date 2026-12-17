@@ -7,22 +7,66 @@
     "caption": "Lancia remonte dans la catégorie reine\ndu Championnat du monde des rallyes"
   },
   "photos": [
-    {"candidate": "06", "credit": "Lancia", "note": "action"},
-    {"candidate": "04", "credit": "Lancia", "note": "aérien"},
-    {"candidate": "05", "credit": "Lancia", "note": "arrière"},
-    {"candidate": "02", "credit": "Lancia", "note": "cockpit"},
-    {"candidate": "08", "credit": "Stellantis Motorsport", "note": "neige"}
+    {
+      "candidate": "06",
+      "credit": "Lancia",
+      "note": "action"
+    },
+    {
+      "candidate": "04",
+      "credit": "Lancia",
+      "note": "aérien"
+    },
+    {
+      "candidate": "05",
+      "credit": "Lancia",
+      "note": "arrière"
+    },
+    {
+      "candidate": "02",
+      "credit": "Lancia",
+      "note": "cockpit"
+    },
+    {
+      "candidate": "08",
+      "credit": "Stellantis Motorsport",
+      "note": "neige"
+    }
   ],
   "slides": [
-    {"photo": 0, "layout": "fit", "focus": "45% 60%"},
-    {"photo": 1, "layout": "fit", "focus": "50% 50%", "title": "Le retour",
-     "text": "PH Sport alignera deux Ypsilon HF Integrale en WRC1 en 2027, avec le soutien technique de Stellantis Motorsport. Lancia n'avait plus couru dans la catégorie reine depuis 1993."},
-    {"photo": 2, "layout": "fit", "focus": "45% 60%", "title": "Le kit",
-     "text": "Stellantis a développé un kit pour faire passer la Rally2 en WRC1 : boucliers et ailes redessinés, aileron revu. Fiche Stellantis : 300 ch, 425 Nm, bride de 33 mm, quatre roues motrices."},
-    {"photo": 3, "layout": "fit", "focus": "50% 50%", "title": "Les équipages",
-     "text": "Yohan Rossel avec son nouveau copilote Alexandre Coria, Nikolay Gryazin avec Konstantin Aleksandrov. Objectif affiché : la victoire au général, après le titre mondial WRC2 des équipes en 2026."},
-    {"photo": 4, "layout": "fit", "focus": "50% 50%", "title": "Rendez-vous",
-     "text": "Première au Rallye Monte-Carlo, du 21 au 24 janvier 2027."}
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "45% 60%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "50% 50%",
+      "title": "Le retour",
+      "text": "PH Sport alignera deux Ypsilon HF Integrale en WRC1 en 2027, avec le soutien technique de Stellantis Motorsport. Lancia n'avait plus couru dans la catégorie reine depuis 1993."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "45% 60%",
+      "title": "Le kit",
+      "text": "Stellantis a développé un kit pour faire passer la Rally2 en WRC1 : boucliers et ailes redessinés, aileron revu. Fiche Stellantis : 300 ch, 425 Nm, bride de 33 mm, quatre roues motrices."
+    },
+    {
+      "photo": 3,
+      "layout": "fit",
+      "focus": "50% 50%",
+      "title": "Les équipages",
+      "text": "Yohan Rossel avec son nouveau copilote Alexandre Coria, Nikolay Gryazin avec Konstantin Aleksandrov. Objectif affiché : la victoire au général, après le titre mondial WRC2 des équipes en 2026."
+    },
+    {
+      "photo": 4,
+      "layout": "fit",
+      "focus": "50% 50%",
+      "title": "Rendez-vous",
+      "text": "Première au Rallye Monte-Carlo, du 21 au 24 janvier 2027."
+    }
   ],
   "storyFocus": "45% 60%",
   "instagram": {
@@ -34,5 +78,6 @@
     ],
     "hashtags": "#Lancia #WRC #Rally #YpsilonHF #HFIntegrale #MonteCarlo #RallyeMonteCarlo #StellantisMotorsport #DailyDriver",
     "caption": "Lancia, le constructeur le plus titré de l'histoire du rallye, remonte dans la catégorie reine. Une première depuis 1993.\n\nPH Sport alignera deux Ypsilon HF Integrale en WRC1, transformées par un kit maison Stellantis. Au volant : Yohan Rossel et Nikolay Gryazin, champions du monde WRC2 des équipes en 2026.\n\nPremière au Rallye Monte-Carlo, du 21 au 24 janvier 2027.\n\n💬 Delta Integrale ou Ypsilon HF : laquelle sur ton mur ?\n📩 Envoie à ton pote qui ne jure que par le Groupe A.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
-  }
+  },
+  "publish_at": "2026-12-17T12:35:00+01:00"
 }
