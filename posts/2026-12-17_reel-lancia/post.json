@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-17_reel-lancia",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-17T18:30:00+01:00",
+  "instagram": {
+    "hook": "Lancia revient dans la catégorie reine du WRC, une première depuis 1993.",
+    "caption": "PH Sport alignera deux Ypsilon HF Integrale en WRC1 en 2027, avec Yohan Rossel et Nikolay Gryazin au volant et le soutien technique de Stellantis Motorsport. Première au Rallye Monte-Carlo, du 21 au 24 janvier.\n\n💬 Delta ou Ypsilon : laquelle sur ton mur ? Dis-le en commentaire.\n📩 Envoie à ton pote fan de rallye.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Lancia, Stellantis Motorsport",
+    "sources": [
+      "Stellantis Motorsport, « Customer racing opens up new prospects in the WRC in 2027 » (15 décembre 2026)",
+      "Autosport, « Lancia steps up to WRC top class in 2027 » (15 décembre 2026)"
+    ],
+    "hashtags": "#Lancia #WRC #Rally #HFIntegrale #MonteCarlo #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-17",
+    "note": "API Instagram (Reel)"
+  }
+}
