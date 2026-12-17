@@ -124,3 +124,4 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 ## 17/12
 - Veille 8h : Lancia WRC1 2027 (Stellantis + Autosport, 15/12) retenu. Twingo NCAP écarté : 2 étoiles (Caradisiac) contre 4 (L'argus), pas vérifiable.
 - Carrousel Lancia WRC1 programmé 12h35 ; Reel Lancia programmé 18h30 (préparé le matin).
+- Publiés : carrousel Lancia 12h41, Reel Lancia 18h35. Veille 14h30 : rien de solide. Veille 20h30 : RAS. Cycle 18/12 programmé 08:07.
