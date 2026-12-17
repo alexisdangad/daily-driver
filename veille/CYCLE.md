@@ -120,3 +120,7 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 ## 16/12 — bilan
 - Publié : Takata indemnisation 12h39. Session en pause 12h40→20h30 : pas de Reel (aucun préparé à l avance — leçon : toujours préparer le Reel le matin, même si on attend une actu).
 - UE 2035 : résultats de recherche mélangés avec la décision du 16/12/2025 → non vérifié, écarté.
+
+## 17/12
+- Veille 8h : Lancia WRC1 2027 (Stellantis + Autosport, 15/12) retenu. Twingo NCAP écarté : 2 étoiles (Caradisiac) contre 4 (L'argus), pas vérifiable.
+- Carrousel Lancia WRC1 programmé 12h35 ; Reel Lancia programmé 18h30 (préparé le matin).
