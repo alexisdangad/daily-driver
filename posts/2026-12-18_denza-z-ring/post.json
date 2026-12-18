@@ -7,19 +7,54 @@
     "caption": "La Denza Z Racing devient l'électrique de série\nla plus rapide de la Nordschleife"
   },
   "photos": [
-    {"candidate": "21", "credit": "Denza, via Paul Tan", "note": "piste"},
-    {"candidate": "23", "credit": "Denza, via Paul Tan", "note": "ligne droite"},
-    {"candidate": "22", "credit": "Denza, via Paul Tan", "note": "avant"},
-    {"candidate": "24", "credit": "Denza, via Paul Tan", "note": "virage"}
+    {
+      "candidate": "21",
+      "credit": "Denza, via Paul Tan",
+      "note": "piste"
+    },
+    {
+      "candidate": "23",
+      "credit": "Denza, via Paul Tan",
+      "note": "ligne droite"
+    },
+    {
+      "candidate": "22",
+      "credit": "Denza, via Paul Tan",
+      "note": "avant"
+    },
+    {
+      "candidate": "24",
+      "credit": "Denza, via Paul Tan",
+      "note": "virage"
+    }
   ],
   "slides": [
-    {"photo": 0, "layout": "fit", "focus": "45% 60%"},
-    {"photo": 1, "layout": "fit", "focus": "55% 55%", "title": "Le chrono",
-     "text": "6 min 50 s 964 sur les 20,8 km de la Nordschleife. Au volant : Frank Stippler, triple vainqueur des 24 Heures du Nürburgring. Tour réalisé le 23 septembre, officialisé cette semaine par BYD."},
-    {"photo": 2, "layout": "fit", "focus": "50% 55%", "title": "Les battues",
-     "text": "La Porsche Taycan Turbo GT pack Weissach avec kit Manthey (6:55.533) cède 4,569 s. La Yangwang U9 Xtreme, la supercar maison de BYD, termine à plus de 8 s."},
-    {"photo": 3, "layout": "fit", "focus": "50% 50%", "title": "La fiche",
-     "text": "Trois moteurs, 1 180 kW (environ 1 600 ch), 0 à 100 km/h en 1,96 s, 336 km/h sur la ligne droite de Döttinger Höhe. Pneus homologués route, arceau complet pour le tour. 1,18 million de yuans en Chine."}
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "45% 60%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "55% 55%",
+      "title": "Le chrono",
+      "text": "6 min 50 s 964 sur les 20,8 km de la Nordschleife. Au volant : Frank Stippler, triple vainqueur des 24 Heures du Nürburgring. Tour réalisé le 23 septembre, officialisé cette semaine par BYD."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "50% 55%",
+      "title": "Les battues",
+      "text": "La Porsche Taycan Turbo GT pack Weissach avec kit Manthey (6:55.533) cède 4,569 s. La Yangwang U9 Xtreme, la supercar maison de BYD, termine à plus de 8 s."
+    },
+    {
+      "photo": 3,
+      "layout": "fit",
+      "focus": "50% 50%",
+      "title": "La fiche",
+      "text": "Trois moteurs, 1 180 kW (environ 1 600 ch), 0 à 100 km/h en 1,96 s, 336 km/h sur la ligne droite de Döttinger Höhe. Pneus homologués route, arceau complet pour le tour. 1,18 million de yuans en Chine."
+    }
   ],
   "storyFocus": "45% 60%",
   "instagram": {
@@ -31,5 +66,6 @@
     ],
     "hashtags": "#Denza #DenzaZ #BYD #Nurburgring #Nordschleife #GreenHell #Taycan #EV #DailyDriver",
     "caption": "6:50.964. La Denza Z Racing reprend le record des électriques de série sur la Nordschleife.\n\nFrank Stippler au volant, 4,569 s de mieux que la Taycan Turbo GT kit Manthey. Trois moteurs, 1 180 kW, 0 à 100 km/h en 1,96 s, 336 km/h en pointe sur Döttinger Höhe.\n\nLa marque premium de BYD bat aussi sa propre Yangwang U9 Xtreme.\n\n💬 Record légitime ou chrono de com' ? Dis-le en commentaire.\n📩 Envoie à ton pote qui ne jure que par Porsche.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
-  }
+  },
+  "publish_at": "2026-12-18T12:35:00+01:00"
 }
