@@ -129,3 +129,4 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 ## 18/12
 - Veille 8h : Denza Z Racing record EV Nordschleife 6:50.964 (CnEVPost 17/12 + Paul Tan 18/12) retenu. Écartés : Opel Astra ST GSE Line (cosmétique), Hyundai Project N GT (teaser seul), Automobile Awards (page inaccessible).
 - Carrousel Denza 12h35 + Reel Denza 18h30 programmés le matin. Note : sources.json cnevpost aspire des images d'autres articles → ne garder que les candidats du sujet.
+- Publiés : carrousel Denza 12h40, Reel Denza 18h36. Veilles 14h30 et 20h30 : RAS. Cycle 19/12 programmé 08:07.
