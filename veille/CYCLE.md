@@ -125,3 +125,7 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 - Veille 8h : Lancia WRC1 2027 (Stellantis + Autosport, 15/12) retenu. Twingo NCAP écarté : 2 étoiles (Caradisiac) contre 4 (L'argus), pas vérifiable.
 - Carrousel Lancia WRC1 programmé 12h35 ; Reel Lancia programmé 18h30 (préparé le matin).
 - Publiés : carrousel Lancia 12h41, Reel Lancia 18h35. Veille 14h30 : rien de solide. Veille 20h30 : RAS. Cycle 18/12 programmé 08:07.
+
+## 18/12
+- Veille 8h : Denza Z Racing record EV Nordschleife 6:50.964 (CnEVPost 17/12 + Paul Tan 18/12) retenu. Écartés : Opel Astra ST GSE Line (cosmétique), Hyundai Project N GT (teaser seul), Automobile Awards (page inaccessible).
+- Carrousel Denza 12h35 + Reel Denza 18h30 programmés le matin. Note : sources.json cnevpost aspire des images d'autres articles → ne garder que les candidats du sujet.

@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-18_reel-denza",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-18T18:30:00+01:00",
+  "instagram": {
+    "hook": "6:50.964 : la Denza Z Racing devient l'électrique de série la plus rapide du Nürburgring.",
+    "caption": "Frank Stippler au volant, 4,569 s de mieux que la Porsche Taycan Turbo GT kit Manthey. Trois moteurs, 1 180 kW, 0 à 100 km/h en 1,96 s. La marque premium de BYD bat aussi sa propre Yangwang U9 Xtreme.\n\n💬 Record légitime ou chrono de com' ? Dis-le en commentaire.\n📩 Envoie à ton pote qui ne jure que par Porsche.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Denza, via Paul Tan",
+    "sources": [
+      "CnEVPost, « BYD reclaims Nürburgring production EV lap record from Porsche with Denza Z » (17 décembre 2026)",
+      "Paul Tan, « Denza Z sets Nürburgring Nordschleife production EV lap record, beats Porsche, Yangwang » (18 décembre 2026)"
+    ],
+    "hashtags": "#Denza #BYD #Nurburgring #Nordschleife #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-18",
+    "note": "API Instagram (Reel)"
+  }
+}
