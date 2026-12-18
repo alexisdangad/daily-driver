@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-18T16:50:39.529Z",
+  "generated_at": "2026-12-18T21:04:16.464Z",
   "account": {
     "id": "17841457616569954",
     "followers_count": 213,
     "follows_count": 78,
-    "media_count": 196,
+    "media_count": 197,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "18122168447617484",
+      "caption": "6:50.964 : la Denza Z Racing devient l'électrique de série la plus rapide du Nürburgring.",
+      "comments_count": 0,
+      "like_count": 1,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhGTWCeB6pw/",
+      "timestamp": "2026-12-18T17:35:52+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "18117397028232556",
       "caption": "6:50.964 : la Denza Z Racing devient l'électrique de série la plus rapide du Nürburgring.",
@@ -493,20 +503,10 @@
       "id": "17973992306961126",
       "caption": "Golf GTI 1976 : la GTI retrouve une boîte manuelle.",
       "comments_count": 32,
-      "like_count": 1508,
+      "like_count": 1509,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgSzVbMBCW_/",
       "timestamp": "2026-11-28T17:34:41+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18116942312057741",
-      "caption": "Plus de 10 % des voitures neuves vendues en France en novembre sont chinoises.",
-      "comments_count": 0,
-      "like_count": 1,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgSKqlljfEk/",
-      "timestamp": "2026-11-28T11:38:53+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
