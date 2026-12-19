@@ -1,0 +1,35 @@
+{
+  "slug": "2026-12-19_encor-esprit",
+  "status": "auto",
+  "cover": {
+    "big": "BLACK GOLD",
+    "unit": "",
+    "caption": "Encor livre bientôt sa première Lotus Esprit\nréinventée en carbone"
+  },
+  "photos": [
+    {"candidate": "01", "credit": "Encor", "note": "Black Gold"},
+    {"candidate": "04", "credit": "Encor", "note": "intérieur"},
+    {"candidate": "03", "credit": "Encor", "note": "atelier"},
+    {"candidate": "05", "credit": "Encor", "note": "prototype blanc"}
+  ],
+  "slides": [
+    {"photo": 0, "layout": "fit", "focus": "40% 60%"},
+    {"photo": 1, "layout": "fit", "focus": "55% 60%", "title": "La spec",
+     "text": "Première voiture client : peinture Black Gold, jantes forgées dorées 17 et 18 pouces, logos et feux anodisés or. À bord, cuir nappa cognac et carbone satiné sur la console et la planche de bord."},
+    {"photo": 2, "layout": "fit", "focus": "50% 50%", "title": "L'atelier",
+     "text": "Plusieurs commandes sont en construction à Chelmsford, en Angleterre. Série limitée à 50 exemplaires, la première année est déjà vendue. Premières livraisons en 2027."},
+    {"photo": 3, "layout": "fit", "focus": "45% 60%", "title": "La fiche",
+     "text": "Base Esprit V8, châssis-poutre renforcé, carrosserie en carbone. V8 3,5 l biturbo de 298 kW (environ 400 ch), boîte manuelle 5 rapports, 1 130 kg. À partir de 430 000 £, hors voiture donneuse et taxes. Ici, le prototype de validation blanc."}
+  ],
+  "storyFocus": "40% 60%",
+  "instagram": {
+    "hook": "Black Gold : la première Lotus Esprit signée Encor est prête.",
+    "credit": "Crédit photos : Encor",
+    "sources": [
+      "Auto Trader NZ, « Encor's carbon-bodied Esprit enters production » (18 décembre 2026)",
+      "The Supercar Blog, « Encor's first customer Lotus Esprit restomod is ready in stunning Black Gold » (18 décembre 2026)"
+    ],
+    "hashtags": "#Encor #LotusEsprit #Esprit #Restomod #BlackGold #Lotus #CarDesign #Wedge #DailyDriver",
+    "caption": "Black Gold. La première Lotus Esprit client d'Encor sort de l'atelier.\n\nCarrosserie en carbone, V8 biturbo d'environ 400 ch, boîte manuelle, 1 130 kg. Jantes forgées dorées, cuir cognac, carbone satiné à bord.\n\n50 exemplaires, la première année déjà vendue, à partir de 430 000 £ hors voiture donneuse.\n\n💬 Black Gold ou blanc comme la voiture de Bond ? Dis-le en commentaire.\n📩 Envoie à ton pote fan de design en coin des années 70.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  }
+}
