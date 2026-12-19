@@ -134,3 +134,4 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 ## 19/12
 - Veille 8h : Encor Series 1 (Esprit restomod), première voiture client Black Gold (Auto Trader NZ + The Supercar Blog, 18/12) retenu. Autres pistes : Clio Rally5 2027, Microverdi, UE post-2035 (Parlement, loi pas finale).
 - Carrousel Encor 12h35 + Reel Encor 18h30 programmés le matin.
+- Publiés : carrousel Encor 12h40, Reel Encor 18h35. Veilles 14h30 et 20h30 : RAS. Cycle 20/12 programmé 08:07.
