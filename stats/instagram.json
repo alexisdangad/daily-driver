@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-19T15:52:35.283Z",
+  "generated_at": "2026-12-19T19:44:35.740Z",
   "account": {
     "id": "17841457616569954",
-    "followers_count": 213,
+    "followers_count": 214,
     "follows_count": 78,
-    "media_count": 198,
+    "media_count": 199,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "18004973604048601",
+      "caption": "La Lotus Esprit revient en carbone et en noir et or : Encor lance sa première voiture client.",
+      "comments_count": 0,
+      "like_count": 5,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhI4Ea-h00K/",
+      "timestamp": "2026-12-19T17:34:58+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "17994594681093205",
       "caption": "Black Gold : la première Lotus Esprit signée Encor est prête.",
@@ -497,16 +507,6 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgUu_p9BuHV/",
       "timestamp": "2026-11-29T11:35:09+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18195673738411647",
-      "caption": "GP du Qatar : Russell en pole, Hadjar 5e devant Verstappen.",
-      "comments_count": 0,
-      "like_count": 1,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgS-31tDY3Y/",
-      "timestamp": "2026-11-28T19:15:05+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
