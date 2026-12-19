@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-19_reel-encor",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-19T18:30:00+01:00",
+  "instagram": {
+    "hook": "La Lotus Esprit revient en carbone et en noir et or : Encor lance sa première voiture client.",
+    "caption": "V8 biturbo d'environ 400 ch, boîte manuelle, 1 130 kg, cuir cognac et jantes dorées. 50 exemplaires, à partir de 430 000 £ hors voiture donneuse.\n\n💬 Noir et or ou blanc façon James Bond ? Dis-le en commentaire.\n📩 Envoie à ton pote fan de design en coin des années 70.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Encor",
+    "sources": [
+      "Auto Trader NZ, « Encor's carbon-bodied Esprit enters production » (18 décembre 2026)",
+      "The Supercar Blog, « Encor's first customer Lotus Esprit restomod is ready in stunning Black Gold » (18 décembre 2026)"
+    ],
+    "hashtags": "#Encor #LotusEsprit #Restomod #BlackGold #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-19",
+    "note": "API Instagram (Reel)"
+  }
+}
