@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-20_reel-treffen",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-20T18:30:00+01:00",
+  "instagram": {
+    "hook": "712 Porsche réunies à Bangkok : Das Treffen 11 en 20 secondes.",
+    "caption": "Plus de 3 900 visiteurs, une 917 KH Gulf venue du musée de Zuffenhausen, gymkhana, tout-terrain et tunnel de lumière à Das Haus BKK.\n\n💬 Tu viendrais avec quelle Porsche ? Dis-le en commentaire.\n📩 Envoie à ton pote qui organise les rassos.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Porsche AG",
+    "sources": [
+      "Porsche Newsroom, « Das Treffen 11 celebrates Porsche culture » (14 décembre 2026)",
+      "OneShift, « 712 Porsches descend on Bangkok for Das Treffen 11 »"
+    ],
+    "hashtags": "#Porsche #DasTreffen #Bangkok #CarMeet #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-20",
+    "note": "API Instagram (Reel)"
+  }
+}

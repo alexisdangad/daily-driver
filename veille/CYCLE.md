@@ -135,3 +135,8 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 - Veille 8h : Encor Series 1 (Esprit restomod), première voiture client Black Gold (Auto Trader NZ + The Supercar Blog, 18/12) retenu. Autres pistes : Clio Rally5 2027, Microverdi, UE post-2035 (Parlement, loi pas finale).
 - Carrousel Encor 12h35 + Reel Encor 18h30 programmés le matin.
 - Publiés : carrousel Encor 12h40, Reel Encor 18h35. Veilles 14h30 et 20h30 : RAS. Cycle 20/12 programmé 08:07.
+
+## 20/12
+- Veille 8h (dimanche, actu creuse). Écartés : Microverdi (visuels probablement générés par IA : logo déformé, personnages), Ferrari 499 P2 (nom du 04/12, une seule photo Getty), épisode 4 Boxster pas encore en ligne.
+- Retenu : Das Treffen 11 Bangkok (Porsche Newsroom 14/12 + OneShift), culture car meet. Carrousel 12h35 + Reel 18h30.
+- Incident : render.yml a échoué sur une course de push ; relancé par modif de post.json.
