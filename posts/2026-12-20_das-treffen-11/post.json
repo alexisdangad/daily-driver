@@ -1,0 +1,38 @@
+{
+  "slug": "2026-12-20_das-treffen-11",
+  "status": "auto",
+  "cover": {
+    "big": "712",
+    "unit": "Porsche",
+    "caption": "Das Treffen 11 : Bangkok devient\nla capitale de la culture Porsche"
+  },
+  "photos": [
+    {"candidate": "01", "credit": "Porsche AG", "note": "entrée"},
+    {"candidate": "02", "credit": "Porsche AG", "note": "vue aérienne"},
+    {"candidate": "11", "credit": "Porsche AG", "note": "917 KH Gulf"},
+    {"candidate": "07", "credit": "Porsche AG", "note": "gymkhana"},
+    {"candidate": "12", "credit": "Porsche AG", "note": "tunnel"}
+  ],
+  "slides": [
+    {"photo": 0, "layout": "fit", "focus": "35% 65%"},
+    {"photo": 1, "layout": "fit", "focus": "50% 60%", "title": "Le rassemblement",
+     "text": "Onzième édition du plus grand rendez-vous Porsche d'Asie du Sud-Est, pour la première fois à Das Haus BKK : plus de 3 900 visiteurs et 712 Porsche sur le parking."},
+    {"photo": 2, "layout": "fit", "focus": "50% 60%", "title": "La pièce maîtresse",
+     "text": "Venue du musée de Zuffenhausen, la 917 KH en livrée Gulf trônait au centre de l'expo, pour les 75 ans de Porsche Motorsport."},
+    {"photo": 3, "layout": "fit", "focus": "55% 60%", "title": "Le terrain de jeu",
+     "text": "Gymkhana, parcours tout-terrain et Taycan Black Edition en essai. Quatre simulateurs donnaient un avant-goût du Porsche Experience Centre de Singapour, attendu en avril 2027."},
+    {"photo": 4, "layout": "fit", "focus": "40% 60%", "title": "La mise en scène",
+     "text": "Un décor inspiré des conteneurs, un sapin géant et ce tunnel lumineux pour l'entrée des voitures. Le car meet version direction artistique."}
+  ],
+  "storyFocus": "35% 65%",
+  "instagram": {
+    "hook": "712 Porsche, 3 900 visiteurs et une 917 Gulf : Das Treffen 11 a fait de Bangkok la capitale Porsche.",
+    "credit": "Crédit photos : Porsche AG",
+    "sources": [
+      "Porsche Newsroom, « Das Treffen 11 celebrates Porsche culture » (14 décembre 2026)",
+      "OneShift, « 712 Porsches descend on Bangkok for Das Treffen 11 »"
+    ],
+    "hashtags": "#Porsche #DasTreffen #Bangkok #Porsche917 #Gulf #CarMeet #CarCulture #911 #DailyDriver",
+    "caption": "712 Porsche. Plus de 3 900 visiteurs. Une 917 KH Gulf venue tout droit du musée de Zuffenhausen.\n\nDas Treffen 11 a pris ses quartiers à Das Haus BKK, à Bangkok : gymkhana, tout-terrain, simulateurs et une scénographie qui fait passer le car meet au rang d'expo.\n\n💬 Tu viendrais avec quelle Porsche ? Dis-le en commentaire.\n📩 Envoie à ton pote qui organise les rassos.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  }
+}
