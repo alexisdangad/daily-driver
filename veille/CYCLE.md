@@ -140,3 +140,4 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 - Veille 8h (dimanche, actu creuse). Écartés : Microverdi (visuels probablement générés par IA : logo déformé, personnages), Ferrari 499 P2 (nom du 04/12, une seule photo Getty), épisode 4 Boxster pas encore en ligne.
 - Retenu : Das Treffen 11 Bangkok (Porsche Newsroom 14/12 + OneShift), culture car meet. Carrousel 12h35 + Reel 18h30.
 - Incident : render.yml a échoué sur une course de push ; relancé par modif de post.json.
+- Publiés : carrousel Das Treffen 12h40, Reel Das Treffen 18h34. Veilles 14h30 et 20h30 : RAS (épisode 4 Boxster toujours pas en ligne). Cycle 21/12 programmé 08:07.
