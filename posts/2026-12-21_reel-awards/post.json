@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-21_reel-awards",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-21T18:30:00+01:00",
+  "instagram": {
+    "hook": "La voiture préférée des Français est une Alpine : l'A390 remporte le Grand Prix des Automobile Awards 2026.",
+    "caption": "Près de 25 000 votes, devant la Denza Z Racing et l'Audi RS 5. Prix du design pour la Jaguar Type 01, remis le 17 décembre à l'Automobile Club de France, place de la Concorde.\n\n💬 Ton vote, c'était quoi ? Dis-le en commentaire.\n📩 Envoie à ton pote qui roule en Alpine.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Bevolt, Alpine, Automobile Awards 2026 – MeetDeal",
+    "sources": [
+      "Bevolt, « Automobile Awards by MeetDeal 2026 : l'Alpine A390 élue voiture préférée des Français » (18 décembre 2026)",
+      "Luxe Infinity, « Automobile Awards, le palmarès 2026 » (21 décembre 2026)"
+    ],
+    "hashtags": "#Alpine #A390 #AutomobileAwards #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-21",
+    "note": "API Instagram (Reel)"
+  }
+}

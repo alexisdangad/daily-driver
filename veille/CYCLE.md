@@ -141,3 +141,7 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 - Retenu : Das Treffen 11 Bangkok (Porsche Newsroom 14/12 + OneShift), culture car meet. Carrousel 12h35 + Reel 18h30.
 - Incident : render.yml a échoué sur une course de push ; relancé par modif de post.json.
 - Publiés : carrousel Das Treffen 12h40, Reel Das Treffen 18h34. Veilles 14h30 et 20h30 : RAS (épisode 4 Boxster toujours pas en ligne). Cycle 21/12 programmé 08:07.
+
+## 21/12
+- Veille 8h : Automobile Awards 2026 (Bevolt 18/12 + Luxe Infinity 21/12 + MotorsActu) retenu. Épisode 4 Boxster toujours absent.
+- Carrousel 12h35 + Reel 18h30 programmés le matin. Portraits des lauréats exclus ; photo du dîner retirée du Reel (visages en gros plan au recadrage 9:16).
