@@ -1,7 +1,7 @@
 {"scenes":[
 {"groups":[{"small":[["la",0]],"big":["voiture préférée",1]},{"small":[["des",3]],"big":["Français",4]},{"small":[["est",5],["une",6]],"big":["Alpine",7]}],"cuts":[["up03",0],["up02",6]]},
 {"groups":[{"big":["A390",0]},{"big":["élue",4]},{"small":[["par",5],["près",6],["de",7]],"big":["25 000",8]},{"big":["votants",10]}],"cuts":[["up01",0],["up23",4]]},
-{"groups":[{"big":["devant",0]},{"small":[["la",1]],"big":["Denza Z Racing",2]},{"small":[["et",5]],"big":["l'Audi RS 5",6]}],"cuts":[["up14",0],["up08",5]]},
+{"groups":[{"big":["devant",0]},{"small":[["la",1]],"big":["Denza Z Racing",2]},{"small":[["et",5]],"big":["l'Audi RS 5",6]}],"cuts":[["up14",0],["up02",5]]},
 {"groups":[{"big":["prix du design",0]},{"small":[["pour",3],["la",4]],"big":["Jaguar Type 01",5]},{"big":["remis",9]},{"big":["place de la Concorde",10]}],"cuts":[["up05",0],["up10",9]]},
 {"groups":[{"small":[["ton",0]],"big":["vote",1]},{"big":["c'était quoi ?",2]},{"big":["dis-le",5]},{"small":[["en",6]],"big":["commentaire",7]}],"cuts":[["up02",0],["up03",5]]}
 ]}
