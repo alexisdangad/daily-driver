@@ -145,3 +145,4 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 ## 21/12
 - Veille 8h : Automobile Awards 2026 (Bevolt 18/12 + Luxe Infinity 21/12 + MotorsActu) retenu. Épisode 4 Boxster toujours absent.
 - Carrousel 12h35 + Reel 18h30 programmés le matin. Portraits des lauréats exclus ; photo du dîner retirée du Reel (visages en gros plan au recadrage 9:16).
+- Publiés : carrousel Awards 12h39, Reel Awards 18h34. Veilles 14h30 et 20h30 : RAS. Cycle 22/12 programmé 08:07.
