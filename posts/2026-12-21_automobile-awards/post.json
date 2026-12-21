@@ -7,22 +7,66 @@
     "caption": "L'Alpine élue voiture préférée des Français\naux Automobile Awards 2026"
   },
   "photos": [
-    {"candidate": "02", "credit": "Bevolt", "note": "A390"},
-    {"candidate": "23", "credit": "Alpine", "note": "gamme Alpine"},
-    {"candidate": "03", "credit": "Automobile Awards 2026 – MeetDeal", "note": "Concorde"},
-    {"candidate": "05", "credit": "Automobile Awards 2026 – MeetDeal", "note": "Jaguar Type 01"},
-    {"candidate": "08", "credit": "Automobile Awards 2026 – MeetDeal", "note": "dîner"}
+    {
+      "candidate": "02",
+      "credit": "Bevolt",
+      "note": "A390"
+    },
+    {
+      "candidate": "23",
+      "credit": "Alpine",
+      "note": "gamme Alpine"
+    },
+    {
+      "candidate": "03",
+      "credit": "Automobile Awards 2026 – MeetDeal",
+      "note": "Concorde"
+    },
+    {
+      "candidate": "05",
+      "credit": "Automobile Awards 2026 – MeetDeal",
+      "note": "Jaguar Type 01"
+    },
+    {
+      "candidate": "08",
+      "credit": "Automobile Awards 2026 – MeetDeal",
+      "note": "dîner"
+    }
   ],
   "slides": [
-    {"photo": 0, "layout": "fit", "focus": "40% 60%"},
-    {"photo": 1, "layout": "fit", "focus": "50% 50%", "title": "Le vote",
-     "text": "Près de 25 000 votes du public sur L'Équipe et le site des Automobile Awards, 25 modèles en lice. Podium : Alpine A390, Denza Z Racing (Révélation), Audi RS 5 (Coup de cœur)."},
-    {"photo": 2, "layout": "fit", "focus": "35% 60%", "title": "La soirée",
-     "text": "Neuvième édition, le 17 décembre à l'Automobile Club de France, place de la Concorde. Hors Grand Prix, les prix sont attribués par des jurys professionnels et les médias partenaires."},
-    {"photo": 3, "layout": "fit", "focus": "45% 60%", "title": "Le design",
-     "text": "La Jaguar Type 01 remporte le prix du design. La Citroën 2CV Concept est sacrée meilleur concept-car."},
-    {"photo": 4, "layout": "fit", "focus": "50% 50%", "title": "Le palmarès",
-     "text": "Renault Twingo E-Tech (électrique sous 47 000 €), BMW i3 (électrique premium), Porsche 911 GT3 S/C (supercar), Peugeot E-208 GTi (plaisir de conduite). BMW, marque de l'année."}
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "40% 60%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "50% 50%",
+      "title": "Le vote",
+      "text": "Près de 25 000 votes du public sur L'Équipe et le site des Automobile Awards, 25 modèles en lice. Podium : Alpine A390, Denza Z Racing (Révélation), Audi RS 5 (Coup de cœur)."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "35% 60%",
+      "title": "La soirée",
+      "text": "Neuvième édition, le 17 décembre à l'Automobile Club de France, place de la Concorde. Hors Grand Prix, les prix sont attribués par des jurys professionnels et les médias partenaires."
+    },
+    {
+      "photo": 3,
+      "layout": "fit",
+      "focus": "45% 60%",
+      "title": "Le design",
+      "text": "La Jaguar Type 01 remporte le prix du design. La Citroën 2CV Concept est sacrée meilleur concept-car."
+    },
+    {
+      "photo": 4,
+      "layout": "fit",
+      "focus": "50% 50%",
+      "title": "Le palmarès",
+      "text": "Renault Twingo E-Tech (électrique sous 47 000 €), BMW i3 (électrique premium), Porsche 911 GT3 S/C (supercar), Peugeot E-208 GTi (plaisir de conduite). BMW, marque de l'année."
+    }
   ],
   "storyFocus": "40% 60%",
   "instagram": {
@@ -35,5 +79,6 @@
     ],
     "hashtags": "#Alpine #AlpineA390 #AutomobileAwards #JaguarType01 #Twingo #E208GTi #911GT3 #Concorde #DailyDriver",
     "caption": "Le public a tranché : l'Alpine A390 est la voiture préférée des Français 2026.\n\nPrès de 25 000 votes, 25 modèles en lice, devant la Denza Z Racing et l'Audi RS 5. Remise des prix le 17 décembre à l'Automobile Club de France, place de la Concorde.\n\nAu palmarès des jurys : Jaguar Type 01 pour le design, Citroën 2CV Concept, Twingo E-Tech, BMW i3, 911 GT3 S/C, E-208 GTi.\n\n💬 Ton vote, c'était quoi ? Dis-le en commentaire.\n📩 Envoie à ton pote qui roule en Alpine.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
-  }
+  },
+  "publish_at": "2026-12-21T12:35:00+01:00"
 }
