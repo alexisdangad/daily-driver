@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-22_reel-boxster-date",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-22T18:30:00+01:00",
+  "instagram": {
+    "hook": "Le Boxster électrique a une date : première mondiale le 23 février.",
+    "caption": "Teaser sans camouflage : trappe de recharge à la place des échappements, badge « 718 GTS ». Batterie 800 V derrière les sièges, propulsion, assemblage à Zuffenhausen.\n\n💬 Tu signes ou tu gardes ton flat-six ? Dis-le en commentaire.\n📩 Envoie à ton pote qui roule en 718.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Porsche AG",
+    "sources": [
+      "Porsche Newsroom, « Boxster Christmas Special: the fourth generation » (20 décembre 2026)",
+      "EVXL, « Electric Porsche 718 Boxster debuts Feb. 23 » (21 décembre 2026)"
+    ],
+    "hashtags": "#Porsche #Boxster #BoxsterEV #718GTS #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-22",
+    "note": "API Instagram (Reel)"
+  }
+}
