@@ -1,0 +1,38 @@
+{
+  "slug": "2026-12-22_boxster-23-fevrier",
+  "status": "auto",
+  "cover": {
+    "big": "23.02",
+    "unit": "",
+    "caption": "Le Boxster 100 % électrique\na une date de sortie"
+  },
+  "photos": [
+    {"candidate": "15", "credit": "Porsche AG", "note": "teaser trappe"},
+    {"candidate": "05", "credit": "Porsche AG", "note": "prototype"},
+    {"candidate": "02", "credit": "Porsche AG", "note": "718 Boxster"},
+    {"candidate": "03", "credit": "Porsche AG", "note": "collection"}
+  ],
+  "slides": [
+    {"photo": 0, "layout": "fit", "focus": "50% 50%"},
+    {"photo": 1, "layout": "fit", "focus": "45% 60%", "title": "Le teaser",
+     "text": "Dans le dernier épisode de son « Boxster Christmas Special », Porsche montre l'arrière sans camouflage : une trappe de recharge à la place des sorties d'échappement, et un badge « 718 GTS ». Première mondiale le 23 février."},
+    {"photo": 1, "layout": "fit", "focus": "60% 50%", "title": "Ce qu'on sait",
+     "text": "Batterie 800 V derrière les sièges, répartition des masses 40/60, propulsion. La version la plus puissante passera sous les 3 s de 0 à 60 mph. Assemblage à Zuffenhausen."},
+    {"photo": 2, "layout": "fit", "focus": "50% 60%", "title": "La 982",
+     "text": "2016 : retour au quatre-cylindres turbo, 300 ch et 350 ch en S. Le flat-six 4.0 atmosphérique revient avec le Spyder (420 ch) et la GTS 4.0 (400 ch), jusqu'au Spyder RS de 500 ch en 2023."},
+    {"photo": 3, "layout": "fit", "focus": "50% 55%", "title": "Fin d'une ère",
+     "text": "Production du 718 Boxster thermique arrêtée en 2025, après trente ans et quatre générations de roadster à moteur central. La suite se branche."}
+  ],
+  "storyFocus": "50% 50%",
+  "instagram": {
+    "hook": "Le Boxster électrique sera dévoilé le 23 février.",
+    "credit": "Crédit photos : Porsche AG",
+    "sources": [
+      "Porsche Newsroom, « Boxster Christmas Special: the fourth generation – tradition meets modernity » (20 décembre 2026)",
+      "EVXL, « Electric Porsche 718 Boxster debuts Feb. 23, teaser shows GTS badge » (21 décembre 2026)",
+      "Auto Express (21 décembre 2026)"
+    ],
+    "hashtags": "#Porsche #Boxster #718Boxster #BoxsterEV #718GTS #SpyderRS #Porsche718 #Zuffenhausen #DailyDriver",
+    "caption": "23 février. Le Boxster 100 % électrique a sa date.\n\nPorsche l'a annoncé dans le dernier épisode de sa série sur les 30 ans du Boxster, avec un teaser sans camouflage : trappe de recharge à la place des échappements et badge « 718 GTS ».\n\nBatterie 800 V derrière les sièges, propulsion, assemblage à Zuffenhausen. La 982 thermique, elle, a tiré sa révérence en 2025.\n\n💬 Boxster électrique : tu signes ou tu gardes ton flat-six ? Dis-le en commentaire.\n📩 Envoie à ton pote qui roule en 718.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  }
+}
