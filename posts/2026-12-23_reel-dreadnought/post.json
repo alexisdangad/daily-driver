@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-23_reel-dreadnought",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-23T18:30:00+01:00",
+  "instagram": {
+    "hook": "L'Aston Martin d'Alonso pour le Dakar sort d'un jeu vidéo : voici l'AMR Dreadnought.",
+    "caption": "Un 4x4 imaginé pour Call of Duty, rendu réel par Prodrive. V6 biturbo, quatre roues motrices, trois voitures pour Alonso, Loeb et Moraes. Départ du Dakar le 9 janvier.\n\n💬 Alonso au Dakar : top 10 ou victoire ? Dis-le en commentaire.\n📩 Envoie à ton pote qui joue à Call of Duty.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Aston Martin",
+    "sources": [
+      "GrandPrix.com, « Aston Martin reveals the AMR Dreadnought for Alonso's Dakar return » (22 décembre 2026)",
+      "evo (mis à jour le 21 décembre 2026)"
+    ],
+    "hashtags": "#AstonMartin #Dreadnought #Dakar2027 #Alonso #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-23",
+    "note": "API Instagram (Reel)"
+  }
+}

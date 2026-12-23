@@ -151,3 +151,7 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 - Veille 8h : épisode 4 « Boxster Christmas Special » (20/12) annonce la première du Boxster électrique le 23/02 + teaser sans camouflage (Porsche Newsroom + EVXL + Auto Express) retenu.
 - Carrousel 12h35 + Reel 18h30 programmés le matin. Photos staff (interview) exclues.
 - Publiés : carrousel Boxster 12h40, Reel Boxster 18h36. Veilles 14h30 et 20h30 : RAS. Cycle 23/12 programmé 08:07.
+
+## 23/12
+- Veille 8h : AMR Dreadnought (Aston Martin × Prodrive, Dakar 2027, Alonso/Loeb/Moraes) — vraies photos studio du 21-22/12 (GrandPrix.com + evo) retenu.
+- Carrousel 12h35 + Reel 18h30 programmés. Piège : le dossier reels-test/dreadnought existait déjà (ancien Reel) → toujours vérifier que voix/musique sont bien des commits du jour avant build_data.
