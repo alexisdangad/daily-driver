@@ -1,7 +1,7 @@
 {"scenes":[
-{"groups":[{"small":[["Aston",0],["Martin",1],["a",2]],"big":["construit",3]},{"small":[["un",4],["véhicule",5],["sorti",6],["d'un",7]],"big":["jeu vidéo",8]},{"small":[["et",10],["il",11],["va",12],["courir",13],["le",14]],"big":["Dakar",15]}],"cuts":[["up01",0],["up19",6],["up10",10]]},
-{"groups":[{"small":[["Le",0]],"big":["Dreadnought",1]},{"small":[["imaginé",2],["pour",3]],"big":["Call of Duty",4]},{"small":[["construit",7],["pour",8],["de",9]],"big":["vrai",10]},{"small":[["par",11]],"big":["Prodrive",12]}],"cuts":[["up11",0],["up14",7]]},
-{"groups":[{"small":[["Au",0],["volant",1]],"big":["Alonso",4]},{"big":["Loeb",6]},{"small":[["et",7]],"big":["Moraes",9]},{"big":["3 voitures",10]}],"cuts":[["up03",0],["up02",5],["up17",10]]},
-{"groups":[{"small":[["départ",0],["le",1]],"big":["9 janvier",2]},{"small":[["au",4]],"big":["Portugal",5]},{"small":[["arrivée",6],["à",7]],"big":["Marrakech",8]},{"big":["4 000 km",9],"after":[["de",12],["spéciales",13]]}],"cuts":[["up13",0],["up23",6]]},
-{"groups":[{"small":[["Alors,",0]],"big":["Alonso",1]},{"small":[["ou",2]],"big":["Loeb ?",3]},{"small":[["Dis-le",5],["moi",6],["en",7]],"big":["commentaire",8]}],"cuts":[["up24",0],["up01",5]]}
+{"groups":[{"big":["l'Aston Martin",0]},{"big":["d'Alonso",2]},{"small":[["pour",3],["le",4]],"big":["Dakar",5]},{"small":[["sort",6],["d'un",7]],"big":["jeu vidéo",8]}],"cuts":[["up09",0],["up05",6]]},
+{"groups":[{"small":[["son",0]],"big":["nom",1]},{"big":["Dreadnought",3]},{"small":[["un",4]],"big":["4x4",5]},{"small":[["imaginé",6],["pour",7]],"big":["Call of Duty",8]}],"cuts":[["up14",0],["up13",4]]},
+{"groups":[{"big":["V6 biturbo",0]},{"big":["4 roues motrices",3]},{"small":[["préparé",6],["par",7]],"big":["Prodrive",8]}],"cuts":[["up13",0],["up10",3]]},
+{"groups":[{"big":["3 voitures",0]},{"small":[["pour",2]],"big":["Alonso",3]},{"big":["Loeb",4]},{"small":[["et",5]],"big":["Moraes",6]},{"big":["départ",7]},{"small":[["le",8]],"big":["9 janvier",9]}],"cuts":[["up05",0],["up09",7]]},
+{"groups":[{"big":["Alonso",0]},{"small":[["au",1]],"big":["Dakar",2]},{"big":["top 10",4]},{"small":[["ou",6]],"big":["victoire ?",7]},{"big":["dis-le",9]},{"small":[["en",10]],"big":["commentaire",11]}],"cuts":[["up09",0],["up14",9]]}
 ]}
