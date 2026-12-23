@@ -7,22 +7,66 @@
     "caption": "L'Aston Martin d'Alonso pour le Dakar\nest enfin là, en vrai"
   },
   "photos": [
-    {"candidate": "09", "credit": "Aston Martin", "note": "3/4 avant"},
-    {"candidate": "05", "credit": "Aston Martin", "note": "profil 14"},
-    {"candidate": "13", "credit": "Aston Martin", "note": "arrière"},
-    {"candidate": "10", "credit": "Aston Martin", "note": "cockpit"},
-    {"candidate": "14", "credit": "Aston Martin", "note": "plongée"}
+    {
+      "candidate": "09",
+      "credit": "Aston Martin",
+      "note": "3/4 avant"
+    },
+    {
+      "candidate": "05",
+      "credit": "Aston Martin",
+      "note": "profil 14"
+    },
+    {
+      "candidate": "13",
+      "credit": "Aston Martin",
+      "note": "arrière"
+    },
+    {
+      "candidate": "10",
+      "credit": "Aston Martin",
+      "note": "cockpit"
+    },
+    {
+      "candidate": "14",
+      "credit": "Aston Martin",
+      "note": "plongée"
+    }
   ],
   "slides": [
-    {"photo": 0, "layout": "fit", "focus": "45% 60%"},
-    {"photo": 1, "layout": "fit", "focus": "50% 60%", "title": "Le jeu vidéo",
-     "text": "Le nom et le dessin viennent d'un 4x4 militaire imaginé pour Call of Duty: Modern Warfare 4. Prodrive l'a rendu réel, en avançant l'habitacle par rapport au design du jeu."},
-    {"photo": 2, "layout": "fit", "focus": "45% 60%", "title": "La mécanique",
-     "text": "Châssis tubulaire acier, V6 3.0 biturbo central avant, turbos partagés avec la Vantage. Boîte séquentielle Sadev à six rapports, quatre roues motrices, puissance bridée à environ 350 ch par le règlement."},
-    {"photo": 3, "layout": "fit", "focus": "45% 55%", "title": "Les équipages",
-     "text": "Trois voitures engagées par Aston Martin Racing et Prodrive : Fernando Alonso avec Marc Coma, Sébastien Loeb avec Fabian Lurquin, Lucas Moraes avec Pablo Moreno."},
-    {"photo": 4, "layout": "fit", "focus": "50% 50%", "title": "Départ",
-     "text": "Première participation d'Aston Martin au rallye-raid. Départ du Dakar 2027 le 9 janvier."}
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "45% 60%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "50% 60%",
+      "title": "Le jeu vidéo",
+      "text": "Le nom et le dessin viennent d'un 4x4 militaire imaginé pour Call of Duty: Modern Warfare 4. Prodrive l'a rendu réel, en avançant l'habitacle par rapport au design du jeu."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "45% 60%",
+      "title": "La mécanique",
+      "text": "Châssis tubulaire acier, V6 3.0 biturbo central avant, turbos partagés avec la Vantage. Boîte séquentielle Sadev à six rapports, quatre roues motrices, puissance bridée à environ 350 ch par le règlement."
+    },
+    {
+      "photo": 3,
+      "layout": "fit",
+      "focus": "45% 55%",
+      "title": "Les équipages",
+      "text": "Trois voitures engagées par Aston Martin Racing et Prodrive : Fernando Alonso avec Marc Coma, Sébastien Loeb avec Fabian Lurquin, Lucas Moraes avec Pablo Moreno."
+    },
+    {
+      "photo": 4,
+      "layout": "fit",
+      "focus": "50% 50%",
+      "title": "Départ",
+      "text": "Première participation d'Aston Martin au rallye-raid. Départ du Dakar 2027 le 9 janvier."
+    }
   ],
   "storyFocus": "45% 60%",
   "instagram": {
@@ -34,5 +78,6 @@
     ],
     "hashtags": "#AstonMartin #AMR #Dreadnought #Dakar #Dakar2027 #Alonso #Loeb #Prodrive #CallOfDuty #DailyDriver",
     "caption": "Né dans un jeu vidéo, construit pour le désert. L'AMR Dreadnought est là.\n\nV6 biturbo, quatre roues motrices, boîte séquentielle, préparé par Prodrive. Trois voitures pour Fernando Alonso, Sébastien Loeb et Lucas Moraes.\n\nPremière participation d'Aston Martin au Dakar, départ le 9 janvier.\n\n💬 Alonso au Dakar : top 10 ou victoire ? Dis-le en commentaire.\n📩 Envoie à ton pote qui joue à Call of Duty.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
-  }
+  },
+  "publish_at": "2026-12-23T12:35:00+01:00"
 }
