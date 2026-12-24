@@ -7,25 +7,78 @@
     "caption": "La W16 Mistral unique qui rend hommage\nà la Bugatti Type 41 Royale"
   },
   "photos": [
-    {"candidate": "02", "credit": "Bugatti", "note": "duo"},
-    {"candidate": "01", "credit": "Bugatti", "note": "Molsheim"},
-    {"candidate": "12", "credit": "Bugatti", "note": "script"},
-    {"candidate": "09", "credit": "Bugatti", "note": "moteur"},
-    {"candidate": "06", "credit": "Bugatti", "note": "intérieur"},
-    {"candidate": "07", "credit": "Bugatti", "note": "silhouette Binder"}
+    {
+      "candidate": "02",
+      "credit": "Bugatti",
+      "note": "duo"
+    },
+    {
+      "candidate": "01",
+      "credit": "Bugatti",
+      "note": "Molsheim"
+    },
+    {
+      "candidate": "12",
+      "credit": "Bugatti",
+      "note": "script"
+    },
+    {
+      "candidate": "09",
+      "credit": "Bugatti",
+      "note": "moteur"
+    },
+    {
+      "candidate": "06",
+      "credit": "Bugatti",
+      "note": "intérieur"
+    },
+    {
+      "candidate": "07",
+      "credit": "Bugatti",
+      "note": "silhouette Binder"
+    }
   ],
   "slides": [
-    {"photo": 0, "layout": "fit", "focus": "45% 60%"},
-    {"photo": 1, "layout": "fit", "focus": "50% 60%", "title": "La commande",
-     "text": "Un client découvre la Type 41 Royale lors d'une visite à Molsheim. Bugatti Sur Mesure en tire une W16 Mistral unique, la Mistral Royale."},
-    {"photo": 2, "layout": "fit", "focus": "55% 60%", "title": "Les couleurs",
-     "text": "Argent Silver, carbone Blue Royale sur les bas de caisse, touches de rouge autour des roues : les teintes du Coupé de Ville carrossé par Henri Binder, et du châssis rouge de l'originale."},
-    {"photo": 3, "layout": "fit", "focus": "50% 55%", "title": "L'éléphant",
-     "text": "L'Éléphant Dansant de Rembrandt Bugatti, usiné dans le cache moteur en finition Royal Blue. Dessous, le W16 8.0 quadriturbo de 1 600 ch, inchangé."},
-    {"photo": 4, "layout": "fit", "focus": "50% 50%", "title": "L'habitacle",
-     "text": "Cuir Bleu Roi, cuir blanc tressé sur les contre-portes et le tunnel central, sélecteur de vitesses en bois."},
-    {"photo": 5, "layout": "fit", "focus": "50% 50%", "title": "Le détail",
-     "text": "La silhouette du Coupé de Ville Binder gravée sur les genouillères en aluminium et l'accoudoir en carbone. Prix non communiqué."}
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "45% 60%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "50% 60%",
+      "title": "La commande",
+      "text": "Un client découvre la Type 41 Royale lors d'une visite à Molsheim. Bugatti Sur Mesure en tire une W16 Mistral unique, la Mistral Royale."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "55% 60%",
+      "title": "Les couleurs",
+      "text": "Argent Silver, carbone Blue Royale sur les bas de caisse, touches de rouge autour des roues : les teintes du Coupé de Ville carrossé par Henri Binder, et du châssis rouge de l'originale."
+    },
+    {
+      "photo": 3,
+      "layout": "fit",
+      "focus": "50% 55%",
+      "title": "L'éléphant",
+      "text": "L'Éléphant Dansant de Rembrandt Bugatti, usiné dans le cache moteur en finition Royal Blue. Dessous, le W16 8.0 quadriturbo de 1 600 ch, inchangé."
+    },
+    {
+      "photo": 4,
+      "layout": "fit",
+      "focus": "50% 50%",
+      "title": "L'habitacle",
+      "text": "Cuir Bleu Roi, cuir blanc tressé sur les contre-portes et le tunnel central, sélecteur de vitesses en bois."
+    },
+    {
+      "photo": 5,
+      "layout": "fit",
+      "focus": "50% 50%",
+      "title": "Le détail",
+      "text": "La silhouette du Coupé de Ville Binder gravée sur les genouillères en aluminium et l'accoudoir en carbone. Prix non communiqué."
+    }
   ],
   "storyFocus": "45% 60%",
   "instagram": {
@@ -37,5 +90,6 @@
     ],
     "hashtags": "#Bugatti #Mistral #W16Mistral #Type41 #Royale #SurMesure #Molsheim #OneOff #DailyDriver",
     "caption": "Une pièce unique pour le réveillon. La W16 Mistral Royale de Bugatti Sur Mesure.\n\nArgent, bleu roi et touches de rouge, les couleurs du Coupé de Ville Binder de la Type 41 Royale. Éléphant Dansant usiné sur le cache moteur, cuir Bleu Roi, sélecteur en bois. Sous le capot, toujours le W16 de 1 600 ch.\n\n💬 L'originale ou la Mistral : laquelle sous le sapin ? Dis-le en commentaire.\n📩 Envoie à ton pote qui ne vit que pour Molsheim.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
-  }
+  },
+  "publish_at": "2026-12-24T12:35:00+01:00"
 }
