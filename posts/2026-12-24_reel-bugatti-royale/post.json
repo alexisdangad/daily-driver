@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-24_reel-bugatti-royale",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-24T18:30:00+01:00",
+  "instagram": {
+    "hook": "Bugatti dévoile la W16 Mistral Royale, pièce unique en hommage à la Type 41 Royale.",
+    "caption": "Argent, bleu roi et touches de rouge, comme le Coupé de Ville carrossé par Binder. L'Éléphant Dansant usiné sur le cache moteur, et toujours le W16 de 1 600 ch.\n\n💬 L'originale ou la Mistral : laquelle sous le sapin ? Dis-le en commentaire.\n📩 Envoie à ton pote qui ne vit que pour Molsheim.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Bugatti",
+    "sources": [
+      "Automotive Addicts (22 décembre 2026)",
+      "Vintage Road Trip (23 décembre 2026)"
+    ],
+    "hashtags": "#Bugatti #Mistral #Type41 #Royale #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-24",
+    "note": "API Instagram (Reel)"
+  }
+}
