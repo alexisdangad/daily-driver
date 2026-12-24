@@ -1,19 +1,29 @@
 {
-  "generated_at": "2026-12-24T16:49:17.458Z",
+  "generated_at": "2026-12-24T21:42:21.665Z",
   "account": {
     "id": "17841457616569954",
     "followers_count": 215,
     "follows_count": 78,
-    "media_count": 208,
+    "media_count": 209,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
     {
+      "id": "18097173212239052",
+      "caption": "Bugatti dévoile la W16 Mistral Royale, pièce unique en hommage à la Type 41 Royale.",
+      "comments_count": 0,
+      "like_count": 6,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhVwCRECZmh/",
+      "timestamp": "2026-12-24T17:35:06+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
+    {
       "id": "18105300815454120",
       "caption": "W16 Mistral Royale : la pièce unique de Bugatti qui rend hommage à la Type 41 Royale.",
       "comments_count": 0,
-      "like_count": 0,
+      "like_count": 1,
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DhVH2JZj-Yc/",
       "timestamp": "2026-12-24T11:43:33+0000",
@@ -23,7 +33,7 @@
       "id": "18103865972424668",
       "caption": "L'Aston Martin d'Alonso pour le Dakar sort d'un jeu vidéo : voici l'AMR Dreadnought.",
       "comments_count": 3,
-      "like_count": 132,
+      "like_count": 147,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhTLFaHSPnW/",
       "timestamp": "2026-12-23T17:33:38+0000",
@@ -33,7 +43,7 @@
       "id": "17963906613317609",
       "caption": "L'AMR Dreadnought d'Alonso pour le Dakar : un 4x4 sorti de Call of Duty, devenu réel.",
       "comments_count": 0,
-      "like_count": 0,
+      "like_count": 1,
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DhSiokOnvPY/",
       "timestamp": "2026-12-23T11:39:44+0000",
@@ -43,7 +53,7 @@
       "id": "18039211955856667",
       "caption": "Le Boxster électrique a une date : première mondiale le 23 février.",
       "comments_count": 0,
-      "like_count": 2,
+      "like_count": 3,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DhQmkRqhEeb/",
       "timestamp": "2026-12-22T17:36:01+0000",
@@ -53,7 +63,7 @@
       "id": "18128678167937335",
       "caption": "Le Boxster électrique sera dévoilé le 23 février.",
       "comments_count": 0,
-      "like_count": 0,
+      "like_count": 1,
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DhP93oOmvAk/",
       "timestamp": "2026-12-22T11:40:10+0000",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Dgcd9XuGp1z/",
       "timestamp": "2026-12-02T11:40:03+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18034416896683859",
-      "caption": "La voiture la plus vendue en France en novembre est électrique. Et américaine.",
-      "comments_count": 1,
-      "like_count": 1,
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Dgahw3-tKtN/",
-      "timestamp": "2026-12-01T17:35:07+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
