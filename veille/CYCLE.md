@@ -161,3 +161,6 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 - Veille 8h : Bugatti W16 Mistral Royale, one-off Sur Mesure hommage Type 41 Royale (Automotive Addicts 22/12 + Vintage Road Trip 23/12, photos Bugatti) retenu.
 - Carrousel 12h35 + Reel 18h30 programmés le matin. Dossier Reel nommé avec date (bugatti-royale-1224) pour éviter les anciens dossiers.
 - Publiés : carrousel Bugatti 12h43, Reel Bugatti 18h35. Veilles 14h30 et 20h30 : RAS. Cycle 25/12 programmé 08:07.
+
+## 25/12
+- Noël, actu quasi nulle. Choix : best of « Décembre en huit sorties » à partir des photos déjà créditées des posts du mois (candidats locaux + contact.jpg). Carrousel 12h35 + Reel 18h30.

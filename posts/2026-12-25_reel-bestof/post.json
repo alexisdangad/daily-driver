@@ -1,0 +1,20 @@
+{
+  "slug": "2026-12-25_reel-bestof",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-25T18:30:00+01:00",
+  "instagram": {
+    "hook": "Joyeux Noël : décembre en un Reel, de la Skyline à la Bugatti Mistral Royale.",
+    "caption": "Le retour de la Skyline, la 917K de McQueen aux enchères, Lancia en WRC1, le record de la Denza Z, l'Esprit d'Encor, le Dreadnought d'Alonso et la Mistral Royale.\n\n💬 Ta sortie du mois ? Dis-le en commentaire.\n📩 Envoie à ton pote qui a tout raté.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Bugatti, Nissan via The Drive, Mecum Auctions via Motor1, Bonhams via World Art News, Lancia, Denza via Paul Tan, Encor, Aston Martin, Porsche AG",
+    "sources": [
+      "Sources détaillées dans chaque post du mois sur @dailydriver_media"
+    ],
+    "hashtags": "#DailyDriver #BestOf #Noël #Reels"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-25",
+    "note": "API Instagram (Reel)"
+  }
+}
