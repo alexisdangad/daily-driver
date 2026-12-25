@@ -1,0 +1,65 @@
+[
+ {
+  "n": "01",
+  "file": "01.jpg",
+  "width": 1500,
+  "height": 1000,
+  "url": "local:01"
+ },
+ {
+  "n": "02",
+  "file": "02.jpg",
+  "width": 3200,
+  "height": 1800,
+  "url": "local:02"
+ },
+ {
+  "n": "03",
+  "file": "03.jpg",
+  "width": 1920,
+  "height": 1280,
+  "url": "local:03"
+ },
+ {
+  "n": "04",
+  "file": "04.jpg",
+  "width": 1620,
+  "height": 1080,
+  "url": "local:04"
+ },
+ {
+  "n": "05",
+  "file": "05.jpg",
+  "width": 3200,
+  "height": 1800,
+  "url": "local:05"
+ },
+ {
+  "n": "06",
+  "file": "06.jpg",
+  "width": 1200,
+  "height": 675,
+  "url": "local:06"
+ },
+ {
+  "n": "07",
+  "file": "07.jpg",
+  "width": 2560,
+  "height": 1440,
+  "url": "local:07"
+ },
+ {
+  "n": "08",
+  "file": "08.jpg",
+  "width": 1920,
+  "height": 1080,
+  "url": "local:08"
+ },
+ {
+  "n": "09",
+  "file": "09.jpg",
+  "width": 1430,
+  "height": 691,
+  "url": "local:09"
+ }
+]
