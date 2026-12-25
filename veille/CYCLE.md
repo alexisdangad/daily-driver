@@ -164,3 +164,4 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 
 ## 25/12
 - Noël, actu quasi nulle. Choix : best of « Décembre en huit sorties » à partir des photos déjà créditées des posts du mois (candidats locaux + contact.jpg). Carrousel 12h35 + Reel 18h30.
+- Publiés : carrousel best of 12h40, Reel best of 18h35. Veilles 14h30 et 20h30 : RAS. Cycle 26/12 programmé 08:07.
