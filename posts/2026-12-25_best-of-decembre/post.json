@@ -7,34 +7,114 @@
     "caption": "Huit sorties qui ont fait le mois,\nà feuilleter sous le sapin"
   },
   "photos": [
-    {"candidate": "01", "credit": "Bugatti", "note": "Mistral Royale"},
-    {"candidate": "07", "credit": "Nissan, via The Drive", "note": "Skyline"},
-    {"candidate": "08", "credit": "Mecum Auctions, via Motor1", "note": "917K"},
-    {"candidate": "09", "credit": "Bonhams, via World Art News", "note": "275 GTB/4"},
-    {"candidate": "04", "credit": "Lancia", "note": "Ypsilon HF"},
-    {"candidate": "06", "credit": "Denza, via Paul Tan", "note": "Denza Z"},
-    {"candidate": "03", "credit": "Encor", "note": "Esprit"},
-    {"candidate": "02", "credit": "Aston Martin", "note": "Dreadnought"},
-    {"candidate": "05", "credit": "Porsche AG", "note": "Boxster teaser"}
+    {
+      "candidate": "01",
+      "credit": "Bugatti",
+      "note": "Mistral Royale"
+    },
+    {
+      "candidate": "07",
+      "credit": "Nissan, via The Drive",
+      "note": "Skyline"
+    },
+    {
+      "candidate": "08",
+      "credit": "Mecum Auctions, via Motor1",
+      "note": "917K"
+    },
+    {
+      "candidate": "09",
+      "credit": "Bonhams, via World Art News",
+      "note": "275 GTB/4"
+    },
+    {
+      "candidate": "04",
+      "credit": "Lancia",
+      "note": "Ypsilon HF"
+    },
+    {
+      "candidate": "06",
+      "credit": "Denza, via Paul Tan",
+      "note": "Denza Z"
+    },
+    {
+      "candidate": "03",
+      "credit": "Encor",
+      "note": "Esprit"
+    },
+    {
+      "candidate": "02",
+      "credit": "Aston Martin",
+      "note": "Dreadnought"
+    },
+    {
+      "candidate": "05",
+      "credit": "Porsche AG",
+      "note": "Boxster teaser"
+    }
   ],
   "slides": [
-    {"photo": 0, "layout": "fit", "focus": "45% 60%"},
-    {"photo": 1, "layout": "fit", "focus": "50% 55%", "title": "Nissan Skyline",
-     "text": "Le retour : V6 biturbo, propulsion, boîte manuelle et feux ronds, présentée à Tokyo le 14 décembre."},
-    {"photo": 2, "layout": "fit", "focus": "45% 60%", "title": "Porsche 917K",
-     "text": "La voiture du film « Le Mans » de Steve McQueen repasse aux enchères chez Mecum, le 16 janvier."},
-    {"photo": 3, "layout": "fit", "focus": "45% 60%", "title": "Ferrari 275 GTB/4",
-     "text": "L'ex-Johnny Hallyday, estimée 2,2 à 2,4 M€ par Bonhams. Vente à Paris le 5 février."},
-    {"photo": 4, "layout": "fit", "focus": "45% 60%", "title": "Lancia WRC1",
-     "text": "Lancia remonte dans la catégorie reine du rallye en 2027, une première depuis 1993."},
-    {"photo": 5, "layout": "fit", "focus": "45% 60%", "title": "Denza Z Racing",
-     "text": "6:50.964 sur la Nordschleife : nouveau record des électriques de série."},
-    {"photo": 6, "layout": "fit", "focus": "40% 60%", "title": "Encor Esprit",
-     "text": "La Lotus Esprit réinventée en carbone livre sa première voiture client, en noir et or."},
-    {"photo": 7, "layout": "fit", "focus": "45% 60%", "title": "AMR Dreadnought",
-     "text": "Le 4x4 d'Alonso pour le Dakar, né dans Call of Duty. Départ le 9 janvier."},
-    {"photo": 8, "layout": "fit", "focus": "50% 50%", "title": "Et la suite",
-     "text": "Le Boxster électrique sera dévoilé le 23 février. Joyeux Noël, on se retrouve en 2027."}
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "45% 60%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "50% 55%",
+      "title": "Nissan Skyline",
+      "text": "Le retour : V6 biturbo, propulsion, boîte manuelle et feux ronds, présentée à Tokyo le 14 décembre."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "45% 60%",
+      "title": "Porsche 917K",
+      "text": "La voiture du film « Le Mans » de Steve McQueen repasse aux enchères chez Mecum, le 16 janvier."
+    },
+    {
+      "photo": 3,
+      "layout": "fit",
+      "focus": "45% 60%",
+      "title": "Ferrari 275 GTB/4",
+      "text": "L'ex-Johnny Hallyday, estimée 2,2 à 2,4 M€ par Bonhams. Vente à Paris le 5 février."
+    },
+    {
+      "photo": 4,
+      "layout": "fit",
+      "focus": "45% 60%",
+      "title": "Lancia WRC1",
+      "text": "Lancia remonte dans la catégorie reine du rallye en 2027, une première depuis 1993."
+    },
+    {
+      "photo": 5,
+      "layout": "fit",
+      "focus": "45% 60%",
+      "title": "Denza Z Racing",
+      "text": "6:50.964 sur la Nordschleife : nouveau record des électriques de série."
+    },
+    {
+      "photo": 6,
+      "layout": "fit",
+      "focus": "40% 60%",
+      "title": "Encor Esprit",
+      "text": "La Lotus Esprit réinventée en carbone livre sa première voiture client, en noir et or."
+    },
+    {
+      "photo": 7,
+      "layout": "fit",
+      "focus": "45% 60%",
+      "title": "AMR Dreadnought",
+      "text": "Le 4x4 d'Alonso pour le Dakar, né dans Call of Duty. Départ le 9 janvier."
+    },
+    {
+      "photo": 8,
+      "layout": "fit",
+      "focus": "50% 50%",
+      "title": "Et la suite",
+      "text": "Le Boxster électrique sera dévoilé le 23 février. Joyeux Noël, on se retrouve en 2027."
+    }
   ],
   "storyFocus": "45% 60%",
   "instagram": {
@@ -46,5 +126,6 @@
     ],
     "hashtags": "#DailyDriver #BestOf #Décembre #NissanSkyline #Porsche917 #Lancia #Bugatti #AstonMartin #Noël",
     "caption": "Joyeux Noël. Décembre en huit sorties, à feuilleter entre deux bûches.\n\nLe retour de la Skyline, la 917K de McQueen et la 275 GTB/4 de Johnny aux enchères, Lancia en WRC1, le record de la Denza Z, l'Esprit d'Encor, le Dreadnought d'Alonso et la Mistral Royale de Bugatti.\n\n💬 Ta sortie du mois ? Dis-le en commentaire.\n📩 Envoie à ton pote qui a tout raté.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
-  }
+  },
+  "publish_at": "2026-12-25T12:35:00+01:00"
 }
