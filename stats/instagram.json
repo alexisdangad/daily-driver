@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-25T08:54:30.307Z",
+  "generated_at": "2026-12-25T16:29:07.415Z",
   "account": {
     "id": "17841457616569954",
-    "followers_count": 215,
+    "followers_count": 214,
     "follows_count": 78,
-    "media_count": 209,
+    "media_count": 210,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "18124740377093294",
+      "caption": "Décembre en huit sorties : Skyline, 917K, Lancia, Bugatti Royale et plus.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DhXsU7GlLEh/",
+      "timestamp": "2026-12-25T11:40:38+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "18097173212239052",
       "caption": "Bugatti dévoile la W16 Mistral Royale, pièce unique en hommage à la Type 41 Royale.",
@@ -497,16 +507,6 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgdaO2ZJNSu/",
       "timestamp": "2026-12-02T20:26:59+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18138476332818193",
-      "caption": "Norme Euro 7 : ce qui change depuis le 29 novembre (et pourquoi ta voiture actuelle n'est pas concernée).",
-      "comments_count": 0,
-      "like_count": 1,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/Dgcd9XuGp1z/",
-      "timestamp": "2026-12-02T11:40:03+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
