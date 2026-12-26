@@ -170,3 +170,4 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 - Veille 8h : Stellantis Rennes-La Janais à l'arrêt tout février (L'Automobiliste 22/12 + autoevolution 23/12 + AFP) retenu, pilier usine France.
 - Incident : render.yml bloqué ~15 min sur une image lautomobiliste ; annulé et relancé sans → OK (l'image a quand même été récupérée via la page).
 - Carrousel 12h35 + Reel 18h30.
+- Publiés : carrousel Rennes 12h40, Reel Rennes 18h36. Veilles 14h30 et 20h30 : RAS. Cycle 27/12 programmé 08:07.
