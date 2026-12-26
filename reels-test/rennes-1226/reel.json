@@ -1,0 +1,7 @@
+{"scenes":[
+{"groups":[{"small":[["l'usine",0]],"big":["Stellantis",1]},{"small":[["de",2]],"big":["Rennes",3]},{"small":[["à",4]],"big":["l'arrêt",5]},{"small":[["tout",6],["le",7],["mois",8],["de",9]],"big":["février",10]}],"cuts":[["up01",0],["up17",6]]},
+{"groups":[{"small":[["en",0]],"big":["cause",1]},{"small":[["trop",3],["de",4]],"big":["Citroën C5 Aircross",5]},{"small":[["en",9]],"big":["stock",10]}],"cuts":[["up15",0],["up13",5]]},
+{"groups":[{"big":["100 jours",0]},{"small":[["pour",2],["les",3]],"big":["écouler",4]},{"small":[["contre",5]],"big":["60",6]},{"big":["d'habitude",7]}],"cuts":[["up17",0],["up16",5]]},
+{"groups":[{"big":["Sochaux",0]},{"small":[["perd",1]],"big":["7,5 jours",2]},{"big":["de plus",6]},{"small":[["environ",8]],"big":["2 000 salariés",9]},{"small":[["à",12]],"big":["Rennes",13]}],"cuts":[["up18",0],["up01",8]]},
+{"groups":[{"big":["trop cher",0]},{"small":[["ou",2]],"big":["pas assez désirable ?",3]},{"big":["dis-le",7]},{"small":[["en",8]],"big":["commentaire",9]}],"cuts":[["up15",0],["up13",7]]}
+]}
