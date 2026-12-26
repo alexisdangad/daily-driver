@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-26T14:52:15.255Z",
+  "generated_at": "2026-12-26T19:24:12.312Z",
   "account": {
     "id": "17841457616569954",
     "followers_count": 212,
     "follows_count": 78,
-    "media_count": 212,
+    "media_count": 213,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "18103691675543334",
+      "caption": "L'usine Stellantis de Rennes à l'arrêt tout le mois de février : trop de C5 Aircross en stock.",
+      "comments_count": 1,
+      "like_count": 0,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dha5ub1NP_z/",
+      "timestamp": "2026-12-26T17:35:56+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "18394903657239237",
       "caption": "Stellantis arrête l'usine de Rennes-La Janais tout le mois de février : trop de C5 Aircross en stock.",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgfYBqkEei5/",
       "timestamp": "2026-12-03T14:45:56+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18107135849384802",
-      "caption": "Sochaux, Mulhouse, Rennes : Stellantis met ses usines françaises à l'arrêt en décembre.",
-      "comments_count": 0,
-      "like_count": 2,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgfKDtWEXIz/",
-      "timestamp": "2026-12-03T12:43:53+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
