@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-26_reel-rennes",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-26T18:30:00+01:00",
+  "instagram": {
+    "hook": "L'usine Stellantis de Rennes à l'arrêt tout le mois de février : trop de C5 Aircross en stock.",
+    "caption": "Environ 100 jours de stock contre 60 d'habitude. Sochaux perd aussi sept jours et demi de plus. Environ 2 000 salariés à La Janais, arrêt temporaire.\n\n💬 Trop cher ou pas assez désirable ? Dis-le en commentaire.\n📩 Envoie à ton pote breton.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Pymouss / Wikimedia Commons (CC BY-SA 4.0), Citroën",
+    "sources": [
+      "L'Automobiliste (22 décembre 2026)",
+      "autoevolution (23 décembre 2026)"
+    ],
+    "hashtags": "#Stellantis #Citroën #Rennes #UsineFrance #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-26",
+    "note": "API Instagram (Reel)"
+  }
+}

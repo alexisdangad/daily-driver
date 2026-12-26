@@ -165,3 +165,8 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 ## 25/12
 - Noël, actu quasi nulle. Choix : best of « Décembre en huit sorties » à partir des photos déjà créditées des posts du mois (candidats locaux + contact.jpg). Carrousel 12h35 + Reel 18h30.
 - Publiés : carrousel best of 12h40, Reel best of 18h35. Veilles 14h30 et 20h30 : RAS. Cycle 26/12 programmé 08:07.
+
+## 26/12
+- Veille 8h : Stellantis Rennes-La Janais à l'arrêt tout février (L'Automobiliste 22/12 + autoevolution 23/12 + AFP) retenu, pilier usine France.
+- Incident : render.yml bloqué ~15 min sur une image lautomobiliste ; annulé et relancé sans → OK (l'image a quand même été récupérée via la page).
+- Carrousel 12h35 + Reel 18h30.
