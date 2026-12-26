@@ -1,0 +1,39 @@
+{
+  "slug": "2026-12-26_stellantis-rennes",
+  "status": "auto",
+  "cover": {
+    "big": "28",
+    "unit": "jours",
+    "caption": "Stellantis met l'usine de Rennes-La Janais\nà l'arrêt tout le mois de février"
+  },
+  "photos": [
+    {"candidate": "01", "credit": "Pymouss / Wikimedia Commons, CC BY-SA 4.0", "note": "usine aérien"},
+    {"candidate": "13", "credit": "Citroën", "note": "C5 Aircross plage"},
+    {"candidate": "15", "credit": "Citroën", "note": "C5 Aircross studio"},
+    {"candidate": "17", "credit": "Citroën", "note": "C5 Aircross côte"},
+    {"candidate": "16", "credit": "Citroën", "note": "intérieur"}
+  ],
+  "slides": [
+    {"photo": 0, "layout": "fit", "focus": "50% 60%"},
+    {"photo": 1, "layout": "fit", "focus": "30% 60%", "title": "Le calendrier",
+     "text": "Production arrêtée depuis le 15 décembre, reprise le 18 janvier pour deux semaines, puis nouvel arrêt du 1er au 28 février 2027. Annoncé en CSE extraordinaire le 22 décembre."},
+    {"photo": 2, "layout": "fit", "focus": "50% 55%", "title": "La raison",
+     "text": "Trop de Citroën C5 Aircross en stock : environ 100 jours pour les écouler, contre 60 habituellement. La demande est moins soutenue que prévu."},
+    {"photo": 3, "layout": "fit", "focus": "35% 60%", "title": "Pas que Rennes",
+     "text": "Sochaux perd sept jours et demi de production de plus en février. Mulhouse et Poissy connaissent aussi des interruptions temporaires."},
+    {"photo": 4, "layout": "fit", "focus": "50% 50%", "title": "L'usine",
+     "text": "Environ 2 000 salariés à La Janais. Arrêt temporaire, pas de fermeture. La CFDT réclame un calendrier industriel plus précis pour la suite."}
+  ],
+  "storyFocus": "50% 60%",
+  "instagram": {
+    "hook": "Stellantis arrête l'usine de Rennes-La Janais tout le mois de février : trop de C5 Aircross en stock.",
+    "credit": "Crédit photos : Pymouss / Wikimedia Commons (CC BY-SA 4.0), Citroën",
+    "sources": [
+      "L'Automobiliste, « Stellantis : l'usine de Rennes suspendra sa production pendant tout février » (22 décembre 2026)",
+      "autoevolution, « Stellantis halting Rennes-La Janais plant vehicle production for all of February 2027 » (23 décembre 2026)",
+      "La Libre / AFP (23 décembre 2026)"
+    ],
+    "hashtags": "#Stellantis #Citroën #C5Aircross #Rennes #LaJanais #Sochaux #UsineFrance #Industrie #DailyDriver",
+    "caption": "28 jours d'arrêt. L'usine Stellantis de Rennes-La Janais ne produira aucune voiture en février.\n\nEn cause : trop de Citroën C5 Aircross en stock, environ 100 jours pour les écouler contre 60 d'habitude. Sochaux perd aussi sept jours et demi de plus.\n\nArrêt temporaire, pas de fermeture, mais les syndicats demandent de la visibilité.\n\n💬 Le C5 Aircross, tu le trouves trop cher ou pas assez désirable ? Dis-le en commentaire.\n📩 Envoie à ton pote breton.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  }
+}
