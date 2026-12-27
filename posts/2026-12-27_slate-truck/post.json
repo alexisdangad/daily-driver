@@ -1,0 +1,35 @@
+{
+  "slug": "2026-12-27_slate-truck",
+  "status": "auto",
+  "cover": {
+    "big": "24 950 $",
+    "unit": "",
+    "caption": "Le Slate Truck, pick-up électrique anti-luxe,\nentre en production"
+  },
+  "photos": [
+    {"candidate": "12", "credit": "Slate", "note": "roulage"},
+    {"candidate": "01", "credit": "Slate", "note": "profil"},
+    {"candidate": "07", "credit": "Slate", "note": "usine"},
+    {"candidate": "05", "credit": "Slate", "note": "intérieur"}
+  ],
+  "slides": [
+    {"photo": 0, "layout": "fit", "focus": "55% 60%"},
+    {"photo": 1, "layout": "fit", "focus": "40% 60%", "title": "Le concept",
+     "text": "Deux portes, deux places, panneaux en plastique gris brut, vitres à manivelle. Pas d'écran central, pas d'enceintes, pas de connexion. Environ 800 pièces, ni grosses presses ni atelier peinture."},
+    {"photo": 2, "layout": "fit", "focus": "50% 60%", "title": "L'usine",
+     "text": "Production lancée le 21 décembre à Warsaw, dans l'Indiana. Premières livraisons promises avant la fin de l'année. Start-up fondée en 2022, soutenue par Jeff Bezos."},
+    {"photo": 3, "layout": "fit", "focus": "50% 55%", "title": "Le reste, en option",
+     "text": "Moteur arrière de 135 kW, batterie LFP de 63 kWh utiles, jusqu'à 330 km. Enceintes 250 $, covering couleur 500 $, kit cinq places façon SUV 5 000 $."}
+  ],
+  "storyFocus": "55% 60%",
+  "instagram": {
+    "hook": "Le Slate Truck, pick-up électrique à 24 950 $ sans écran ni peinture, entre en production.",
+    "credit": "Crédit photos : Slate",
+    "sources": [
+      "electrive, « Slate begins production of its affordable electric pickup » (23 décembre 2026)",
+      "InsideEVs, « Slate EV production starts in Indiana » (21 décembre 2026)"
+    ],
+    "hashtags": "#Slate #SlateTruck #Pickup #EV #Minimalism #Design #JeffBezos #Indiana #DailyDriver",
+    "caption": "Le luxe, c'est l'option. Le Slate Truck entre en production.\n\n24 950 $ (hors frais de livraison) pour un pick-up électrique deux places, sans écran, sans enceintes, sans peinture, vitres à manivelle. Tout le reste se rajoute : covering, son, kit cinq places.\n\nUsine de Warsaw, Indiana, premières livraisons avant la fin de l'année.\n\n💬 Génie du minimalisme ou voiture au rabais ? Dis-le en commentaire.\n📩 Envoie à ton pote qui ne jure que par les vieux Toyota.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  }
+}
