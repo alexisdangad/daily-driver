@@ -171,3 +171,8 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 - Incident : render.yml bloqué ~15 min sur une image lautomobiliste ; annulé et relancé sans → OK (l'image a quand même été récupérée via la page).
 - Carrousel 12h35 + Reel 18h30.
 - Publiés : carrousel Rennes 12h40, Reel Rennes 18h36. Veilles 14h30 et 20h30 : RAS. Cycle 27/12 programmé 08:07.
+
+## 27/12
+- Conteneur réinitialisé : /home/claude/reel-ford et prep.py avaient disparu. Reconstruits depuis render/reel + assets (fonts, logos, sfx) ; prep.py réécrit et sauvegardé dans render/prep.py.
+- Veille : Slate Truck entre en production (electrive 23/12 + InsideEVs 21/12) retenu. Photo intérieure écartée (écran visible, contradictoire avec « pas d'écran central »). Photo Scout aspirée par motor1 écartée.
+- Carrousel 12h35 + Reel 18h30.
