@@ -79,9 +79,9 @@ const Label: React.FC = () => {
   const s = interpolate(f, [18, 40], [0, 1], {...clamp, easing: TH.out});
   const line = interpolate(f, [24, 54], [0, 1], {...clamp, easing: TH.out});
   return <div style={{position: 'absolute', top: TH.safe.top + 80, left: 0, right: 0, textAlign: 'center', opacity: s * 0.92}}>
-    <div style={{fontFamily: TH.body, fontWeight: 700, fontSize: 24, letterSpacing: 8, color: '#fff'}}>ASTON MARTIN</div>
+    <div style={{fontFamily: TH.body, fontWeight: 700, fontSize: 24, letterSpacing: 8, color: '#fff'}}>SLATE · PICK-UP</div>
     <div style={{width: 90 * line, height: 2, background: '#fff', margin: '14px auto', opacity: .8}} />
-    <div style={{fontFamily: TH.display, fontStyle: 'italic', fontWeight: 600, fontSize: 40, color: '#fff'}}>Valhalla Spider</div>
+    <div style={{fontFamily: TH.display, fontStyle: 'italic', fontWeight: 600, fontSize: 40, color: '#fff'}}>Production lancée</div>
   </div>;
 };
 // Marque : icône en haut, wordmark en bas, tout le long
@@ -150,7 +150,6 @@ export const Reel: React.FC = () => {
 
     {/* ——— Son (kit d'Alexis : whoosh-hit-2/5, whoosh-swoosh, beep) ——— */}
     <Audio src={staticFile('audio/bed.mp3')} loop volume={(f) => 0.14 * interpolate(f, [0, 30, TOTAL - 30, TOTAL], [0.4, 1, 1, 0], clamp)} />
-    <Sfx n="engine" at={0} v={.6} />
     <Sequence from={0}><Audio src={staticFile('audio/whoosh-hit-5.wav')} trimBefore={14} volume={.75} /></Sequence>
     {SC.flatMap((s, i) => s.cuts.map((c, k) => ({i, k, at: starts[i] + c.at}))).filter(x => x.i + x.k > 0).map((x, j) =>
       x.k === 0 && (x.i === 1 || x.i === 2 || x.i === 4)
