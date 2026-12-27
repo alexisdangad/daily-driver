@@ -7,19 +7,49 @@
     "caption": "Le Slate Truck, pick-up électrique anti-luxe,\nentre en production"
   },
   "photos": [
-    {"candidate": "12", "credit": "Slate", "note": "roulage"},
-    {"candidate": "01", "credit": "Slate", "note": "profil"},
-    {"candidate": "07", "credit": "Slate", "note": "usine"},
-    {"candidate": "05", "credit": "Slate", "note": "intérieur"}
+    {
+      "candidate": "12",
+      "credit": "Slate",
+      "note": "roulage"
+    },
+    {
+      "candidate": "01",
+      "credit": "Slate",
+      "note": "profil"
+    },
+    {
+      "candidate": "07",
+      "credit": "Slate",
+      "note": "usine"
+    }
   ],
   "slides": [
-    {"photo": 0, "layout": "fit", "focus": "55% 60%"},
-    {"photo": 1, "layout": "fit", "focus": "40% 60%", "title": "Le concept",
-     "text": "Deux portes, deux places, panneaux en plastique gris brut, vitres à manivelle. Pas d'écran central, pas d'enceintes, pas de connexion. Environ 800 pièces, ni grosses presses ni atelier peinture."},
-    {"photo": 2, "layout": "fit", "focus": "50% 60%", "title": "L'usine",
-     "text": "Production lancée le 21 décembre à Warsaw, dans l'Indiana. Premières livraisons promises avant la fin de l'année. Start-up fondée en 2022, soutenue par Jeff Bezos."},
-    {"photo": 3, "layout": "fit", "focus": "50% 55%", "title": "Le reste, en option",
-     "text": "Moteur arrière de 135 kW, batterie LFP de 63 kWh utiles, jusqu'à 330 km. Enceintes 250 $, covering couleur 500 $, kit cinq places façon SUV 5 000 $."}
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "55% 60%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "40% 60%",
+      "title": "Le concept",
+      "text": "Deux portes, deux places, panneaux en plastique gris brut, vitres à manivelle. Pas d'écran central, pas d'enceintes, pas de connexion. Environ 800 pièces, ni grosses presses ni atelier peinture."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "50% 60%",
+      "title": "L'usine",
+      "text": "Production lancée le 21 décembre à Warsaw, dans l'Indiana. Premières livraisons promises avant la fin de l'année. Start-up fondée en 2022, soutenue par Jeff Bezos."
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "65% 60%",
+      "title": "Le reste, en option",
+      "text": "Moteur arrière de 135 kW, batterie LFP de 63 kWh utiles, jusqu'à 330 km. Enceintes 250 $, covering couleur 500 $, kit cinq places façon SUV 5 000 $."
+    }
   ],
   "storyFocus": "55% 60%",
   "instagram": {
