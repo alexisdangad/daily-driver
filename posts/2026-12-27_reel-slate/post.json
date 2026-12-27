@@ -1,0 +1,21 @@
+{
+  "slug": "2026-12-27_reel-slate",
+  "status": "auto",
+  "reel": true,
+  "publish_at": "2026-12-27T18:30:00+01:00",
+  "instagram": {
+    "hook": "Un pick-up électrique sans écran, sans peinture, sans enceintes : le Slate Truck entre en production.",
+    "caption": "24 950 $ hors frais de livraison, deux places, vitres à manivelle, batterie LFP jusqu'à 330 km. Le son, la couleur et la banquette arrière se rajoutent en option.\n\n💬 Génie du minimalisme ou voiture au rabais ? Dis-le en commentaire.\n📩 Envoie à ton pote qui ne jure que par les vieux Toyota.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style.",
+    "credit": "Crédit photos : Slate",
+    "sources": [
+      "electrive (23 décembre 2026)",
+      "InsideEVs (21 décembre 2026)"
+    ],
+    "hashtags": "#Slate #SlateTruck #Pickup #Reels #DailyDriver"
+  },
+  "published": {
+    "mode": "github",
+    "date": "2026-12-27",
+    "note": "API Instagram (Reel)"
+  }
+}
