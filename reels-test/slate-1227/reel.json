@@ -1,0 +1,7 @@
+{"scenes":[
+{"groups":[{"small":[["un",0]],"big":["pick-up électrique",1]},{"big":["sans écran",3]},{"big":["sans peinture",5]},{"big":["sans enceintes",7]}],"cuts":[["up12",0],["up01",5]]},
+{"groups":[{"small":[["le",0]],"big":["Slate Truck",1]},{"small":[["entre",3],["en",4]],"big":["production",5]},{"small":[["dans",6]],"big":["l'Indiana",7]}],"cuts":[["up07",0],["up09",5]]},
+{"groups":[{"big":["24 950 $",0]},{"big":["2 places",6]},{"big":["vitres à manivelle",8]}],"cuts":[["up01",0],["up12",6]]},
+{"groups":[{"small":[["tout",0],["le",1],["reste",2],["en",3]],"big":["option",4]},{"small":[["le",6]],"big":["son",7]},{"small":[["la",8]],"big":["couleur",9]},{"small":[["la",10]],"big":["banquette",11]}],"cuts":[["up09",0],["up01",6]]},
+{"groups":[{"big":["génie",0]},{"small":[["du",1]],"big":["minimalisme",2]},{"small":[["ou",3]],"big":["voiture au rabais ?",4]},{"big":["dis-le",8]},{"small":[["en",9]],"big":["commentaire",10]}],"cuts":[["up12",0],["up07",8]]}
+]}
