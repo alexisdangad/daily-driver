@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-27T16:33:59.628Z",
+  "generated_at": "2026-12-27T20:59:54.632Z",
   "account": {
     "id": "17841457616569954",
-    "followers_count": 212,
+    "followers_count": 213,
     "follows_count": 78,
-    "media_count": 214,
+    "media_count": 215,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "18280256026314480",
+      "caption": "Un pick-up électrique sans écran, sans peinture, sans enceintes : le Slate Truck entre en production.",
+      "comments_count": 0,
+      "like_count": 4,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DhdeaTrBM6K/",
+      "timestamp": "2026-12-27T17:34:55+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "17960798505033254",
       "caption": "Le Slate Truck, pick-up électrique à 24 950 $ sans écran ni peinture, entre en production.",
@@ -22,8 +32,8 @@
     {
       "id": "18103691675543334",
       "caption": "L'usine Stellantis de Rennes à l'arrêt tout le mois de février : trop de C5 Aircross en stock.",
-      "comments_count": 6,
-      "like_count": 8,
+      "comments_count": 7,
+      "like_count": 10,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dha5ub1NP_z/",
       "timestamp": "2026-12-26T17:35:56+0000",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgfxDZAGZj0/",
       "timestamp": "2026-12-03T18:24:37+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18130029538936686",
-      "caption": "Norme Euro 7 : en vigueur depuis le 29 novembre, et non, ta voiture n'est pas concernée.",
-      "comments_count": 0,
-      "like_count": 9,
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgfrV4VCKUA/",
-      "timestamp": "2026-12-03T17:34:54+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
