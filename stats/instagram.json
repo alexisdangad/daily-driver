@@ -1,14 +1,24 @@
 {
-  "generated_at": "2026-12-28T07:58:59.297Z",
+  "generated_at": "2026-12-28T11:41:59.675Z",
   "account": {
     "id": "17841457616569954",
     "followers_count": 216,
     "follows_count": 78,
-    "media_count": 215,
+    "media_count": 216,
     "username": "dailydriver_media"
   },
   "insights_available": false,
   "media": [
+    {
+      "id": "17921435754563707",
+      "caption": "BYD Ti7 contre Land Rover Defender : JLR perd à Rotterdam, mais le Ti7 reste interdit dans l'UE.",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DhfayEAD8yq/",
+      "timestamp": "2026-12-28T11:41:25+0000",
+      "insights_error": "(#10) Application does not have permission for this action"
+    },
     {
       "id": "18280256026314480",
       "caption": "Un pick-up électrique sans écran, sans peinture, sans enceintes : le Slate Truck entre en production.",
@@ -32,7 +42,7 @@
     {
       "id": "18103691675543334",
       "caption": "L'usine Stellantis de Rennes à l'arrêt tout le mois de février : trop de C5 Aircross en stock.",
-      "comments_count": 7,
+      "comments_count": 6,
       "like_count": 10,
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dha5ub1NP_z/",
@@ -43,7 +53,7 @@
       "id": "18394903657239237",
       "caption": "Stellantis arrête l'usine de Rennes-La Janais tout le mois de février : trop de C5 Aircross en stock.",
       "comments_count": 0,
-      "like_count": 2,
+      "like_count": 3,
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DhaRCTlkrgV/",
       "timestamp": "2026-12-26T11:39:54+0000",
@@ -497,16 +507,6 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DghKcK1DXKd/",
       "timestamp": "2026-12-04T07:25:31+0000",
-      "insights_error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "id": "18383479858215263",
-      "caption": "La Porsche 917K de Steve McQueen dans « Le Mans » repasse aux enchères le 16 janvier.",
-      "comments_count": 0,
-      "like_count": 2,
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgfxDZAGZj0/",
-      "timestamp": "2026-12-03T18:24:37+0000",
       "insights_error": "(#10) Application does not have permission for this action"
     }
   ]
