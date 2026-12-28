@@ -181,3 +181,4 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 ## 28/12
 - Veille 8h : BYD Ti7 vs Defender — Rotterdam rejette la demande JLR sur le droit d'auteur (22/12), interdiction UE de La Haye (20/11) maintenue. Sources : rechtspraak.nl + Motor1 FR + CnEVPost. Photos BYD uniquement (pas de photo Defender créditée disponible).
 - Carrousel 12h35 + Reel 18h30.
+- 18h31 : Reel Ti7 en échec — jeton IG_TOKEN expiré (OAuth 190/463, expiré le 28/12 à 16h28 Paris). Action Alexis : régénérer le jeton et mettre à jour le secret GitHub IG_TOKEN. Ensuite : supprimer ig_error du post.json du Reel et relancer publish.yml.
