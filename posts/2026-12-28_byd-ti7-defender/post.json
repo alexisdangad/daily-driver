@@ -1,0 +1,32 @@
+{
+  "slug": "2026-12-28_byd-ti7-defender",
+  "status": "auto",
+  "cover": {
+    "big": "COPIE ?",
+    "unit": "",
+    "caption": "BYD Ti7 contre Land Rover Defender :\nla justice néerlandaise rend un nouvel avis"
+  },
+  "photos": [
+    {"candidate": "24", "credit": "BYD", "note": "Ti7 face"},
+    {"candidate": "01", "credit": "BYD", "note": "Ti7 gué"}
+  ],
+  "slides": [
+    {"photo": 0, "layout": "fit", "focus": "50% 55%"},
+    {"photo": 1, "layout": "fit", "focus": "50% 50%", "title": "Rotterdam, 22 décembre",
+     "text": "Le juge des référés rejette la demande de JLR fondée sur le droit d'auteur : la face du Ti7 montrée sur les réseaux de BYD n'est pas assez proche de celle du Defender. La silhouette d'un SUV, elle, est dictée par la fonction et la réglementation."},
+    {"photo": 0, "layout": "fit", "focus": "50% 75%", "title": "Mais toujours interdit",
+     "text": "Le 20 novembre, le tribunal de La Haye a jugé que le Ti7 viole un dessin et modèle enregistré de JLR. Interdiction provisoire de vente dans l'UE, toujours en vigueur. BYD a annoncé faire appel, JLR a six mois pour lancer la procédure au fond."}
+  ],
+  "storyFocus": "50% 55%",
+  "instagram": {
+    "hook": "BYD Ti7 contre Land Rover Defender : JLR perd à Rotterdam, mais le Ti7 reste interdit dans l'UE.",
+    "credit": "Crédit photos : BYD",
+    "sources": [
+      "Rechtspraak.nl, Rechtbank Rotterdam, « Geen spoedeisend belang bij vorderingen van JLR tegen BYD » (22 décembre 2026)",
+      "Motor1 France, d'après Bloomberg (25 décembre 2026)",
+      "CnEVPost (23 décembre 2026)"
+    ],
+    "hashtags": "#BYD #Ti7 #LandRover #Defender #JLR #Design #Copie #DesignLaw #DailyDriver",
+    "caption": "Copie ou inspiration ? La justice néerlandaise vient de rendre un nouvel avis.\n\nÀ Rotterdam, JLR perd sur le droit d'auteur : pour le juge, la face du BYD Ti7 se distingue de celle du Defender. Mais l'interdiction de vente dans l'UE prononcée à La Haye en novembre, sur la base d'un dessin et modèle déposé, reste en vigueur.\n\n💬 Copie ou simple air de famille ? Dis-le en commentaire.\n📩 Envoie à ton pote qui roule en Defender.\n➕ Abonne-toi à @dailydriver_media pour l'actu auto côté style."
+  }
+}
