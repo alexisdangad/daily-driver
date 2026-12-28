@@ -177,3 +177,7 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 - Veille : Slate Truck entre en production (electrive 23/12 + InsideEVs 21/12) retenu. Photo intérieure écartée (écran visible, contradictoire avec « pas d'écran central »). Photo Scout aspirée par motor1 écartée.
 - Carrousel 12h35 + Reel 18h30.
 - Publiés : carrousel Slate 12h40, Reel Slate 18h35. Veilles 14h30 et 20h30 : RAS. Cycle 28/12 programmé 08:07.
+
+## 28/12
+- Veille 8h : BYD Ti7 vs Defender — Rotterdam rejette la demande JLR sur le droit d'auteur (22/12), interdiction UE de La Haye (20/11) maintenue. Sources : rechtspraak.nl + Motor1 FR + CnEVPost. Photos BYD uniquement (pas de photo Defender créditée disponible).
+- Carrousel 12h35 + Reel 18h30.
