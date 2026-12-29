@@ -17,7 +17,5 @@
     "mode": "github",
     "date": "2026-12-28",
     "note": "API Instagram (Reel)"
-  },
-  "ig_claim": "2026-12-28T19:32:33.665Z",
-  "ig_error": "{\"message\":\"Error validating access token: Session has expired on Monday, 28-Dec-26 07:28:14 PST. The current time is Monday, 28-Dec-26 11:32:35 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AOfxc0f41oMxCjahVQvaPij\"}"
+  }
 }
