@@ -4,25 +4,69 @@
   "cover": {
     "big": "8,5 M$",
     "unit": "",
-    "caption": "La Bugatti EB110 Super Sport de Michael Schumacher\nmise en vente à Paris"
+    "caption": "La Bugatti EB110 Super Sport\nde Michael Schumacher, en vente à Paris"
   },
   "photos": [
-    {"candidate": "01", "credit": "RM Sotheby's / Stephan Bauer", "note": "3/4 avant"},
-    {"candidate": "05", "credit": "RM Sotheby's / Stephan Bauer", "note": "profil"},
-    {"candidate": "07", "credit": "RM Sotheby's / Stephan Bauer", "note": "portes en élytre"},
-    {"candidate": "06", "credit": "RM Sotheby's / Stephan Bauer", "note": "arrière"},
-    {"candidate": "10", "credit": "RM Sotheby's / Stephan Bauer", "note": "3/4 arrière"}
+    {
+      "candidate": "01",
+      "credit": "RM Sotheby's / Stephan Bauer",
+      "note": "3/4 avant"
+    },
+    {
+      "candidate": "05",
+      "credit": "RM Sotheby's / Stephan Bauer",
+      "note": "profil"
+    },
+    {
+      "candidate": "07",
+      "credit": "RM Sotheby's / Stephan Bauer",
+      "note": "portes en élytre"
+    },
+    {
+      "candidate": "06",
+      "credit": "RM Sotheby's / Stephan Bauer",
+      "note": "arrière"
+    },
+    {
+      "candidate": "10",
+      "credit": "RM Sotheby's / Stephan Bauer",
+      "note": "3/4 arrière"
+    }
   ],
   "slides": [
-    {"photo": 0, "layout": "fit", "focus": "45% 60%"},
-    {"photo": 1, "layout": "fit", "focus": "50% 60%", "title": "La commande",
-     "text": "Schumacher la commande après un essai pour Auto Bild en 1994 et la récupère à Campogalliano le 28 avril 1994. Immatriculée à Monaco à son nom, il la garde jusqu'en 2003."},
-    {"photo": 2, "layout": "fit", "focus": "50% 55%", "title": "La machine",
-     "text": "Châssis 39020, l'une des 39 Super Sport. V12 3.5 à quatre turbos, 602 ch, boîte manuelle six rapports, quatre roues motrices. Jaune Bugatti, intérieur bleu foncé."},
-    {"photo": 3, "layout": "fit", "focus": "50% 55%", "title": "Les cicatrices",
-     "text": "Un accident à ses débuts, freins en fading, passager à bord. Puis les inondations de 2021 en Allemagne : moteur et transmission nettoyés à la glace carbonique. Seulement 6 047 km au compteur."},
-    {"photo": 4, "layout": "fit", "focus": "50% 60%", "title": "La vente",
-     "text": "RM Sotheby's, vente de Paris le 3 février 2027. Estimation : 7,5 à 8,5 millions de dollars."}
+    {
+      "photo": 0,
+      "layout": "fit",
+      "focus": "45% 60%"
+    },
+    {
+      "photo": 1,
+      "layout": "fit",
+      "focus": "50% 60%",
+      "title": "La commande",
+      "text": "Schumacher la commande après un essai pour Auto Bild en 1994 et la récupère à Campogalliano le 28 avril 1994. Immatriculée à Monaco à son nom, il la garde jusqu'en 2003."
+    },
+    {
+      "photo": 2,
+      "layout": "fit",
+      "focus": "50% 55%",
+      "title": "La machine",
+      "text": "Châssis 39020, l'une des 39 Super Sport. V12 3.5 à quatre turbos, 602 ch, boîte manuelle six rapports, quatre roues motrices. Jaune Bugatti, intérieur bleu foncé."
+    },
+    {
+      "photo": 3,
+      "layout": "fit",
+      "focus": "50% 55%",
+      "title": "Les cicatrices",
+      "text": "Un accident à ses débuts, freins en fading, passager à bord. Puis les inondations de 2021 en Allemagne : moteur et transmission nettoyés à la glace carbonique. Seulement 6 047 km au compteur."
+    },
+    {
+      "photo": 4,
+      "layout": "fit",
+      "focus": "50% 60%",
+      "title": "La vente",
+      "text": "RM Sotheby's, vente de Paris le 3 février 2027. Estimation : 7,5 à 8,5 millions de dollars."
+    }
   ],
   "storyFocus": "45% 60%",
   "instagram": {
