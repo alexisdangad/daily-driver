@@ -183,3 +183,8 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 - Carrousel 12h35 + Reel 18h30.
 - 18h31 : Reel Ti7 en échec — jeton IG_TOKEN expiré (OAuth 190/463, expiré le 28/12 à 16h28 Paris). Action Alexis : régénérer le jeton et mettre à jour le secret GitHub IG_TOKEN. Ensuite : supprimer ig_error du post.json du Reel et relancer publish.yml.
 - 20h30 : nouvel essai Reel Ti7 → jeton toujours expiré. Publiés aujourd'hui : carrousel Ti7 12h41. À faire dès que le jeton est renouvelé : effacer ig_error de posts/2026-12-28_reel-ti7/post.json et relancer publish.yml.
+
+## 29/12
+- 08h : jeton IG toujours expiré (nouvel essai Reel Ti7 en échec).
+- Veille : EB110 Super Sport ex-Schumacher chez RM Sotheby's Paris le 03/02 (Motor1 + Irish News/PA) retenu. Photos RM Sotheby's / Stephan Bauer, portrait de Schumacher exclu.
+- Carrousel 12h35 + Reel 18h30 préparés malgré le jeton (publieront dès qu'il sera renouvelé, après effacement de ig_error si besoin). Voix bloquée 25 min en file → relancée.
