@@ -1,0 +1,7 @@
+{"scenes":[
+{"groups":[{"small":[["la",0]],"big":["Bugatti",1]},{"small":[["de",2]],"big":["Michael Schumacher",3]},{"small":[["est",5],["à",6]],"big":["vendre",7]}],"cuts":[["up01",0],["up10",5]]},
+{"groups":[{"small":[["une",0]],"big":["EB110 Super Sport",1]},{"big":["commandée",6]},{"small":[["en",7]],"big":["1994",8]}],"cuts":[["up05",0],["up07",6]]},
+{"groups":[{"big":["V12",0]},{"big":["4 turbos",2]},{"big":["602 ch",4]},{"small":[["immatriculée",8],["à",9]],"big":["Monaco",10]}],"cuts":[["up06",0],["up08",4],["up04",8]]},
+{"groups":[{"big":["vente",0]},{"small":[["à",1]],"big":["Paris",2]},{"small":[["le",3]],"big":["3 février",4]},{"small":[["jusqu'à",6]],"big":["8,5 M$",7]}],"cuts":[["up09",0],["up01",6]]},
+{"groups":[{"big":["EB110",0]},{"small":[["ou",3]],"big":["F40 ?",4]},{"big":["dis-le",7]},{"small":[["en",8]],"big":["commentaire",9]}],"cuts":[["up07",0],["up05",7]]}
+]}
