@@ -189,3 +189,6 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 - Veille : EB110 Super Sport ex-Schumacher chez RM Sotheby's Paris le 03/02 (Motor1 + Irish News/PA) retenu. Photos RM Sotheby's / Stephan Bauer, portrait de Schumacher exclu.
 - Carrousel 12h35 + Reel 18h30 préparés malgré le jeton (publieront dès qu'il sera renouvelé, après effacement de ig_error si besoin). Voix bloquée 25 min en file → relancée.
 - 14h30, 18h31, 20h30 : nouveaux essais → jeton toujours expiré. En attente : Reel Ti7 (28/12), carrousel EB110, Reel EB110.
+
+## 30/12
+- 08h : jeton IG toujours expiré (3 posts en attente : Reel Ti7, carrousel EB110, Reel EB110). Décision : pas de nouvelle production tant que le jeton n'est pas renouvelé (sinon stock qui vieillit + publication groupée hors règle des 40 min). Tests aux veilles 14h30 / 20h30 et au cycle du 31/12.
