@@ -193,3 +193,6 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 ## 30/12
 - 08h : jeton IG toujours expiré (3 posts en attente : Reel Ti7, carrousel EB110, Reel EB110). Décision : pas de nouvelle production tant que le jeton n'est pas renouvelé (sinon stock qui vieillit + publication groupée hors règle des 40 min). Tests aux veilles 14h30 / 20h30 et au cycle du 31/12.
 - 14h30 et 20h30 : jeton toujours expiré. Production en pause.
+
+## 31/12
+- 08h : jeton IG toujours expiré. Production en pause. Tests réduits à un par jour (cycle 08:07).
