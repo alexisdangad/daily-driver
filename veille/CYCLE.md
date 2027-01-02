@@ -199,3 +199,6 @@ Ajouter requêtes : "Dakar 2027" + constructeur/pilote ; "rallye-raid" ; Loeb/Al
 
 ## 01/01/2027
 - 08h : jeton IG toujours expiré. Production en pause.
+
+## 02/01/2027
+- 08h : jeton IG toujours expiré. Production en pause.
